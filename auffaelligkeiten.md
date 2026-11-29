@@ -1,6 +1,6 @@
-# Auffaelligkeiten Dividendenabgleich 22.11.2026
+# Auffaelligkeiten Dividendenabgleich 29.11.2026
 
-Geprueft: 211 von 234 Eintraegen automatisch. Automatisch angepasste Schaetzbetraege: 3. Ausschuettende ETFs (18) werden vierteljaehrlich von Hand geprueft.
+Geprueft: 211 von 234 Eintraegen automatisch. Automatisch angepasste Schaetzbetraege: 1. Ausschuettende ETFs (18) werden vierteljaehrlich von Hand geprueft.
 
 ## Starke Abweichung (nicht uebernommen) (4)
 
@@ -11,7 +11,7 @@ Geprueft: 211 von 234 Eintraegen automatisch. Automatisch angepasste Schaetzbetr
 
 ## Erhoehung/Kuerzung ab 10 % (Hinweis pruefen) (1)
 
-- ConocoPhillips (conocophillips): Erhoehung ab 10 %: 0,84 -> 0,93 USD (Ex-Tag 2026-11-16, +10.7 %) - Dividendenhinweis (aenderung) pruefen
+- Intesa Sanpaolo (intesa-sanpaolo): Erhoehung ab 10 %: 0,186 -> 0,22 EUR (Ex-Tag 2026-11-23, +18.3 %) - Dividendenhinweis (aenderung) pruefen
 
 ## Nicht automatisch geprueft (5)
 
@@ -21,8 +21,6 @@ Geprueft: 211 von 234 Eintraegen automatisch. Automatisch angepasste Schaetzbetr
 - BP (bp): Zahlung in USD, Eintrag in GBP umgerechnet - nicht automatisch geprueft
 - Unilever (unilever): Zahlung in EUR, Eintrag in GBP umgerechnet - nicht automatisch geprueft
 
-## Automatisch angepasste Schaetzbetraege (3)
+## Automatisch angepasste Schaetzbetraege (1)
 
-- ConocoPhillips (conocophillips): 0,84 -> 0,93 USD (Ex-Tag 2026-11-16, +10.7 %)
-- National Grid (national-grid): 0,1635 -> 0,1697 GBP (Ex-Tag 2026-11-19, +3.8 %)
-- Fortis (fortis): 0,64 -> 0,665 CAD (Ex-Tag 2026-11-17, +3.9 %)
+- Intesa Sanpaolo (intesa-sanpaolo): 0,186 -> 0,22 EUR (Ex-Tag 2026-11-23, +18.3 %)
