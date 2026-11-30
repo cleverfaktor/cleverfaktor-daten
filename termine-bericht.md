@@ -2,7 +2,7 @@
 
 Quellen: Zahltag-Historie fuer 230 Werte (stockanalysis), 0 (Nasdaq), sonst Yahoo; Abruffehler stockanalysis: 0.
 
-Termine aktualisiert: 230 von 232 Werten. Zahlungen im Zeitraum: 856, davon mit Zahltag 856, mit Ex-Tag 856, angekuendigt 151, Zahltag aus Ex-Tag abgeleitet 3.
+Termine aktualisiert: 230 von 232 Werten. Zahlungen im Zeitraum: 857, davon mit Zahltag 857, mit Ex-Tag 857, angekuendigt 151, Zahltag aus Ex-Tag abgeleitet 3.
 
 ## Nicht abrufbar (2)
 

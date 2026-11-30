@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-30T17:38:44+01:00",
+ "updated": "2026-11-30T19:14:10+01:00",
  "stand": "2026-11-29",
  "aktien": [
   {
@@ -105,70 +105,70 @@
     {
      "datum": "2027-01-15",
      "ex": "2026-12-31",
-     "betrag": 0.2715,
+     "betrag": 0.274,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-02-15",
      "ex": "2027-01-29",
-     "betrag": 0.2715,
+     "betrag": 0.274,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-03-15",
      "ex": "2027-02-26",
-     "betrag": 0.2715,
+     "betrag": 0.274,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-04-15",
      "ex": "2027-03-31",
-     "betrag": 0.2715,
+     "betrag": 0.274,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-05-17",
      "ex": "2027-04-30",
-     "betrag": 0.2715,
+     "betrag": 0.274,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-06-15",
-     "ex": "2027-05-31",
-     "betrag": 0.2715,
+     "ex": "2027-05-28",
+     "betrag": 0.274,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-07-15",
      "ex": "2027-06-30",
-     "betrag": 0.2715,
+     "betrag": 0.274,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-08-16",
      "ex": "2027-07-30",
-     "betrag": 0.2715,
+     "betrag": 0.274,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-09-15",
      "ex": "2027-08-31",
-     "betrag": 0.2715,
+     "betrag": 0.274,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-10-15",
-     "ex": "2027-09-30",
-     "betrag": 0.2715,
+     "ex": "2027-10-01",
+     "betrag": 0.274,
      "status": "geschaetzt",
      "q": "plan"
     }
@@ -350,49 +350,49 @@
     {
      "datum": "2027-04-15",
      "ex": "2027-04-08",
-     "betrag": 0.265,
+     "betrag": 0.27,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-05-17",
-     "ex": "2027-05-10",
-     "betrag": 0.265,
+     "ex": "2027-05-07",
+     "betrag": 0.27,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-06-15",
      "ex": "2027-06-08",
-     "betrag": 0.265,
+     "betrag": 0.27,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-07-15",
      "ex": "2027-07-08",
-     "betrag": 0.265,
+     "betrag": 0.27,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-08-16",
-     "ex": "2027-08-09",
-     "betrag": 0.265,
+     "ex": "2027-08-06",
+     "betrag": 0.27,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-09-15",
      "ex": "2027-09-08",
-     "betrag": 0.265,
+     "betrag": 0.27,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-10-15",
      "ex": "2027-10-08",
-     "betrag": 0.265,
+     "betrag": 0.27,
      "status": "geschaetzt",
      "q": "plan"
     }
@@ -551,41 +551,41 @@
     },
     {
      "datum": "2027-01-29",
-     "ex": "2027-01-14",
+     "ex": "2027-01-15",
      "betrag": 0.24,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-02-26",
-     "ex": "2027-02-11",
+     "ex": "2027-02-17",
      "betrag": 0.24,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
-     "datum": "2027-03-31",
+     "datum": "2027-03-30",
      "ex": "2027-03-16",
      "betrag": 0.24,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
-     "datum": "2027-04-30",
+     "datum": "2027-04-29",
      "ex": "2027-04-15",
      "betrag": 0.24,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
-     "datum": "2027-05-31",
+     "datum": "2027-05-28",
      "ex": "2027-05-14",
      "betrag": 0.24,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
-     "datum": "2027-06-30",
+     "datum": "2027-06-29",
      "ex": "2027-06-15",
      "betrag": 0.24,
      "status": "geschaetzt",
@@ -599,14 +599,14 @@
      "q": "plan"
     },
     {
-     "datum": "2027-08-31",
-     "ex": "2027-08-16",
+     "datum": "2027-08-30",
+     "ex": "2027-08-17",
      "betrag": 0.24,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
-     "datum": "2027-09-30",
+     "datum": "2027-09-29",
      "ex": "2027-09-15",
      "betrag": 0.24,
      "status": "geschaetzt",
@@ -614,7 +614,7 @@
     },
     {
      "datum": "2027-10-29",
-     "ex": "2027-10-14",
+     "ex": "2027-10-15",
      "betrag": 0.24,
      "status": "geschaetzt",
      "q": "plan"
@@ -773,14 +773,14 @@
      "q": "plan"
     },
     {
-     "datum": "2027-02-15",
+     "datum": "2027-02-17",
      "ex": "2027-01-29",
      "betrag": 0.31,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
-     "datum": "2027-03-15",
+     "datum": "2027-03-16",
      "ex": "2027-02-26",
      "betrag": 0.31,
      "status": "geschaetzt",
@@ -801,8 +801,8 @@
      "q": "plan"
     },
     {
-     "datum": "2027-06-15",
-     "ex": "2027-05-31",
+     "datum": "2027-06-16",
+     "ex": "2027-05-28",
      "betrag": 0.31,
      "status": "geschaetzt",
      "q": "plan"
@@ -815,7 +815,7 @@
      "q": "plan"
     },
     {
-     "datum": "2027-08-16",
+     "datum": "2027-08-17",
      "ex": "2027-07-30",
      "betrag": 0.31,
      "status": "geschaetzt",
@@ -823,7 +823,7 @@
     },
     {
      "datum": "2027-09-15",
-     "ex": "2027-08-31",
+     "ex": "2027-08-27",
      "betrag": 0.31,
      "status": "geschaetzt",
      "q": "plan"
@@ -983,14 +983,14 @@
     },
     {
      "datum": "2027-01-29",
-     "ex": "2027-01-21",
+     "ex": "2027-01-22",
      "betrag": 0.19,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-02-26",
-     "ex": "2027-02-18",
+     "ex": "2027-02-19",
      "betrag": 0.19,
      "status": "geschaetzt",
      "q": "plan"
@@ -1025,14 +1025,14 @@
     },
     {
      "datum": "2027-07-30",
-     "ex": "2027-07-22",
+     "ex": "2027-07-23",
      "betrag": 0.19,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-08-31",
-     "ex": "2027-08-23",
+     "ex": "2027-08-20",
      "betrag": 0.19,
      "status": "geschaetzt",
      "q": "plan"
@@ -1046,7 +1046,7 @@
     },
     {
      "datum": "2027-10-29",
-     "ex": "2027-10-21",
+     "ex": "2027-10-22",
      "betrag": 0.19,
      "status": "geschaetzt",
      "q": "plan"
@@ -1290,21 +1290,21 @@
     {
      "datum": "2027-03-04",
      "ex": "2027-02-25",
-     "betrag": 0.4,
+     "betrag": 0.47,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-05-21",
      "ex": "2027-05-14",
-     "betrag": 0.4,
+     "betrag": 0.47,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-08-18",
      "ex": "2027-08-11",
-     "betrag": 0.4,
+     "betrag": 0.47,
      "status": "geschaetzt",
      "q": "plan"
     }
@@ -2602,8 +2602,8 @@
    "rhythmus": "quartalsweise",
    "zahlungen": [
     {
-     "datum": "2026-12-15",
-     "ex": "2026-11-27",
+     "datum": "2027-01-15",
+     "ex": "2026-12-31",
      "betrag": 0.6175,
      "status": "geschaetzt",
      "q": "plan"
@@ -3335,7 +3335,7 @@
     {
      "datum": "2027-01-26",
      "ex": "2026-12-29",
-     "betrag": 0.47,
+     "betrag": 0.36,
      "status": "geschaetzt",
      "q": "plan"
     },
@@ -3442,21 +3442,21 @@
     {
      "datum": "2027-03-31",
      "ex": "2027-03-19",
-     "betrag": 0.23,
+     "betrag": 0.231,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-06-30",
      "ex": "2027-06-22",
-     "betrag": 0.23,
+     "betrag": 0.231,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-09-30",
      "ex": "2027-09-21",
-     "betrag": 0.23,
+     "betrag": 0.231,
      "status": "geschaetzt",
      "q": "plan"
     }
@@ -3539,7 +3539,7 @@
     {
      "datum": "2027-04-01",
      "ex": "2027-03-11",
-     "betrag": 0.25,
+     "betrag": 0.01,
      "status": "geschaetzt",
      "q": "plan"
     },
@@ -3927,7 +3927,7 @@
     {
      "datum": "2027-02-18",
      "ex": "2027-02-09",
-     "betrag": 1.88,
+     "betrag": 1.6,
      "status": "geschaetzt",
      "q": "plan"
     },
@@ -4311,28 +4311,28 @@
     {
      "datum": "2027-01-15",
      "ex": "2027-01-15",
-     "betrag": 0.2515,
+     "betrag": 0.25147,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-04-15",
      "ex": "2027-04-15",
-     "betrag": 0.187,
+     "betrag": 0.18704,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-07-15",
      "ex": "2027-07-15",
-     "betrag": 0.6748,
+     "betrag": 0.67485,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-10-15",
      "ex": "2027-10-15",
-     "betrag": 0.4172,
+     "betrag": 0.41717,
      "status": "geschaetzt",
      "q": "plan"
     }
@@ -5493,21 +5493,21 @@
     {
      "datum": "2027-04-01",
      "ex": "2027-03-12",
-     "betrag": 1.7,
+     "betrag": 1.9,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-07-01",
      "ex": "2027-06-11",
-     "betrag": 1.7,
+     "betrag": 1.9,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-10-01",
      "ex": "2027-09-10",
-     "betrag": 1.7,
+     "betrag": 1.9,
      "status": "geschaetzt",
      "q": "plan"
     }
@@ -6194,14 +6194,14 @@
     {
      "datum": "2027-06-01",
      "ex": "2027-05-20",
-     "betrag": 0.61,
+     "betrag": 0.64,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-09-01",
      "ex": "2027-08-19",
-     "betrag": 0.61,
+     "betrag": 0.64,
      "status": "geschaetzt",
      "q": "plan"
     }
@@ -7731,14 +7731,14 @@
     {
      "datum": "2027-05-17",
      "ex": "2027-04-15",
-     "betrag": 1.73,
+     "betrag": 1.82,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-08-16",
      "ex": "2027-07-15",
-     "betrag": 1.73,
+     "betrag": 1.82,
      "status": "geschaetzt",
      "q": "plan"
     }
@@ -8973,21 +8973,21 @@
     {
      "datum": "2027-02-17",
      "ex": "2027-02-09",
-     "betrag": 1.12,
+     "betrag": 1.49,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-05-11",
      "ex": "2027-05-04",
-     "betrag": 1.12,
+     "betrag": 1.16,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-08-10",
      "ex": "2027-08-03",
-     "betrag": 1.12,
+     "betrag": 1.29,
      "status": "geschaetzt",
      "q": "plan"
     }
@@ -9550,21 +9550,21 @@
     {
      "datum": "2027-04-07",
      "ex": "2027-03-16",
-     "betrag": 0.85,
+     "betrag": 0.88,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-07-08",
      "ex": "2027-06-15",
-     "betrag": 0.85,
+     "betrag": 0.88,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-10-07",
      "ex": "2027-09-15",
-     "betrag": 0.85,
+     "betrag": 0.88,
      "status": "geschaetzt",
      "q": "plan"
     }
@@ -10040,14 +10040,14 @@
     {
      "datum": "2027-03-15",
      "ex": "2027-02-26",
-     "betrag": 0.7,
+     "betrag": 2.38,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-06-07",
      "ex": "2027-05-14",
-     "betrag": 0.7,
+     "betrag": 2.38,
      "status": "geschaetzt",
      "q": "plan"
     },
@@ -10633,9 +10633,9 @@
    "rhythmus": "jaehrlich",
    "zahlungen": [
     {
-     "datum": "2027-04-21",
-     "ex": "2027-04-16",
-     "betrag": 3.5,
+     "datum": "2027-05-12",
+     "ex": "2027-05-07",
+     "betrag": 4.3,
      "status": "geschaetzt",
      "q": "plan"
     }
@@ -11244,7 +11244,7 @@
     {
      "datum": "2027-03-16",
      "ex": "2027-03-12",
-     "betrag": 10.8,
+     "betrag": 10.799,
      "status": "geschaetzt",
      "q": "plan"
     }
@@ -11363,7 +11363,7 @@
     {
      "datum": "2027-04-16",
      "ex": "2027-04-14",
-     "betrag": 6.2071,
+     "betrag": 6.3008,
      "status": "geschaetzt",
      "q": "plan"
     }
@@ -11958,7 +11958,7 @@
     {
      "datum": "2027-05-20",
      "ex": "2027-05-18",
-     "betrag": 3.3636,
+     "betrag": 3.36364,
      "status": "geschaetzt",
      "q": "plan"
     }
@@ -14540,14 +14540,14 @@
     {
      "datum": "2027-03-29",
      "ex": "2027-03-05",
-     "betrag": 0.8349,
+     "betrag": 0.83491,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-09-27",
      "ex": "2027-09-03",
-     "betrag": 0.7963,
+     "betrag": 0.79632,
      "status": "geschaetzt",
      "q": "plan"
     }
@@ -14736,14 +14736,14 @@
     {
      "datum": "2027-03-26",
      "ex": "2027-03-05",
-     "betrag": 1.0385,
+     "betrag": 1.03847,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-09-23",
      "ex": "2027-09-03",
-     "betrag": 1.3799,
+     "betrag": 1.37989,
      "status": "geschaetzt",
      "q": "plan"
     }
@@ -14808,7 +14808,7 @@
      "q": "quelle"
     },
     {
-     "datum": "2027-01-14",
+     "datum": "2027-01-15",
      "ex": "2026-12-31",
      "betrag": 0.271,
      "status": "geschaetzt",
@@ -14816,20 +14816,20 @@
     },
     {
      "datum": "2027-02-15",
-     "ex": "2027-02-01",
+     "ex": "2027-01-29",
      "betrag": 0.271,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-03-15",
-     "ex": "2027-03-01",
+     "ex": "2027-02-26",
      "betrag": 0.271,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
-     "datum": "2027-04-14",
+     "datum": "2027-04-15",
      "ex": "2027-03-31",
      "betrag": 0.271,
      "status": "geschaetzt",
@@ -14844,13 +14844,13 @@
     },
     {
      "datum": "2027-06-14",
-     "ex": "2027-05-31",
+     "ex": "2027-05-28",
      "betrag": 0.271,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
-     "datum": "2027-07-14",
+     "datum": "2027-07-15",
      "ex": "2027-06-30",
      "betrag": 0.271,
      "status": "geschaetzt",
@@ -14858,13 +14858,13 @@
     },
     {
      "datum": "2027-08-16",
-     "ex": "2027-08-02",
+     "ex": "2027-07-30",
      "betrag": 0.271,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
-     "datum": "2027-09-14",
+     "datum": "2027-09-15",
      "ex": "2027-08-31",
      "betrag": 0.271,
      "status": "geschaetzt",
@@ -15305,21 +15305,21 @@
     {
      "datum": "2027-04-01",
      "ex": "2027-03-11",
-     "betrag": 0.755,
+     "betrag": 0.8,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-07-02",
      "ex": "2027-06-11",
-     "betrag": 0.755,
+     "betrag": 0.8,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-10-04",
      "ex": "2027-09-10",
-     "betrag": 0.755,
+     "betrag": 0.8,
      "status": "geschaetzt",
      "q": "plan"
     }
@@ -15929,70 +15929,70 @@
     {
      "datum": "2027-01-29",
      "ex": "2027-01-15",
-     "betrag": 0.1017,
+     "betrag": 0.10167,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-02-26",
      "ex": "2027-02-12",
-     "betrag": 0.1017,
+     "betrag": 0.10167,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-03-31",
-     "ex": "2027-03-19",
-     "betrag": 0.1017,
+     "ex": "2027-03-17",
+     "betrag": 0.10167,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-04-30",
      "ex": "2027-04-16",
-     "betrag": 0.1017,
+     "betrag": 0.10167,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-05-31",
-     "ex": "2027-05-19",
-     "betrag": 0.1017,
+     "ex": "2027-05-18",
+     "betrag": 0.10167,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
-     "datum": "2027-06-30",
-     "ex": "2027-06-18",
-     "betrag": 0.1017,
+     "datum": "2027-06-28",
+     "ex": "2027-06-15",
+     "betrag": 0.10167,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-07-30",
-     "ex": "2027-07-16",
-     "betrag": 0.1017,
+     "ex": "2027-07-20",
+     "betrag": 0.10167,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
-     "datum": "2027-08-31",
-     "ex": "2027-08-19",
-     "betrag": 0.1017,
+     "datum": "2027-08-30",
+     "ex": "2027-08-17",
+     "betrag": 0.10167,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
-     "datum": "2027-09-30",
-     "ex": "2027-09-17",
-     "betrag": 0.1017,
+     "datum": "2027-09-27",
+     "ex": "2027-09-14",
+     "betrag": 0.10167,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-10-29",
-     "ex": "2027-10-15",
-     "betrag": 0.1017,
+     "ex": "2027-10-19",
+     "betrag": 0.10167,
      "status": "geschaetzt",
      "q": "plan"
     }
@@ -16394,14 +16394,14 @@
     },
     {
      "datum": "2027-08-31",
-     "ex": "2027-08-13",
+     "ex": "2027-08-17",
      "betrag": 0.145,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-09-30",
-     "ex": "2027-09-14",
+     "ex": "2027-09-15",
      "betrag": 0.145,
      "status": "geschaetzt",
      "q": "plan"
@@ -16806,21 +16806,21 @@
     {
      "datum": "2027-04-05",
      "ex": "2027-03-16",
-     "betrag": 0.864,
+     "betrag": 0.993,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-07-06",
      "ex": "2027-06-15",
-     "betrag": 0.864,
+     "betrag": 0.993,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-10-04",
      "ex": "2027-09-15",
-     "betrag": 0.864,
+     "betrag": 0.993,
      "status": "geschaetzt",
      "q": "plan"
     }
@@ -17097,21 +17097,21 @@
     {
      "datum": "2027-03-31",
      "ex": "2027-03-10",
-     "betrag": 2.25,
+     "betrag": 2.3,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-06-30",
      "ex": "2027-06-09",
-     "betrag": 2.25,
+     "betrag": 2.3,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-09-30",
      "ex": "2027-09-09",
-     "betrag": 2.25,
+     "betrag": 2.3,
      "status": "geschaetzt",
      "q": "plan"
     }
@@ -17194,21 +17194,21 @@
     {
      "datum": "2027-04-15",
      "ex": "2027-04-02",
-     "betrag": 0.3075,
+     "betrag": 0.33,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-07-15",
      "ex": "2027-07-02",
-     "betrag": 0.3075,
+     "betrag": 0.33,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-10-15",
      "ex": "2027-10-01",
-     "betrag": 0.3075,
+     "betrag": 0.33,
      "status": "geschaetzt",
      "q": "plan"
     }
@@ -17776,35 +17776,35 @@
      "q": "quelle"
     },
     {
-     "datum": "2027-01-11",
-     "ex": "2027-01-01",
+     "datum": "2027-01-12",
+     "ex": "2026-12-31",
      "betrag": 0.12,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
-     "datum": "2027-02-09",
+     "datum": "2027-02-10",
      "ex": "2027-01-29",
      "betrag": 0.12,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
-     "datum": "2027-03-09",
+     "datum": "2027-03-10",
      "ex": "2027-02-26",
      "betrag": 0.12,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
-     "datum": "2027-04-09",
+     "datum": "2027-04-12",
      "ex": "2027-03-31",
      "betrag": 0.12,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
-     "datum": "2027-05-10",
+     "datum": "2027-05-11",
      "ex": "2027-04-30",
      "betrag": 0.12,
      "status": "geschaetzt",
@@ -17812,27 +17812,27 @@
     },
     {
      "datum": "2027-06-09",
-     "ex": "2027-05-31",
+     "ex": "2027-05-28",
      "betrag": 0.12,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
-     "datum": "2027-07-09",
+     "datum": "2027-07-12",
      "ex": "2027-06-30",
      "betrag": 0.12,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
-     "datum": "2027-08-09",
+     "datum": "2027-08-11",
      "ex": "2027-07-30",
      "betrag": 0.12,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
-     "datum": "2027-09-09",
+     "datum": "2027-09-10",
      "ex": "2027-08-31",
      "betrag": 0.12,
      "status": "geschaetzt",
@@ -17840,7 +17840,7 @@
     },
     {
      "datum": "2027-10-11",
-     "ex": "2027-10-01",
+     "ex": "2027-09-30",
      "betrag": 0.12,
      "status": "geschaetzt",
      "q": "plan"
@@ -18084,29 +18084,29 @@
      "q": "quelle"
     },
     {
-     "datum": "2027-01-01",
-     "ex": "2026-12-24",
+     "datum": "2027-01-11",
+     "ex": "2027-01-01",
      "betrag": 0.17,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
-     "datum": "2027-02-01",
-     "ex": "2027-01-22",
+     "datum": "2027-02-02",
+     "ex": "2027-01-21",
      "betrag": 0.17,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
-     "datum": "2027-03-01",
-     "ex": "2027-02-19",
+     "datum": "2027-03-02",
+     "ex": "2027-02-23",
      "betrag": 0.17,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-04-01",
-     "ex": "2027-03-24",
+     "ex": "2027-03-23",
      "betrag": 0.17,
      "status": "geschaetzt",
      "q": "plan"
@@ -18120,20 +18120,20 @@
     },
     {
      "datum": "2027-06-01",
-     "ex": "2027-05-24",
+     "ex": "2027-05-21",
      "betrag": 0.17,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-07-01",
-     "ex": "2027-06-23",
+     "ex": "2027-06-22",
      "betrag": 0.17,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
-     "datum": "2027-08-02",
+     "datum": "2027-08-03",
      "ex": "2027-07-23",
      "betrag": 0.17,
      "status": "geschaetzt",
@@ -18141,14 +18141,14 @@
     },
     {
      "datum": "2027-09-01",
-     "ex": "2027-08-24",
+     "ex": "2027-08-20",
      "betrag": 0.17,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-10-01",
-     "ex": "2027-09-23",
+     "ex": "2027-09-21",
      "betrag": 0.17,
      "status": "geschaetzt",
      "q": "plan"
@@ -18490,14 +18490,14 @@
     },
     {
      "datum": "2027-01-29",
-     "ex": "2026-12-29",
+     "ex": "2026-12-31",
      "betrag": 0.13,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-02-26",
-     "ex": "2027-01-26",
+     "ex": "2027-01-29",
      "betrag": 0.13,
      "status": "geschaetzt",
      "q": "plan"
@@ -18511,7 +18511,7 @@
     },
     {
      "datum": "2027-04-30",
-     "ex": "2027-03-30",
+     "ex": "2027-03-31",
      "betrag": 0.13,
      "status": "geschaetzt",
      "q": "plan"
@@ -18532,7 +18532,7 @@
     },
     {
      "datum": "2027-07-30",
-     "ex": "2027-06-29",
+     "ex": "2027-06-30",
      "betrag": 0.13,
      "status": "geschaetzt",
      "q": "plan"
@@ -18546,14 +18546,14 @@
     },
     {
      "datum": "2027-09-30",
-     "ex": "2027-08-30",
+     "ex": "2027-08-31",
      "betrag": 0.13,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-10-29",
-     "ex": "2027-09-28",
+     "ex": "2027-09-30",
      "betrag": 0.13,
      "status": "geschaetzt",
      "q": "plan"
@@ -18783,9 +18783,16 @@
    "rhythmus": "quartalsweise",
    "zahlungen": [
     {
+     "datum": "2026-11-26",
+     "ex": "2026-11-13",
+     "betrag": 0.3,
+     "status": "geschaetzt",
+     "q": "plan"
+    },
+    {
      "datum": "2027-03-24",
      "ex": "2027-03-10",
-     "betrag": 0.17,
+     "betrag": 0.3,
      "status": "geschaetzt",
      "q": "plan"
     },
@@ -18902,35 +18909,35 @@
     },
     {
      "datum": "2027-03-15",
-     "ex": "2027-02-23",
+     "ex": "2027-02-24",
      "betrag": 0.12,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-04-14",
-     "ex": "2027-03-25",
+     "ex": "2027-03-24",
      "betrag": 0.12,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-05-14",
-     "ex": "2027-04-23",
+     "ex": "2027-04-27",
      "betrag": 0.12,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-06-14",
-     "ex": "2027-05-25",
+     "ex": "2027-05-26",
      "betrag": 0.12,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
-     "datum": "2027-07-14",
-     "ex": "2027-06-24",
+     "datum": "2027-07-15",
+     "ex": "2027-06-23",
      "betrag": 0.12,
      "status": "geschaetzt",
      "q": "plan"
@@ -18943,15 +18950,15 @@
      "q": "plan"
     },
     {
-     "datum": "2027-09-14",
+     "datum": "2027-09-15",
      "ex": "2027-08-25",
      "betrag": 0.12,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
-     "datum": "2027-10-14",
-     "ex": "2027-09-24",
+     "datum": "2027-10-15",
+     "ex": "2027-09-28",
      "betrag": 0.12,
      "status": "geschaetzt",
      "q": "plan"
@@ -19993,14 +20000,14 @@
     {
      "datum": "2027-06-15",
      "ex": "2027-06-15",
-     "betrag": 0.0475,
+     "betrag": 0.04745,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-09-15",
      "ex": "2027-09-15",
-     "betrag": 0.0803,
+     "betrag": 0.08032,
      "status": "geschaetzt",
      "q": "plan"
     }
@@ -20158,28 +20165,28 @@
     {
      "datum": "2027-01-15",
      "ex": "2027-01-15",
-     "betrag": 0.0539,
+     "betrag": 0.05388,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-04-15",
      "ex": "2027-04-15",
-     "betrag": 0.0524,
+     "betrag": 0.05244,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-07-15",
      "ex": "2027-07-15",
-     "betrag": 0.6426,
+     "betrag": 0.64263,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-10-15",
      "ex": "2027-10-15",
-     "betrag": 0.2942,
+     "betrag": 0.29417,
      "status": "geschaetzt",
      "q": "plan"
     }
@@ -20257,28 +20264,28 @@
     {
      "datum": "2027-01-15",
      "ex": "2027-01-15",
-     "betrag": 0.1124,
+     "betrag": 0.11237,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-04-15",
      "ex": "2027-04-15",
-     "betrag": 0.0927,
+     "betrag": 0.09269,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-07-15",
      "ex": "2027-07-15",
-     "betrag": 0.7409,
+     "betrag": 0.74087,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-10-15",
      "ex": "2027-10-15",
-     "betrag": 0.4186,
+     "betrag": 0.41865,
      "status": "geschaetzt",
      "q": "plan"
     }
