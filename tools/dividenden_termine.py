@@ -249,7 +249,7 @@ def baue(a, quell, nxt, alt_termine):
             ex, za = ein_jahr_spaeter(ex, True), ein_jahr_spaeter(za)
             if start <= za < ende:
                 plan.append((za, ex, t.get('zq')))
-    plan.sort()
+    plan.sort(key=lambda x: (x[0], x[1]))
 
     def belegt(za):
         for z in zahl:
@@ -360,7 +360,12 @@ def main():
         f = cfg.get('f', 1.0)
         if f != 1.0:
             quell = [(ex, za, (b * f if b is not None else None)) for ex, za, b in quell]
-        zahl, verlauf, plan_bis, hinw = baue(a, quell, nxt, a.get('termine'))
+        try:
+            zahl, verlauf, plan_bis, hinw = baue(a, quell, nxt, a.get('termine'))
+        except Exception as e:
+            fehler.append(a['name'])
+            bericht.append('- %s: Fehler beim Aufbau (%s: %s), Eintrag unveraendert' % (a['name'], type(e).__name__, e))
+            continue
         a['zahlungen'] = zahl
         a['termine'] = verlauf
         if plan_bis:
