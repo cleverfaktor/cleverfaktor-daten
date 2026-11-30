@@ -43,7 +43,7 @@ ABSTAND_LAND = {
     'Irland (Fondsdomizil)': ('k', 14), 'Deutschland (Fondsdomizil)': ('w', 2),
 }
 # Toleranz (Tage) beim Zuordnen zweier Zahlungen derselben Periode
-TOL = {'monatlich': 12, 'quartalsweise': 40, 'halbjährlich': 75, 'halbjaehrlich': 75, 'jährlich': 150, 'jaehrlich': 150}
+TOL = {'monatlich': 40, 'quartalsweise': 40, 'halbjährlich': 75, 'halbjaehrlich': 75, 'jährlich': 150, 'jaehrlich': 150}
 PRO_JAHR = {'monatlich': 12, 'quartalsweise': 4, 'halbjährlich': 2, 'halbjaehrlich': 2, 'jährlich': 1, 'jaehrlich': 1}
 
 
@@ -69,10 +69,15 @@ def ein_jahr_spaeter(d, ex=False):
     except ValueError:  # 29.02.
         x = d.replace(year=d.year + 1, day=28)
     if ex:
-        while x.weekday() >= 5:
-            x -= dt.timedelta(days=1)
-        return x
-    return werktag_vor(x)
+        return werktag_zurueck(x)
+    y = werktag_vor(x)
+    return y if y.month == x.month else werktag_zurueck(x)   # Monatsende: nicht in den Folgemonat rutschen
+
+
+def werktag_zurueck(d):
+    while d.weekday() >= 5:
+        d -= dt.timedelta(days=1)
+    return d
 
 
 def iso(d):
@@ -215,21 +220,24 @@ def zahltag_aus(ex, ab):
     return plus_werktage(ex, ab[1]) if ab[0] == 'w' else werktag_vor(ex + dt.timedelta(days=ab[1]))
 
 
+def gleiche_periode(a, b, rhythmus):
+    return abs((a - b).days) < TOL.get(rhythmus, 40) / 2
+
+
 def regulaer(termine, rhythmus):
-    """Sonderzahlungen aussortieren: je Periode nur die Zahlung mit dem ueblichen Betrag."""
-    n = PRO_JAHR.get(rhythmus)
-    if not n or not termine:
+    """Sonderzahlungen aussortieren: je Periode nur die Zahlung, deren Betrag am naechsten am ueblichen liegt."""
+    if not PRO_JAHR.get(rhythmus) or not termine:
         return termine
-    tol = TOL.get(rhythmus, 40)
+    bt = sorted(t['betrag'] for t in termine if t.get('betrag'))
+    med = bt[len(bt) // 2] if bt else None
     out = []
     for t in termine:
-        nah = [o for o in out if abs((o['zahl_d'] - t['zahl_d']).days) < tol / 2]
+        nah = [o for o in out if gleiche_periode(o['zahl_d'], t['zahl_d'], rhythmus)]
         if not nah:
             out.append(t)
             continue
-        # zwei Zahlungen in derselben Periode: die mit dem kleineren Betrag gilt als regulaer
         o = nah[0]
-        if (t.get('betrag') or 9e9) < (o.get('betrag') or 9e9):
+        if med and t.get('betrag') and o.get('betrag') and abs(t['betrag'] - med) < abs(o['betrag'] - med):
             out[out.index(o)] = t
     return out
 
@@ -291,7 +299,7 @@ def baue(a, quell, nxt, alt_termine):
     # 2) Vorjahrestermine fortschreiben (bis 2 Jahre zurueck, damit auch neue Monatszahler den Zeitraum fuellen)
     basis = regulaer([t for t in termine if t['zahl_d'] < start + dt.timedelta(days=5)], rh)
     plan = []
-    for t in basis:
+    for t in (basis if rh != 'monatlich' else []):   # Monatszahler: siehe 2b
         ex, za = t['ex_d'], t['zahl_d']
         for _ in range(2):
             ex, za = ein_jahr_spaeter(ex, True), ein_jahr_spaeter(za)
@@ -301,14 +309,10 @@ def baue(a, quell, nxt, alt_termine):
 
     def belegt(za):
         for z in zahl:
-            if z.get('sonder'):
-                continue
-            zd = dat(z['datum'])
-            if rh == 'monatlich' and (zd.year, zd.month) == (za.year, za.month):
+            if not z.get('sonder') and gleiche_periode(dat(z['datum']), za, rh):
                 return True
-            if abs((zd - za).days) < tol / 2:
-                return True
-        return False
+        # Zahlung dieser Periode schon vor dem Zeitraum erfolgt (z. B. 31.10. statt 02.11.)
+        return any(gleiche_periode(t['zahl_d'], za, rh) for t in termine)
     for za, ex, zq in plan:
         if belegt(za):
             continue
@@ -318,6 +322,26 @@ def baue(a, quell, nxt, alt_termine):
             hinweise.append('erwartete Zahlung um den %s fehlt in der Quelle' % za.strftime('%d.%m.%Y'))
             continue
         zahl.append({'datum': iso(za), 'ex': iso(ex), 'betrag': schaetz(za), 'status': 'geschaetzt', 'q': 'plan', **({'zq': 'regel'} if zq == 'regel' else {})})
+
+    # 2b) Monatszahler: jeder Monat ohne Zahlung bekommt den Zahltag des juengsten Musters (gleicher Tag im Monat,
+    #     am Monatsende der letzte Werktag), Ex-Tag mit dem zuletzt beobachteten Abstand
+    if rh == 'monatlich':
+        bek = regulaer([t for t in termine if t['zahl_d'] < ende], rh)
+        if bek:
+            import calendar
+            letzte = max(bek, key=lambda t: t['zahl_d'])
+            lag = (letzte['zahl_d'] - letzte['ex_d']).days
+            tag = letzte['zahl_d'].day
+            monatsende = tag >= calendar.monthrange(letzte['zahl_d'].year, letzte['zahl_d'].month)[1] - 3
+            m0 = start
+            while m0 < ende:
+                lt = calendar.monthrange(m0.year, m0.month)[1]
+                za = m0.replace(day=lt if monatsende else min(tag, lt))
+                za = werktag_zurueck(za) if monatsende or werktag_vor(za).month != m0.month else werktag_vor(za)
+                if za > letzte['zahl_d'] and not any(gleiche_periode(dat(z['datum']), za, rh) for z in zahl if not z.get('sonder')):
+                    zahl.append({'datum': iso(za), 'ex': iso(werktag_zurueck(za - dt.timedelta(days=lag))), 'betrag': schaetz(za), 'status': 'geschaetzt', 'q': 'plan',
+                                 **({'zq': 'regel'} if letzte.get('zq') == 'regel' else {})})
+                m0 = dt.date(m0.year + (m0.month // 12), m0.month % 12 + 1, 1)
 
     # 3) von Hand eingetragene Zahlungen (Quartalspruefung) gehen vor
     for h in a.get('zahlungen', []):
@@ -358,7 +382,7 @@ def baue(a, quell, nxt, alt_termine):
     zahl.sort(key=lambda z: z['datum'])
     plan_bis = iso(ende - dt.timedelta(days=1)) if basis or ist else None
     verlauf = [{'ex': iso(t['ex_d']), 'zahl': iso(t['zahl_d']), **({'betrag': t['betrag']} if t.get('betrag') is not None else {}), **({'zq': 'regel'} if t.get('zq') == 'regel' else {})} for t in termine][-30:]
-    return zahl, verlauf, plan_bis, hinweise
+    return zahl, verlauf, plan_bis, sorted(set(hinweise))
 
 
 def main():
