@@ -220,6 +220,15 @@ def zahltag_aus(ex, ab):
     return plus_werktage(ex, ab[1]) if ab[0] == 'w' else werktag_vor(ex + dt.timedelta(days=ab[1]))
 
 
+BOERSE_WAEHRUNG = {'DE': 'EUR', 'PA': 'EUR', 'AS': 'EUR', 'MI': 'EUR', 'MC': 'EUR', 'SW': 'CHF', 'T': 'JPY', 'AX': 'AUD', 'TO': 'CAD', 'ST': 'SEK', 'HK': 'HKD', 'SI': 'SGD'}
+SYM = {}
+
+
+def sym_suffix(a):
+    s = SYM.get(a.get('id'), '') or ''
+    return s.rsplit('.', 1)[1] if '.' in s else ''
+
+
 def gleiche_periode(a, b, rhythmus):
     return abs((a - b).days) < TOL.get(rhythmus, 40) / 2
 
@@ -286,8 +295,8 @@ def baue(a, quell, nxt, alt_termine):
     # 1) Zahlungen laut Quelle im Zeitraum (gezahlt im laufenden Monat oder angekuendigt)
     ist = [t for t in termine if start <= t['zahl_d'] < ende]
     ist_reg = regulaer(ist, rh)
-    # Betraege der Quelle nur bei US-Werten in USD (Nasdaq); sonst Betrag der gepflegten Schaetzung
-    quell_betrag = a.get('land') == 'USA' and a.get('waehrung') == 'USD'
+    # Betraege der Quelle nur, wenn die Handelswaehrung sicher der Waehrung des Eintrags entspricht; sonst die gepflegte Schaetzung
+    quell_betrag = (a.get('land') == 'USA' and a.get('waehrung') == 'USD') or (sym_suffix(a) in BOERSE_WAEHRUNG and BOERSE_WAEHRUNG[sym_suffix(a)] == a.get('waehrung'))
     zahl = []
     for t in ist:
         sonder = t not in ist_reg
@@ -297,14 +306,21 @@ def baue(a, quell, nxt, alt_termine):
         zahl.append({'datum': iso(t['zahl_d']), 'ex': iso(t['ex_d']), 'betrag': b, 'status': 'bestaetigt', 'q': 'quelle',
                      **({'zq': 'regel'} if t.get('zq') == 'regel' else {}), **({'sonder': True} if sonder else {})})
     # 2) Vorjahrestermine fortschreiben (bis 2 Jahre zurueck, damit auch neue Monatszahler den Zeitraum fuellen)
-    basis = regulaer([t for t in termine if t['zahl_d'] < start + dt.timedelta(days=5)], rh)
+    # Grundlage: die Zahlungen der letzten 12 Monate (aeltere Muster koennen sich geaendert haben)
+    basis = regulaer([t for t in termine if start + dt.timedelta(days=5 - 365) < t['zahl_d'] < start + dt.timedelta(days=5)], rh)
+    soll = PRO_JAHR.get(rh)
+    if soll and len(basis) > soll:
+        # mehr Zahlungen als ueblich (Sonder-, Mini- oder Kapitalrueckzahlungen): die mit dem untypischsten Betrag weglassen
+        bt = sorted(t['betrag'] for t in basis if t.get('betrag'))
+        med = bt[len(bt) // 2] if bt else 0
+        while len(basis) > soll:
+            basis.remove(max(basis, key=lambda t: abs((t.get('betrag') or med) - med) / (med or 1)))
     plan = []
     for t in (basis if rh != 'monatlich' else []):   # Monatszahler: siehe 2b
         ex, za = t['ex_d'], t['zahl_d']
-        for _ in range(2):
-            ex, za = ein_jahr_spaeter(ex, True), ein_jahr_spaeter(za)
-            if start <= za < ende:
-                plan.append((za, ex, t.get('zq')))
+        ex, za = ein_jahr_spaeter(ex, True), ein_jahr_spaeter(za)
+        if start <= za < ende:
+            plan.append((za, ex, t.get('zq')))
     plan.sort(key=lambda x: (x[0], x[1]))
 
     def belegt(za):
@@ -436,6 +452,7 @@ def main():
         except Exception as e:
             fehler.append(a['name'])
             continue
+        SYM[a['id']] = sym or ''
         if not quell and not nxt:
             ohne.append(a['name'])
             continue
