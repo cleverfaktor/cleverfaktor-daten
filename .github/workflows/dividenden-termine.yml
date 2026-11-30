@@ -1,0 +1,43 @@
+name: Dividenden-Termine
+
+# Taeglich: Ex-Tag und Zahltag aller Werte in dividenden.json aktualisieren (tools/dividenden_termine.py).
+# Laeuft nach dem woechentlichen Dividenden-Abgleich (sonntags 04:17 UTC).
+on:
+  schedule:
+    - cron: '23 5 * * *'
+  workflow_dispatch:
+  push:
+    branches: [termine-test]
+    paths: ['tools/dividenden_termine.py', '.github/workflows/dividenden-termine.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dividenden-daten
+  cancel-in-progress: false
+
+jobs:
+  termine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Bibliothek installieren
+        run: pip install yfinance
+      - name: Termine abrufen
+        run: python tools/dividenden_termine.py
+      - name: Aenderungen speichern
+        run: |
+          ZWEIG="${GITHUB_REF_NAME}"
+          git config user.name "cleverfaktor-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add dividenden.json termine-bericht.md tools/tickers.json
+          if git diff --cached --quiet; then echo "Keine Aenderungen"; else
+            git commit -m "Dividenden-Termine $(date +%Y-%m-%d)"
+            git pull --rebase origin "$ZWEIG"
+            git push origin "HEAD:$ZWEIG"
+          fi

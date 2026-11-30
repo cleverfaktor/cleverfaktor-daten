@@ -125,7 +125,8 @@ def main():
         ex, betrag, _ = h[-1]
         # Eigene Daten neuer als die Quelle: liegt schon eine Zahlung NACH dem letzten Ex-Tag der Quelle vor
         # (angekuendigte oder bestaetigte Dividende), bleibt der Eintrag unveraendert.
-        if any(z['datum'] > ex.isoformat() for z in a['zahlungen']):
+        # (nur von Hand gepflegte Zahlungen zaehlen; q = 'plan'/'quelle' erzeugt tools/dividenden_termine.py)
+        if any(z['datum'] > ex.isoformat() for z in a['zahlungen'] if z.get('q') not in ('plan', 'quelle')):
             a['abgerufen'] = HEUTE.isoformat()
             continue
         # ausbleibende Zahlung

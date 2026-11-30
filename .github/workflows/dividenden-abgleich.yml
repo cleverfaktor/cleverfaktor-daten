@@ -11,7 +11,7 @@ permissions:
   issues: write
 
 concurrency:
-  group: dividenden-abgleich
+  group: dividenden-daten
   cancel-in-progress: false
 
 jobs:
