@@ -20,16 +20,27 @@ Keine Anlageberatung.
 
 ## dividenden.json
 
-Daten des Dividendenkalenders (https://cleverfaktor.de/dividendenkalender/).
-Wöchentlich (sonntags) gleicht die GitHub Action „Dividenden-Abgleich“ (`.github/workflows/dividenden-abgleich.yml`,
-`tools/dividenden_abgleich.py`, Ticker in `tools/tickers.json`) die Schätzbeträge mit einer kostenlosen Datenquelle ab,
-entfernt vergangene Zahlungen und schreibt Auffälligkeiten nach `auffaelligkeiten.md` (und in ein GitHub-Ticket mit dem
-Label `dividenden-pruefung`). Termine, bestätigte Zahlungen und Dividendenhinweise prüft Claude quartalsweise anhand
-dieser Liste. Schema je Aktie unverändert wie im
-früheren PHP-Datenblock (id, name, isin, waehrung, land, qst, rhythmus,
-zahlungen, schaetzung_monate, schaetzung_betrag, optional schaetzung_nach_monat,
-zusatz_monate, zusatz_betrag, aenderung, quelle, abgerufen).
-Die `id` einer Aktie nie ändern (Besucher verlieren sonst ihren Eintrag).
+Daten des Dividendenkalenders CleverDividende (https://cleverfaktor.de/dividendenkalender/).
+
+- **Termine, täglich** (GitHub Action „Dividenden-Termine“, `.github/workflows/dividenden-termine.yml`,
+  `tools/dividenden_termine.py`): baut für jeden Wert die Zahlungen des laufenden Monats und der nächsten 11 Monate
+  mit **Ex-Tag und Zahltag** neu auf. Quelle für die Zahltag-Historie und angekündigte Termine: stockanalysis.com
+  (alle Börsen), Reserve Nasdaq (nur Nasdaq-Werte) und Yahoo Finance. Noch nicht angekündigte Zahlungen bekommen
+  die Termine des Vorjahres (Wochenende → nächster Werktag, ohne in den Folgemonat zu rutschen; Monatszahler nach
+  dem jüngsten Muster). Bericht: `termine-bericht.md`.
+- **Beträge, wöchentlich** (GitHub Action „Dividenden-Abgleich“, sonntags, `tools/dividenden_abgleich.py`, Ticker in
+  `tools/tickers.json`): gleicht die Schätzbeträge ab und schreibt Auffälligkeiten nach `auffaelligkeiten.md`
+  (und in ein GitHub-Ticket mit dem Label `dividenden-pruefung`).
+- Felder je Wert: id, name, isin, waehrung, land, qst, rhythmus, zahlungen, schaetzung_monate, schaetzung_betrag,
+  optional schaetzung_nach_monat, zusatz_monate, zusatz_betrag, aenderung, quelle, abgerufen,
+  `termine` (Verlauf Ex-Tag/Zahltag, höchstens 30), `termine_stand`, `plan_bis` (bis dahin sind die Zahlungen
+  vollständig; danach nutzt das Plugin die Monatsschätzung).
+- Zahlung: `datum` (Zahltag JJJJ-MM-TT), `ex` (Ex-Tag), `betrag`, `status` (`bestaetigt` = angekündigt,
+  `geschaetzt` = erwartet), `q` (`quelle` = laut Quelle, `plan` = Vorjahrestermin; ohne `q` = von Hand gepflegt),
+  optional `zq: "regel"` (Zahltag aus dem Ex-Tag abgeleitet), `sub` (z. B. „Sonderdividende“), `hand`.
+- **Von Hand gepflegte Zahlungen** (Quartalsprüfung) ohne `q` gehen immer vor und bleiben stehen. Einträge mit
+  `q` werden täglich neu berechnet – nicht von Hand ändern.
+- Die `id` eines Werts nie ändern (Besucher verlieren sonst ihren Eintrag).
 
 ## amex.json
 
