@@ -1,6 +1,6 @@
 # Dividenden-Termine 30.11.2026
 
-Termine aktualisiert: 230 von 232 Werten. Zahlungen im Zeitraum: 854, davon mit Zahltag 854, mit Ex-Tag 852, angekuendigt 147, Zahltag aus Ex-Tag abgeleitet 614.
+Termine aktualisiert: 230 von 232 Werten. Zahlungen im Zeitraum: 853, davon mit Zahltag 853, mit Ex-Tag 851, angekuendigt 142, Zahltag aus Ex-Tag abgeleitet 615.
 
 ## Nicht abrufbar (2)
 
