@@ -33,6 +33,8 @@ MAX_FEHLER_ANTEIL = 0.25
 PAUSE = float(os.environ.get('CF_PAUSE', '0.5'))
 
 # Ueblicher Abstand Ex-Tag -> Zahltag, wenn die Quelle keinen Zahltag nennt: ('w', Werktage) oder ('k', Kalendertage)
+# Groesster plausibler Abstand Ex-Tag -> Zahltag (Tage); laengere Angaben der Quelle werden verworfen
+MAX_ABSTAND = {'Japan': 110, 'Südkorea': 60, 'Taiwan': 60, 'Australien': 50, 'Großbritannien': 60, 'Irland': 60}
 ABSTAND_LAND = {
     'Deutschland': ('w', 2), 'Frankreich': ('w', 2), 'Italien': ('w', 2), 'Spanien': ('w', 2), 'Schweiz': ('w', 2),
     'Schweden': ('w', 3), 'Niederlande': ('k', 21), 'Großbritannien': ('k', 28), 'Irland': ('k', 28),
@@ -90,7 +92,10 @@ def nasdaq(sym):
     """[(ex, zahl|None, betrag)] laut Nasdaq, nur US-Werte. Enthaelt auch angekuendigte Zahlungen."""
     url = 'https://api.nasdaq.com/api/quote/%s/dividends?assetclass=stocks' % sym.replace('-', '.')
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36', 'Accept': 'application/json, text/plain, */*', 'Accept-Language': 'en-US,en;q=0.9', 'Origin': 'https://www.nasdaq.com', 'Referer': 'https://www.nasdaq.com/'})
-    j = json.load(urllib.request.urlopen(req, timeout=20))
+    raw = urllib.request.urlopen(req, timeout=20).read()
+    j = json.loads(raw)
+    if os.environ.get('CF_DEBUG') and sym in ('KO', 'AAPL', 'MAIN'):
+        print('NASDAQ', sym, raw[:600])
     rows = (((j or {}).get('data') or {}).get('dividends') or {}).get('rows') or []
     out = []
     for r in rows:
@@ -161,7 +166,7 @@ def mock(ticker):
 
 def abstand(a, termine):
     """Abstand Ex -> Zahltag fuer diese Aktie: Median der bekannten Paare aus der Quelle, sonst Landesregel."""
-    paare = sorted((t['zahl_d'] - t['ex_d']).days for t in termine if t.get('zahl_d') and t.get('zq') != 'regel' and 0 <= (t['zahl_d'] - t['ex_d']).days < 120)
+    paare = sorted((t['zahl_d'] - t['ex_d']).days for t in termine if t.get('zahl_d') and t.get('zq') != 'regel')
     if paare:
         return ('k', paare[len(paare) // 2])
     return ABSTAND_LAND.get(a.get('land', ''), ('k', 14))
@@ -198,17 +203,21 @@ def baue(a, quell, nxt, alt_termine):
     for t in alt_termine or []:
         ex = dat(t.get('ex'))
         if ex:
-            tm[ex] = {'ex_d': ex, 'zahl_d': dat(t.get('zahl')), 'betrag': t.get('betrag'), 'zq': t.get('zq')}
+            tm[ex] = {'ex_d': ex, 'zahl_d': None if t.get('zq') == 'regel' else dat(t.get('zahl')), 'betrag': t.get('betrag')}
+    mx = MAX_ABSTAND.get(a.get('land', ''), 45)
+
+    def plausibel(ex, za):
+        return za and 0 <= (za - ex).days <= mx
     for ex, za, b in quell:
         e = tm.get(ex) or {'ex_d': ex}
-        if za:
+        if plausibel(ex, za):
             e['zahl_d'], e['zq'] = za, None
         if b is not None:
             e['betrag'] = round(b, 6)
         tm[ex] = e
     if nxt and nxt[0]:
         e = tm.get(nxt[0]) or {'ex_d': nxt[0], 'betrag': None}
-        if nxt[1]:
+        if plausibel(nxt[0], nxt[1]):
             e['zahl_d'], e['zq'] = nxt[1], None
         tm[nxt[0]] = e
     termine = sorted(tm.values(), key=lambda t: t['ex_d'])

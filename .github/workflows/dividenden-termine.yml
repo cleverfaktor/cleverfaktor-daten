@@ -29,6 +29,8 @@ jobs:
       - name: Bibliothek installieren
         run: pip install yfinance
       - name: Termine abrufen
+        env:
+          CF_DEBUG: ${{ github.ref_name == 'termine-test' && '1' || '' }}
         run: python tools/dividenden_termine.py
       - name: Aenderungen speichern
         run: |
