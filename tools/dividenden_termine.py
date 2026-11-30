@@ -114,6 +114,45 @@ def nasdaq(sym):
     return sorted(out)
 
 
+SA_BOERSE = {'DE': 'etr', 'PA': 'epa', 'AS': 'ams', 'MI': 'bit', 'MC': 'bme', 'SW': 'swx', 'L': 'lon', 'TO': 'tsx',
+             'AX': 'asx', 'T': 'tyo', 'HK': 'hkg', 'SI': 'sgx', 'ST': 'sto', 'KS': 'krx', 'TW': 'tpe', 'BR': 'ebr',
+             'CO': 'cph', 'OL': 'osl', 'HE': 'hel', 'VI': 'vie', 'LS': 'els'}
+
+
+def stockanalysis(sym):
+    """[(ex, zahl|None, betrag|None)] laut stockanalysis.com (Ex-Tag, Stichtag, Zahltag je Zahlung, alle Boersen)."""
+    import re, html
+    if '.' in sym:
+        base, suf = sym.rsplit('.', 1)
+        b = SA_BOERSE.get(suf)
+        if not b:
+            return []
+        url = 'https://stockanalysis.com/quote/%s/%s/dividend/' % (b, base.replace('-', '.'))
+    else:
+        url = 'https://stockanalysis.com/stocks/%s/dividend/' % sym.lower().replace('-', '.')
+    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36', 'Accept': 'text/html', 'Accept-Language': 'en-US,en;q=0.9'})
+    t = urllib.request.urlopen(req, timeout=25).read().decode('utf-8', 'replace')
+    i = t.find('Dividend History')
+    tab = t[i:] if i > -1 else t
+    out = []
+    MO = r'(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)'
+    for row in re.findall(r'<tr[^>]*>(.*?)</tr>', tab, re.S)[:40]:
+        cells = [html.unescape(re.sub(r'<[^>]+>', '', c)).strip() for c in re.findall(r'<td[^>]*>(.*?)</td>', row, re.S)]
+        if len(cells) < 4:
+            continue
+        def p(x):
+            m = re.match(MO + r' \d{1,2}, \d{4}$', x)
+            return dt.datetime.strptime(x, '%b %d, %Y').date() if m else None
+        ex, za = p(cells[0]), p(cells[3])
+        m = re.search(r'([0-9]+(?:\.[0-9]+)?)', cells[1].replace(',', ''))
+        b = float(m.group(1)) if m else None
+        if ex and ex >= HEUTE - dt.timedelta(days=760):
+            out.append((ex, za, b))
+    if os.environ.get('CF_DEBUG') and sym in ('KO', 'ALV.DE', 'NESN.SW', 'MAIN', '7203.T', 'ULVR.L'):
+        print('SA', sym, url, len(t), out[:4])
+    return sorted(out)
+
+
 def yahoo(ticker):
     """([(ex, None, betrag)], naechster (ex, zahl) oder None) laut Yahoo."""
     import yfinance as yf
@@ -327,6 +366,7 @@ def main():
     T = json.load(open(TICKER, encoding='utf-8'))
     vorher = json.dumps(d, ensure_ascii=False, sort_keys=True)
     n, fehler, ohne, bericht, t_neu = 0, [], [], [], False
+    zaehl = {'sa': 0, 'sa_fehler': 0, 'nasdaq': 0}
     for a in d['aktien']:
         if a.get('rhythmus') in ('keine Schätzung', 'unregelmäßig'):
             continue
@@ -346,11 +386,20 @@ def main():
                 if not sym:
                     raise RuntimeError('kein Ticker')
                 us = '.' not in sym and a.get('land') == 'USA'
-                if us:
+                try:
+                    quell = stockanalysis(sym)
+                except Exception as e:
+                    quell = []
+                    zaehl['sa_fehler'] += 1
+                if quell:
+                    zaehl['sa'] += 1
+                if not quell and us:
                     try:
                         quell = nasdaq(sym)
+                        if quell:
+                            zaehl['nasdaq'] += 1
                     except Exception as e:
-                        bericht.append('- %s: Nasdaq nicht erreichbar (%s), Yahoo genutzt' % (a['name'], type(e).__name__))
+                        pass
                 if not quell:
                     hist, nxt = yahoo(sym)
                     quell = hist
@@ -398,6 +447,7 @@ def main():
     z_regel = sum(1 for z in z_all if z.get('zq') == 'regel')
     z_best = sum(1 for z in z_all if z.get('status') == 'bestaetigt')
     kopf = ['# Dividenden-Termine %s' % HEUTE.strftime('%d.%m.%Y'), '',
+            'Quellen: Zahltag-Historie fuer %d Werte (stockanalysis), %d (Nasdaq), sonst Yahoo; Abruffehler stockanalysis: %d.' % (zaehl['sa'], zaehl['nasdaq'], zaehl['sa_fehler']), '',
             'Termine aktualisiert: %d von %d Werten. Zahlungen im Zeitraum: %d, davon mit Zahltag %d, mit Ex-Tag %d, angekuendigt %d, Zahltag aus Ex-Tag abgeleitet %d.' % (mit, n, len(z_all), z_tag, z_ex, z_best, z_regel), '']
     if fehler:
         kopf += ['## Nicht abrufbar (%d)' % len(fehler), ''] + ['- ' + x for x in fehler] + ['']
@@ -406,7 +456,7 @@ def main():
     if bericht:
         kopf += ['## Hinweise (%d)' % len(bericht), ''] + bericht + ['']
     open(BERICHT, 'w', encoding='utf-8').write('\n'.join(kopf))
-    print(kopf[2])
+    print(kopf[2]); print(kopf[4])
     return 0
 
 
