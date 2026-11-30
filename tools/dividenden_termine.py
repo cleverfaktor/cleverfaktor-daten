@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Termine (Ex-Tag und Zahltag) fuer den Dividendenkalender von cleverfaktor.de.
 
-Laeuft taeglich (GitHub Action "Dividenden-Termine"). Fuer jede Aktie und jeden ETF in dividenden.json:
+Laeuft woechentlich sonntags (GitHub Action "Dividenden-Termine"). Fuer jede Aktie und jeden ETF in dividenden.json:
 
 1. Termine der letzten zwei Jahre und angekuendigte Termine holen
    - USA: Nasdaq-Dividendenhistorie (Ex-Tag, Zahltag, Betrag, auch bereits angekuendigte Zahlungen)

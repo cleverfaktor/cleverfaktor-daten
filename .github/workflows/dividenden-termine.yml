@@ -1,10 +1,10 @@
 name: Dividenden-Termine
 
-# Taeglich: Ex-Tag und Zahltag aller Werte in dividenden.json aktualisieren (tools/dividenden_termine.py).
+# Woechentlich (sonntags 05:23 UTC, nach dem Dividenden-Abgleich um 04:17 UTC): Ex-Tag und Zahltag aller Werte in dividenden.json aktualisieren (tools/dividenden_termine.py).
 # Laeuft nach dem woechentlichen Dividenden-Abgleich (sonntags 04:17 UTC).
 on:
   schedule:
-    - cron: '23 5 * * *'
+    - cron: '23 5 * * 0'
   workflow_dispatch:
   push:
     branches: [main]

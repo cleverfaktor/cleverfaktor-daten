@@ -22,7 +22,7 @@ Keine Anlageberatung.
 
 Daten des Dividendenkalenders CleverDividende (https://cleverfaktor.de/dividendenkalender/).
 
-- **Termine, täglich** (GitHub Action „Dividenden-Termine“, `.github/workflows/dividenden-termine.yml`,
+- **Termine, wöchentlich sonntags** (GitHub Action „Dividenden-Termine“, nach dem Betrags-Abgleich, `.github/workflows/dividenden-termine.yml`,
   `tools/dividenden_termine.py`): baut für jeden Wert die Zahlungen des laufenden Monats und der nächsten 11 Monate
   mit **Ex-Tag und Zahltag** neu auf. Quelle für die Zahltag-Historie und angekündigte Termine: stockanalysis.com
   (alle Börsen), Reserve Nasdaq (nur Nasdaq-Werte) und Yahoo Finance. Noch nicht angekündigte Zahlungen bekommen
@@ -39,7 +39,7 @@ Daten des Dividendenkalenders CleverDividende (https://cleverfaktor.de/dividende
   `geschaetzt` = erwartet), `q` (`quelle` = laut Quelle, `plan` = Vorjahrestermin; ohne `q` = von Hand gepflegt),
   optional `zq: "regel"` (Zahltag aus dem Ex-Tag abgeleitet), `sub` (z. B. „Sonderdividende“), `hand`.
 - **Von Hand gepflegte Zahlungen** (Quartalsprüfung) ohne `q` gehen immer vor und bleiben stehen. Einträge mit
-  `q` werden täglich neu berechnet – nicht von Hand ändern.
+  `q` werden bei jedem Lauf neu berechnet – nicht von Hand ändern.
 - Die `id` eines Werts nie ändern (Besucher verlieren sonst ihren Eintrag).
 
 ## amex.json
