@@ -6,6 +6,9 @@ on:
   schedule:
     - cron: '23 5 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['tools/dividenden_termine.py']
 
 permissions:
   contents: write

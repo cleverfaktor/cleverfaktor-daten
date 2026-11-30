@@ -305,59 +305,104 @@ def baue(a, quell, nxt, alt_termine):
             continue
         zahl.append({'datum': iso(t['zahl_d']), 'ex': iso(t['ex_d']), 'betrag': b, 'status': 'bestaetigt', 'q': 'quelle',
                      **({'zq': 'regel'} if t.get('zq') == 'regel' else {}), **({'sonder': True} if sonder else {})})
-    # 2) Vorjahrestermine fortschreiben (bis 2 Jahre zurueck, damit auch neue Monatszahler den Zeitraum fuellen)
-    # Grundlage: die Zahlungen der letzten 12 Monate (aeltere Muster koennen sich geaendert haben)
-    basis = regulaer([t for t in termine if start + dt.timedelta(days=5 - 365) < t['zahl_d'] < start + dt.timedelta(days=5)], rh)
-    soll = PRO_JAHR.get(rh)
-    if soll and len(basis) > soll:
-        # mehr Zahlungen als ueblich (Sonder-, Mini- oder Kapitalrueckzahlungen): die mit dem untypischsten Betrag weglassen
-        bt = sorted(t['betrag'] for t in basis if t.get('betrag'))
-        med = bt[len(bt) // 2] if bt else 0
-        while len(basis) > soll:
-            basis.remove(max(basis, key=lambda t: abs((t.get('betrag') or med) - med) / (med or 1)))
-    plan = []
-    for t in (basis if rh != 'monatlich' else []):   # Monatszahler: siehe 2b
-        ex, za = t['ex_d'], t['zahl_d']
-        ex, za = ein_jahr_spaeter(ex, True), ein_jahr_spaeter(za)
-        if start <= za < ende:
-            plan.append((za, ex, t.get('zq')))
-    plan.sort(key=lambda x: (x[0], x[1]))
-
-    def belegt(za):
-        for z in zahl:
-            if not z.get('sonder') and gleiche_periode(dat(z['datum']), za, rh):
-                return True
-        # Zahlung dieser Periode schon vor dem Zeitraum erfolgt (z. B. 31.10. statt 02.11.)
-        return any(gleiche_periode(t['zahl_d'], za, rh) for t in termine)
-    for za, ex, zq in plan:
-        if belegt(za):
+    # 2) Noch nicht angekuendigte Zahlungen aus den LETZTEN Zahlungen fortschreiben (Peters Vorgabe 30.11.2026):
+    #    Rhythmus aus den Abstaenden der juengsten regulaeren Zahlungen (monatlich/quartalsweise/halbjaehrlich/jaehrlich),
+    #    ab der letzten bekannten Zahlung im Rhythmus weiter. Tag: Zahltag desselben Monats im Vorjahr, wenn es ihn
+    #    im gleichen Rhythmus gab, sonst der Tag im Monat der letzten Zahlung (am Monatsende der letzte Werktag).
+    #    So wechselt z. B. SL Green (bis 12/2025 monatlich, seit 2026 quartalsweise) automatisch richtig.
+    import calendar
+    bek = sorted([t for t in termine if t['zahl_d'] < ende], key=lambda t: t['zahl_d'])
+    # regulaere Zahlungen: Mini-Zahlungen (unter 25 % des ueblichen Betrags) raus, je Periode (< 20 Tage) eine Zahlung
+    bt = sorted(t['betrag'] for t in bek[-8:] if t.get('betrag'))
+    med = bt[len(bt) // 2] if bt else None
+    reg = []
+    for i, t in enumerate(bek):
+        # Mini-Zusatzzahlung (z. B. Iberdrola 0,005 EUR): unter 25 % des ueblichen Betrags UND binnen 60 Tagen eine weitere Zahlung
+        nah = [o for o in bek if o is not t and abs((o['zahl_d'] - t['zahl_d']).days) < 60]
+        if med and t.get('betrag') is not None and t['betrag'] < 0.25 * med and nah:
             continue
-        if za < HEUTE - dt.timedelta(days=3) and not any(dat(z['datum']).month == za.month for z in zahl):
-            # Vorjahrestermin liegt schon zurueck, aber die Quelle kennt (noch) keine Zahlung: Monat ohne Tag
-            # nicht erfinden, Hinweis an die Pruefung
-            hinweise.append('erwartete Zahlung um den %s fehlt in der Quelle' % za.strftime('%d.%m.%Y'))
+        if reg and (t['zahl_d'] - reg[-1]['zahl_d']).days < 20:
+            o = reg[-1]
+            if med and t.get('betrag') and o.get('betrag') and abs(t['betrag'] - med) < abs(o['betrag'] - med):
+                reg[-1] = t
             continue
-        zahl.append({'datum': iso(za), 'ex': iso(ex), 'betrag': schaetz(za), 'status': 'geschaetzt', 'q': 'plan', **({'zq': 'regel'} if zq == 'regel' else {})})
+        reg.append(t)
+    if reg:
+        letzte = reg[-1]
+        L = letzte['zahl_d']
+        jahr = [t for t in reg if L - dt.timedelta(days=350) < t['zahl_d'] <= L]
+        vorjahr = [t for t in reg if L - dt.timedelta(days=715) < t['zahl_d'] <= L - dt.timedelta(days=350)]
+        gaps = [(reg[i]['zahl_d'] - reg[i - 1]['zahl_d']).days for i in range(max(1, len(reg) - 2), len(reg))]
+        g = sorted(gaps)[len(gaps) // 2] if gaps else (365 // max(1, PRO_JAHR.get(rh, 1)))
+        schritt = 1 if g < 45 else 3 if g < 135 else 6 if g < 270 else 12
+        n = 12 // schritt
+        # Rhythmuswechsel (z. B. SL Green: bis 12/2025 monatlich, seit 2026 quartalsweise; UDR umgekehrt):
+        # Anzahl Zahlungen im letzten Jahr weicht deutlich vom Jahr davor ab -> nur das neue Muster verwenden
+        wechsel = bool(vorjahr) and abs(len(jahr) - len(vorjahr)) >= max(2, len(vorjahr) // 3)
+        if wechsel:
+            soll = schritt * 30.44
+            w = [letzte]
+            for t in reversed(reg[:-1]):
+                r = (w[0]['zahl_d'] - t['zahl_d']).days / soll
+                if not (0.6 <= r <= 1.6):
+                    break
+                # gehoert t selbst noch zum alten Muster (enger/weiter Abstand zu seinem Vorgaenger)?
+                i = reg.index(t)
+                if i > 0:
+                    r0 = (t['zahl_d'] - reg[i - 1]['zahl_d']).days / soll
+                    if not (0.6 <= r0 <= 1.6) and len(w) >= 2:
+                        break
+                w.insert(0, t)
+            jahr = w
+        # mehr Zahlungen als ueblich (Sonder-/Kapitalrueckzahlungen): untypischste Betraege weglassen
+        soll_n = max(n, len(vorjahr)) if not wechsel else n
+        while len(jahr) > soll_n:
+            mj = sorted(t.get('betrag') or 0 for t in jahr)[len(jahr) // 2]
+            jahr.remove(max(jahr, key=lambda t: abs((t.get('betrag') or mj) - mj)))
+        bj = [t['betrag'] for t in jahr if t.get('betrag')]
+        schwankend = schritt >= 6 or (len(bj) > 1 and max(bj) > 1.2 * min(bj))
+        lag = max(0, (letzte['zahl_d'] - letzte['ex_d']).days)
+        tag = L.day
+        monatsende = tag >= calendar.monthrange(L.year, L.month)[1] - 3
+        # Toleranz: halber kleinster Abstand zwischen den Zahlungen des Musters (unregelmaessige Termine wie Juni/September)
+        ab_j = [(jahr[i]['zahl_d'] - jahr[i - 1]['zahl_d']).days for i in range(1, len(jahr))]
+        tol_tage = max(10, (min(ab_j) if ab_j else schritt * 30.44) / 2)
 
-    # 2b) Monatszahler: jeder Monat ohne Zahlung bekommt den Zahltag des juengsten Musters (gleicher Tag im Monat,
-    #     am Monatsende der letzte Werktag), Ex-Tag mit dem zuletzt beobachteten Abstand
-    if rh == 'monatlich':
-        bek = regulaer([t for t in termine if t['zahl_d'] < ende], rh)
-        if bek:
-            import calendar
-            letzte = max(bek, key=lambda t: t['zahl_d'])
-            lag = (letzte['zahl_d'] - letzte['ex_d']).days
-            tag = letzte['zahl_d'].day
-            monatsende = tag >= calendar.monthrange(letzte['zahl_d'].year, letzte['zahl_d'].month)[1] - 3
-            m0 = start
-            while m0 < ende:
-                lt = calendar.monthrange(m0.year, m0.month)[1]
+        def eintragen(za, ex, zq, vb):
+            if not (start <= za < ende):
+                return
+            if any(not z.get('sonder') and abs((dat(z['datum']) - za).days) < tol_tage for z in zahl):
+                return
+            if za < HEUTE - dt.timedelta(days=3):
+                hinweise.append('erwartete Zahlung um den %s fehlt in der Quelle' % za.strftime('%d.%m.%Y'))
+            if quell_betrag and letzte.get('betrag'):
+                # schwankende Betraege (Zwischen-/Schlussdividende, ETF-Quartale): Betrag desselben Zeitpunkts im Vorjahr
+                b = vb if (vb and schwankend) else letzte['betrag']
+            else:
+                b = schaetz(za)
+            zahl.append({'datum': iso(za), 'ex': iso(ex), 'betrag': b, 'status': 'geschaetzt', 'q': 'plan', **({'zq': 'regel'} if zq == 'regel' else {})})
+
+        # a) Zahlungen des letzten Jahres mit ihren echten Terminen ein (bzw. zwei) Jahre weiter
+        for t in jahr:
+            za, ex = t['zahl_d'], t['ex_d']
+            for _ in range(2):
+                za, ex = ein_jahr_spaeter(za), ein_jahr_spaeter(ex, True)
+                eintragen(za, ex, t.get('zq'), t.get('betrag'))
+        # b) nach einem Rhythmuswechsel bzw. bei zu wenig Verlauf: Luecken im Rhythmus ab der letzten Zahlung fuellen
+        if wechsel or len(jahr) < n:
+            y, m = L.year, L.month
+            while True:
+                m += schritt
+                y, m = y + (m - 1) // 12, (m - 1) % 12 + 1
+                m0 = dt.date(y, m, 1)
+                if m0 >= ende:
+                    break
+                lt = calendar.monthrange(y, m)[1]
                 za = m0.replace(day=lt if monatsende else min(tag, lt))
-                za = werktag_zurueck(za) if monatsende or werktag_vor(za).month != m0.month else werktag_vor(za)
-                if za > letzte['zahl_d'] and not any(gleiche_periode(dat(z['datum']), za, rh) for z in zahl if not z.get('sonder')):
-                    zahl.append({'datum': iso(za), 'ex': iso(werktag_zurueck(za - dt.timedelta(days=lag))), 'betrag': schaetz(za), 'status': 'geschaetzt', 'q': 'plan',
-                                 **({'zq': 'regel'} if letzte.get('zq') == 'regel' else {})})
-                m0 = dt.date(m0.year + (m0.month // 12), m0.month % 12 + 1, 1)
+                za = werktag_zurueck(za) if monatsende or werktag_vor(za).month != m else werktag_vor(za)
+                eintragen(za, werktag_zurueck(za - dt.timedelta(days=lag)), letzte.get('zq'), None)
+        zahl.sort(key=lambda z: z['datum'])
+    bek = reg
 
     # 3) von Hand eingetragene Zahlungen (Quartalspruefung) gehen vor
     for h in a.get('zahlungen', []):
@@ -396,7 +441,7 @@ def baue(a, quell, nxt, alt_termine):
         if z.pop('sonder', None):
             z['sub'] = 'Sonderdividende'
     zahl.sort(key=lambda z: z['datum'])
-    plan_bis = iso(ende - dt.timedelta(days=1)) if basis or ist else None
+    plan_bis = iso(ende - dt.timedelta(days=1)) if bek or ist else None
     verlauf = [{'ex': iso(t['ex_d']), 'zahl': iso(t['zahl_d']), **({'betrag': t['betrag']} if t.get('betrag') is not None else {}), **({'zq': 'regel'} if t.get('zq') == 'regel' else {})} for t in termine][-30:]
     return zahl, verlauf, plan_bis, sorted(set(hinweise))
 
