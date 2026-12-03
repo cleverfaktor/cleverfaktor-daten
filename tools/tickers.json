@@ -765,5 +765,11 @@
   "t": null,
   "grund": "ETF",
   "tt": "ISFA.AS"
+ },
+ "marvell-technology": {
+  "t": "MRVL"
+ },
+ "texas-roadhouse": {
+  "t": "TXRH"
  }
 }
