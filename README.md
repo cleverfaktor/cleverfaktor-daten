@@ -42,6 +42,11 @@ Daten des Dividendenkalenders CleverDividende (https://cleverfaktor.de/dividende
   `q` werden bei jedem Lauf neu berechnet – nicht von Hand ändern.
 - Die `id` eines Werts nie ändern (Besucher verlieren sonst ihren Eintrag).
 
+### Quellensteuer-Tabelle (`quellensteuer`, seit 04.12.2026)
+- `quellensteuer`: Liste je Land mit `land`, `satz` (endgültig verbleibender Satz in %, mit dem CleverDividende bei „nach Quellensteuer“ rechnet), optional `einbehalt` (was zunächst einbehalten wird, Text) und `hinweis`. `quellensteuer_stand` = Datum der letzten Prüfung (JJJJ-MM-TT).
+- CleverDividende zeigt die Tabelle unter „Hilfe & FAQ“. Der `qst`-Wert je Aktie muss zum `satz` ihres Landes passen (Ausnahmen wie Australien „fully franked“ stehen im `hinweis`).
+- Wird von der Quartalsprüfung kontrolliert; die Actions ändern sie nicht.
+
 ## amex.json
 
 Inhalte des Amex-Kreditkarten-Vergleichs. Monatlich am 5. automatisch geprüft.

@@ -21122,5 +21122,98 @@
    "isin": "US03703U1079",
    "name": "Anthropic"
   }
- ]
+ ],
+ "quellensteuer": [
+  {
+   "land": "Deutschland",
+   "satz": 0,
+   "hinweis": "Keine ausländische Quellensteuer. Die deutsche Steuer behält dein Broker ein."
+  },
+  {
+   "land": "USA",
+   "satz": 15,
+   "einbehalt": "15 % mit gültigem Formular W-8BEN, ohne Formular 30 %"
+  },
+  {
+   "land": "Schweiz",
+   "satz": 15,
+   "einbehalt": "35 %",
+   "hinweis": "Der Mehrbetrag (20 %) lässt sich nur auf Antrag bei der Schweizer Steuerverwaltung erstatten."
+  },
+  {
+   "land": "Italien",
+   "satz": 15,
+   "einbehalt": "26 %",
+   "hinweis": "Der Mehrbetrag lässt sich nur auf Antrag erstatten."
+  },
+  {
+   "land": "Spanien",
+   "satz": 15,
+   "einbehalt": "19 %",
+   "hinweis": "Der Mehrbetrag lässt sich nur auf Antrag erstatten."
+  },
+  {
+   "land": "Kanada",
+   "satz": 15,
+   "einbehalt": "25 %",
+   "hinweis": "Der Mehrbetrag lässt sich nur auf Antrag erstatten."
+  },
+  {
+   "land": "Schweden",
+   "satz": 15
+  },
+  {
+   "land": "Niederlande",
+   "satz": 15
+  },
+  {
+   "land": "Japan",
+   "satz": 15
+  },
+  {
+   "land": "Südkorea",
+   "satz": 15
+  },
+  {
+   "land": "Frankreich",
+   "satz": 12.8
+  },
+  {
+   "land": "Irland",
+   "satz": 25,
+   "hinweis": "0 % mit Befreiungserklärung (Formular V2A), sofern die Depotbank sie anbietet; sonst Erstattung innerhalb von 48 Monaten möglich."
+  },
+  {
+   "land": "Taiwan",
+   "satz": 21,
+   "hinweis": "Der Abkommenssatz von 10 % gilt nur nach Erstattungsantrag."
+  },
+  {
+   "land": "China",
+   "satz": 10
+  },
+  {
+   "land": "Australien",
+   "satz": 0,
+   "hinweis": "0 % bei voll mit Steuergutschrift ausgeschütteten Dividenden (fully franked), sonst 15 %."
+  },
+  {
+   "land": "Großbritannien",
+   "satz": 0
+  },
+  {
+   "land": "Singapur",
+   "satz": 0
+  },
+  {
+   "land": "Hongkong",
+   "satz": 0
+  },
+  {
+   "land": "ETFs mit Fondssitz Irland oder Deutschland",
+   "satz": 0,
+   "hinweis": "Auf Ausschüttungen dieser ETFs fällt keine ausländische Quellensteuer an."
+  }
+ ],
+ "quellensteuer_stand": "2026-11-02"
 }
