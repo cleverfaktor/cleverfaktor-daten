@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-11-26T18:25:00+01:00",
- "stand": "2026-11-26",
+ "updated": "2026-12-04T23:00:00+01:00",
+ "stand": "2026-12-04",
  "anbieter": [
   "tr",
   "tp",
@@ -13,7 +13,8 @@
   "tg",
   "xtb",
   "jt",
-  "et"
+  "et",
+  "fx"
  ],
  "rows": [
   {
@@ -86,6 +87,12 @@
      {
       "t": "text",
       "v": "Social Trading mit CopyTrader, Aktien, ETFs und echte Kryptos, Konto in US-Dollar"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "Direktbroker mit fester Orderprovision, 0-€-Sparplänen und vielen Börsen"
      }
     ]
    ]
@@ -188,6 +195,16 @@
       "t": "nooffer",
       "v": "Keine bestätigte Neukundenaktion"
      }
+    ],
+    [
+     {
+      "t": "offer",
+      "v": "20 Trades ohne Orderprovision"
+     },
+     {
+      "t": "sub",
+      "v": "in den ersten 3 Monaten nach Eröffnung · Fremdkosten fallen weiter an · ohne festes Enddatum"
+     }
     ]
    ]
   },
@@ -277,6 +294,12 @@
      {
       "t": "sub",
       "v": "Auszahlung vom USD-Konto 5 $"
+     }
+    ],
+    [
+     {
+      "t": "best",
+      "v": "0 €"
      }
     ]
    ]
@@ -394,6 +417,16 @@
       "t": "sub",
       "v": "ETFs 0 € · einige Börsen 2 $ (u. a. Hongkong, Tokio) · zzgl. Währungsumtausch EUR→USD 0,75 %"
      }
+    ],
+    [
+     {
+      "t": "main",
+      "v": "5,90 €"
+     },
+     {
+      "t": "sub",
+      "v": "zzgl. 2,00 € Fremdkostenpauschale (Tradegate, gettex, L&S, Quotrix) bzw. Börsenentgelt · Premium-ETFs ab 1.000 €: 0 € Provision"
+     }
     ]
    ]
   },
@@ -510,6 +543,16 @@
       "t": "sub",
       "v": "zzgl. 0,75 % Umtausch, wenn in US-Dollar gekauft wird"
      }
+    ],
+    [
+     {
+      "t": "main",
+      "v": "7,90 €"
+     },
+     {
+      "t": "sub",
+      "v": "5,90 € + 2,00 € Fremdkostenpauschale, z. B. Tradegate oder gettex"
+     }
     ]
    ]
   },
@@ -624,6 +667,16 @@
      {
       "t": "sub",
       "v": "u. a. NYSE, Nasdaq, LSE · 2 $ an einigen Börsen · zzgl. Währungsumtausch"
+     }
+    ],
+    [
+     {
+      "t": "main",
+      "v": "5,90 €"
+     },
+     {
+      "t": "sub",
+      "v": "wie im Inland, zzgl. Fremdspesen · USA/Kanada über 40.000 € + 0,04 %"
      }
     ]
    ]
@@ -741,6 +794,16 @@
       "t": "sub",
       "v": "rund 700 ETFs und 6.000 Aktien sparplanfähig"
      }
+    ],
+    [
+     {
+      "t": "best",
+      "v": "0 € · ab 25 €"
+     },
+     {
+      "t": "sub",
+      "v": "alle ETF- und Fondssparpläne"
+     }
     ]
    ]
   },
@@ -852,6 +915,16 @@
       "t": "sub",
       "v": "kein Angebot veröffentlicht"
      }
+    ],
+    [
+     {
+      "t": "check",
+      "v": "✓ ab 01.01.2027"
+     },
+     {
+      "t": "sub",
+      "v": "Standarddepot Core, Standarddepot Plus (1. Quartal 2027) und Flex · 0 € Depot und Order · Core: ETF-Kosten 5 Jahre erstattet"
+     }
     ]
    ]
   },
@@ -947,6 +1020,16 @@
      {
       "t": "neutral",
       "v": "Nicht angekündigt"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "Angekündigt"
+     },
+     {
+      "t": "sub",
+      "v": "Informationen auf der Altersvorsorge-Seite · Kosten noch nicht veröffentlicht"
      }
     ]
    ]
@@ -1058,6 +1141,12 @@
      {
       "t": "sub",
       "v": "nur auf USD-Guthaben, Aktivierung nötig · ab 50.000 $ 3,80 % · EUR-Guthaben ohne Zins"
+     }
+    ],
+    [
+     {
+      "t": "neutral",
+      "v": "kein Guthabenzins"
      }
     ]
    ]
@@ -1174,6 +1263,16 @@
       "t": "sub",
       "v": "Aufsicht CySEC · Anlegerentschädigung bis 20.000 €"
      }
+    ],
+    [
+     {
+      "t": "main",
+      "v": "flatexDEGIRO Bank SE"
+     },
+     {
+      "t": "sub",
+      "v": "gesetzlich bis 100.000 €"
+     }
     ]
    ]
   },
@@ -1288,6 +1387,16 @@
      {
       "t": "sub",
       "v": "Steuer selbst über die Steuererklärung (Anlage KAP) · kein Freistellungsauftrag"
+     }
+    ],
+    [
+     {
+      "t": "check",
+      "v": "✓ steuereinfach"
+     },
+     {
+      "t": "sub",
+      "v": "Depotübertrag möglich"
      }
     ]
    ]
@@ -1432,6 +1541,21 @@
        "CFDs (hohes Risiko)"
       ]
      }
+    ],
+    [
+     {
+      "t": "chips",
+      "items": [
+       "Aktien",
+       "ETFs",
+       "Fonds",
+       "Anleihen",
+       "Zertifikate",
+       "Hebelprodukte",
+       "Krypto (echte Coins)",
+       "CFDs"
+      ]
+     }
     ]
    ]
   },
@@ -1547,6 +1671,16 @@
       "t": "sub",
       "v": "u. a. NYSE, Nasdaq, LSE"
      }
+    ],
+    [
+     {
+      "t": "main",
+      "v": "40+ Handelsplätze"
+     },
+     {
+      "t": "sub",
+      "v": "Xetra, deutsche Börsen, Direkthandel und Auslandsbörsen"
+     }
     ]
    ]
   },
@@ -1641,6 +1775,12 @@
      {
       "t": "sub",
       "v": "Kinder- und Gemeinschaftsdepot nicht ausgewiesen"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "Kinderdepot\nGemeinschaftsdepot"
      }
     ]
    ]
@@ -1745,6 +1885,16 @@
       "t": "sub",
       "v": "Support per Chat und E-Mail, kein Telefonservice"
      }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "App & Web"
+     },
+     {
+      "t": "sub",
+      "v": "Telefonservice"
+     }
     ]
    ]
   },
@@ -1815,6 +1965,12 @@
      {
       "t": "text",
       "v": "CopyTrader: Portfolios anderer Anleger kopieren\nKonto läuft in US-Dollar"
+     }
+    ],
+    [
+     {
+      "t": "text",
+      "v": "Premium-ETFs ab 1.000 € ohne Provision\nZertifikate von Premiumpartnern ab 0 €"
      }
     ]
    ]
@@ -2071,6 +2227,30 @@
     "krypto": true,
     "kinder": false,
     "copy": true
+   },
+   "fx": {
+    "name": "flatex",
+    "kosten1000": 7.9,
+    "sparplanMin": 25,
+    "sparplan": 3,
+    "sparplanText": "Alle ETF- und Fondssparpläne für 0 € ab 25 € Rate",
+    "klein": 0,
+    "kleinText": "",
+    "gross": 1,
+    "grossText": "Feste Orderprovision von 5,90 €, unabhängig vom Ordervolumen",
+    "ausland": 2,
+    "auslandText": "Auslandsbörsen zum selben Preis wie im Inland (5,90 €)",
+    "telefon": 2,
+    "telefonText": "Deutsche Bank mit Telefonservice",
+    "zins": 0,
+    "zinsText": "",
+    "minus": "5,90 € je Order zzgl. 2 € Fremdkosten, kein Guthabenzins",
+    "typ": "bank",
+    "steuer": true,
+    "giro": false,
+    "krypto": true,
+    "kinder": true,
+    "copy": false
    }
   },
   "profile": [
