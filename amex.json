@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated": "2026-11-05T02:55:27+01:00",
-  "stand": "2026-11-05",
+  "updated": "2026-12-05T02:51:24+01:00",
+  "stand": "2026-12-05",
   "rows": [
     {
       "id": "startangebot",
@@ -117,7 +117,7 @@
   ],
   "hinweis": "Die Angaben beziehen sich auf den oben genannten Datenstand und stammen von den Produktseiten und dem Kartenvergleich von American Express Deutschland. Konditionen, Entgelte, Startguthaben, Guthaben, Versicherungsleistungen und Aktionen können sich jederzeit ändern. Maßgeblich sind die aktuellen Angaben und Bedingungen von American Express auf der Antragsseite. Alle vier Karten sind Charge-Karten: Der Kartenumsatz wird einmal im Monat vollständig vom Girokonto eingezogen.",
   "footnotes": [
-    { "mark": "¹", "title": "Startangebot", "text": "Nur für Neukund:innen, die in den letzten 18 Monaten keine entsprechende deutsche American Express Karte als Hauptkarte hatten. Der Mindestumsatz muss in den ersten 6 Monaten nach Kartenerhalt erreicht werden; wer die Karte in den ersten 12 Monaten kündigt, verliert den Bonus. Je nach Antragsweg bietet American Express statt Startguthaben auch Membership-Rewards-Punkte an (Gold Card bis zu 50.000, Platinum Card bis zu 85.000 Punkte). Weitere Bedingungen gelten." },
+    { "mark": "¹", "title": "Startangebot", "text": "Nur für Neukund:innen, die in den letzten 18 Monaten keine entsprechende deutsche American Express Karte als Hauptkarte hatten. Der Mindestumsatz muss in den ersten 6 Monaten nach Kartenerhalt erreicht werden; wer die Karte in den ersten 12 Monaten kündigt, verliert den Bonus. Je nach Antragsweg bietet American Express statt Startguthaben auch Membership-Rewards-Punkte an (American Express Card 10.000, Gold Card bis zu 50.000, Platinum Card bis zu 85.000 Punkte). Weitere Bedingungen gelten." },
     { "mark": "²", "title": "Versicherungen", "text": "Kurzübersicht. Leistungsumfang, Höchstsummen, Selbstbehalte und Voraussetzungen (oft Bezahlung mit der Karte) stehen in den Versicherungsbedingungen von American Express." },
     { "mark": "³", "title": "Jährliche Guthaben", "text": "Nur bei bestimmten Partnern einlösbar, meist in Teilbeträgen (monatlich oder halbjährlich), teils mit Aktivierung oder Mindesteinkaufswert, und nicht ansparbar. Lounge on the Go der Platinum Card: seit 01.10.2026 sechsmal bis zu 20 € Verzehrguthaben bei teilnehmenden Partnern an den Flughäfen Frankfurt und München. Der tatsächliche Nutzen hängt vom eigenen Verhalten ab." },
     { "mark": "⁴", "title": "Ausland & Bargeld", "text": "Angaben laut Preisverzeichnis bzw. gängigen Vergleichsportalen; die Akzeptanz von American Express ist im Handel geringer als bei Visa und Mastercard." }
