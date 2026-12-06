@@ -67,6 +67,14 @@
     },
     {
       "date": "2026-12-08",
+      "time": "14:30",
+      "type": "unternehmen",
+      "region": "US",
+      "title": "Johnson & Johnson: Enterprise Business Review",
+      "source": "https://www.jnj.com/media-center/press-releases/johnson-johnson-to-host-enterprise-business-review/2026"
+    },
+    {
+      "date": "2026-12-08",
       "time": "17:30",
       "type": "unternehmen",
       "region": "US",
