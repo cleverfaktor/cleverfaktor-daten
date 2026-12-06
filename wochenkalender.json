@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06T06:55:00+01:00",
+  "updated": "2026-12-06T13:15:00+01:00",
   "week_start": "2026-12-07",
   "week_end": "2026-12-11",
   "rates": [
@@ -34,6 +34,54 @@
   ],
   "events": [
     {
+      "date": "2026-12-07",
+      "time": "08:00",
+      "type": "konjunktur",
+      "region": "DE",
+      "title": "Deutschland: Auftragseingang Industrie Oktober",
+      "source": "https://www.onvista.de/news/2026/12-04-wochenvorschau-termine-bis-18-dezember-2026-0-10-26587051"
+    },
+    {
+      "date": "2026-12-07",
+      "time": "15:00",
+      "type": "unternehmen",
+      "region": "US",
+      "title": "Eli Lilly: Innovation Day für Investoren",
+      "source": "https://investor.lilly.com/node/55371"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "00:50",
+      "type": "konjunktur",
+      "region": "JP",
+      "title": "Japan: BIP 3. Quartal (2. Schätzung)",
+      "source": "https://www.onvista.de/news/2026/12-04-wochenvorschau-termine-bis-18-dezember-2026-0-10-26587051"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "08:00",
+      "type": "konjunktur",
+      "region": "DE",
+      "title": "Deutschland: Industrieproduktion Oktober",
+      "source": "https://www.onvista.de/news/2026/12-04-wochenvorschau-termine-bis-18-dezember-2026-0-10-26587051"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "17:30",
+      "type": "unternehmen",
+      "region": "US",
+      "title": "Microsoft: Hauptversammlung (virtuell)",
+      "source": "https://www.microsoft.com/en-us/investor/annual-meeting.aspx"
+    },
+    {
+      "date": "2026-12-09",
+      "time": "02:30",
+      "type": "inflation",
+      "region": "CN",
+      "title": "China: Verbraucherpreise November",
+      "source": "https://www.onvista.de/news/2026/12-04-wochenvorschau-termine-bis-18-dezember-2026-0-10-26587051"
+    },
+    {
       "date": "2026-12-09",
       "time": "20:00",
       "type": "notenbank",
@@ -43,17 +91,57 @@
     },
     {
       "date": "2026-12-10",
+      "time": "07:30",
+      "type": "unternehmen",
+      "region": "DE",
+      "title": "Munich Re: Ergebnisausblick 2027",
+      "source": "https://www.onvista.de/news/2026/12-04-wochenvorschau-termine-bis-18-dezember-2026-0-10-26587051"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "08:00",
+      "type": "inflation",
+      "region": "DE",
+      "title": "Deutschland: Verbraucherpreise Nov. (endgültig)",
+      "source": "https://www.onvista.de/news/2026/12-04-wochenvorschau-termine-bis-18-dezember-2026-0-10-26587051"
+    },
+    {
+      "date": "2026-12-10",
       "time": "14:30",
       "type": "inflation",
       "region": "US",
       "title": "US-Verbraucherpreise November (CPI)",
       "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "",
+      "type": "unternehmen",
+      "region": "US",
+      "title": "IBM: Quantum Day 2026",
+      "source": "https://www.ibm.com/investor/events/presentations"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "08:00",
+      "type": "konjunktur",
+      "region": "UK",
+      "title": "Großbritannien: BIP Oktober",
+      "source": "https://www.onvista.de/news/2026/12-04-wochenvorschau-termine-bis-18-dezember-2026-0-10-26587051"
     }
   ],
   "earnings": [
     {
       "date": "2026-12-09",
       "company": "Broadcom"
+    },
+    {
+      "date": "2026-12-09",
+      "company": "Adobe"
+    },
+    {
+      "date": "2026-12-10",
+      "company": "Costco"
     }
   ]
 }
