@@ -4,15 +4,19 @@ Marktdaten für cleverfaktor.de
 
 ## wochenkalender.json
 
-Wird täglich automatisch aktualisiert und vom Marktüberblick auf
-https://cleverfaktor.de/marktueberblick/ abgerufen.
+Wird sonntags (neue Woche), donnerstags und freitags automatisch aktualisiert und vom
+Marktüberblick auf https://cleverfaktor.de/marktueberblick/ sowie der Startseiten-Kachel
+„Börsentermine“ abgerufen.
 
 - `week_start` / `week_end`: angezeigte Börsenwoche (Montag bis Freitag).
   Montag bis Freitag die laufende Woche, am Wochenende die kommende.
 - `rates`: aktuelle Leitzinsen (EZB-Einlagensatz, Fed-Zielspanne, Bank-of-Japan-Leitzins).
-- `events`: wichtige Termine. `time` in deutscher Ortszeit (leer = ohne Uhrzeit).
-  `type`: `notenbank`, `inflation`, `konjunktur`, `arbeitsmarkt`, `politik`.
-  `region`: `US`, `EU`, `DE`, `JP`.
+- `events`: wichtige Termine, höchstens 5 pro Tag. `time` in deutscher Ortszeit (leer = ohne Uhrzeit).
+  `type`: `notenbank`, `inflation`, `konjunktur`, `arbeitsmarkt`, `politik`,
+  `unternehmen` (große Ereignisse bekannter Konzerne), `boerse` (Verfallstage,
+  Indexänderungen, Börsenfeiertage), `krypto` (SEC-Fristen, Netzwerk-Upgrades, Krypto-Gesetze).
+  Andere Werte zeigt die Website als „Konjunktur“ an.
+  `region`: `US`, `EU`, `DE`, `JP`, `UK`, `CN` oder leer.
 - `earnings`: Quartalszahlen bekannter Unternehmen, nur Datum.
 
 Nur bestätigte Termine aus offiziellen oder etablierten Quellen. Im Zweifel weglassen.
