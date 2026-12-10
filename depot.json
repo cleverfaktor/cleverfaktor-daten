@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-04T23:00:00+01:00",
- "stand": "2026-12-04",
+ "updated": "2026-12-10T02:47:35+01:00",
+ "stand": "2026-12-10",
  "anbieter": [
   "tr",
   "tp",
@@ -104,8 +104,12 @@
    "cells": [
     [
      {
-      "t": "nooffer",
-      "v": "Keine allgemeine Neukundenprämie"
+      "t": "offer",
+      "v": "5 % Zinsen auf Guthaben"
+     },
+     {
+      "t": "sub",
+      "v": "Neukunden · bis 20.000 € · Aktivierung in der App · Aktion bis 01.02.2027 · danach 2,50 %"
      }
     ],
     [
@@ -150,12 +154,8 @@
     ],
     [
      {
-      "t": "offer",
-      "v": "100 € Investmentbonus\n+ tägliche Verlosung Mag-7-Aktienpaket"
-     },
-     {
-      "t": "sub",
-      "v": "mind. 1.000 € Einzahlung und 3 Trades in 30 Tagen · Depoteröffnung bis 30.11.2026"
+      "t": "nooffer",
+      "v": "Keine aktuelle Aktion"
      }
     ],
     [
@@ -425,7 +425,7 @@
      },
      {
       "t": "sub",
-      "v": "zzgl. 2,00 € Fremdkostenpauschale (Tradegate, gettex, L&S, Quotrix) bzw. Börsenentgelt · Premium-ETFs ab 1.000 €: 0 € Provision"
+      "v": "zzgl. 2,00 € Fremdkostenpauschale (Tradegate, gettex, L&S, Quotrix, Baader, Société Générale) bzw. Börsenentgelt · Premium-ETFs ab 1.000 €: 0 € Provision"
      }
     ]
    ]
@@ -798,7 +798,7 @@
     [
      {
       "t": "best",
-      "v": "0 € · ab 25 €"
+      "v": "0 € · ab 1 €"
      },
      {
       "t": "sub",
@@ -846,12 +846,12 @@
     ],
     [
      {
-      "t": "text",
-      "v": "Angekündigt (Januar 2027)"
+      "t": "check",
+      "v": "✓ ab Januar 2027"
      },
      {
       "t": "sub",
-      "v": "Standard und Flexibel · Kosten noch nicht veröffentlicht"
+      "v": "Standard (comdirect All World ETF und Zins ETF) und Flexibel (8.000+ ETFs und Fonds) · 0 € Depot · Standard: Produktkosten mit Werbeeinwilligung effektiv 0,1 % p.a. · Flexibel: ETF-Specials im Sparplan 0 €"
      }
     ],
     [
@@ -866,12 +866,12 @@
     ],
     [
      {
-      "t": "text",
-      "v": "Angekündigt (Januar 2027)"
+      "t": "check",
+      "v": "✓ ab 01.01.2027"
      },
      {
       "t": "sub",
-      "v": "Vormerkung möglich · Standarddepot mit Xtrackers-ETFs · Kosten noch nicht veröffentlicht"
+      "v": "4 Standarddepots ab Start (u. a. Welt Start mit Xtrackers), Community Portfolio ab ca. April 2027, AVD Flex im Laufe 2027 · 0 € Depot, Order und Sparplan · Welt Start: ETF-Kosten bis 31.12.2030 erstattet (aktiver Sparplan nötig)"
      }
     ],
     [
@@ -898,12 +898,12 @@
     ],
     [
      {
-      "t": "text",
-      "v": "Angekündigt"
+      "t": "neutral",
+      "v": "Nicht angekündigt"
      },
      {
       "t": "sub",
-      "v": "Konditionen noch nicht veröffentlicht"
+      "v": "nur Infoseite ohne Angebotszusage"
      }
     ],
     [
@@ -939,7 +939,7 @@
      },
      {
       "t": "sub",
-      "v": "kostenlos: 0 € Depot und Sparplan, keine Produktkosten bei ETFs von BlackRock, Vanguard und DWS · Eröffnung in der App über das Kinderdepot"
+      "v": "kostenlos: 0 € Depot und Sparplan, keine ETF-Produktkosten · Eröffnung in der App über das Kinderdepot"
      }
     ],
     [
@@ -1048,7 +1048,7 @@
      },
      {
       "t": "sub",
-      "v": "dauerhaft, auf nicht investiertes Guthaben"
+      "v": "dauerhaft, auf nicht investiertes Guthaben · Aktion: Neukunden 5 % bis 20.000 € bis 01.02.2027"
      }
     ],
     [
@@ -1074,11 +1074,11 @@
     [
      {
       "t": "main",
-      "v": "3,00 % p.a."
+      "v": "3,75 % p.a."
      },
      {
       "t": "sub",
-      "v": "Aktion: Tagesgeld PLUS, Neukunden 6 Monate, bis 500.000 €"
+      "v": "Aktion: Tagesgeld PLUS, Neukunden 6 Monate, bis 1.000.000 €"
      }
     ],
     [
@@ -1088,7 +1088,7 @@
      },
      {
       "t": "sub",
-      "v": "Aktion: Tagesgeld, Neukunden 5 Monate, Eröffnung bis 30.11.2026 · danach 1,00 %"
+      "v": "Aktion: Tagesgeld, Neukunden 5 Monate, bis 1.000.000 € · danach 1,00 %"
      }
     ],
     [
@@ -1706,7 +1706,7 @@
     [
      {
       "t": "text",
-      "v": "Unterdepots"
+      "v": "Juniordepot\nUnterdepots"
      }
     ],
     [
@@ -1992,7 +1992,7 @@
     "auslandText": "Rund 30 Börsen wählbar für 2 € je Order",
     "telefon": 0,
     "zins": 2,
-    "zinsText": "2,50 % p.a. auf nicht investiertes Guthaben",
+    "zinsText": "2,50 % p.a. auf nicht investiertes Guthaben (Neukunden bis 01.02.2027: 5 % bis 20.000 €)",
     "minus": "Kein Telefonservice",
     "typ": "neo",
     "steuer": true,
@@ -2044,7 +2044,7 @@
     "steuer": true,
     "giro": false,
     "krypto": true,
-    "kinder": false,
+    "kinder": true,
     "copy": false
    },
    "cd": {
@@ -2231,9 +2231,9 @@
    "fx": {
     "name": "flatex",
     "kosten1000": 7.9,
-    "sparplanMin": 25,
+    "sparplanMin": 1,
     "sparplan": 3,
-    "sparplanText": "Alle ETF- und Fondssparpläne für 0 € ab 25 € Rate",
+    "sparplanText": "Alle ETF- und Fondssparpläne für 0 € ab 1 € Rate",
     "klein": 0,
     "kleinText": "",
     "gross": 1,
