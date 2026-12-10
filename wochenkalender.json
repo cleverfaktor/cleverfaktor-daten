@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06T13:15:00+01:00",
+  "updated": "2026-12-10T07:05:00+01:00",
   "week_start": "2026-12-07",
   "week_end": "2026-12-11",
   "rates": [
@@ -17,10 +17,10 @@
       "id": "fed",
       "name": "Fed",
       "label": "Zielspanne",
-      "value": "3,75 – 4,00 %",
-      "since": "2026-09-16",
-      "next_meeting": "2026-12-09",
-      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+      "value": "4,00 – 4,25 %",
+      "since": "2026-12-09",
+      "next_meeting": "2027-01-27",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
     },
     {
       "id": "boj",
