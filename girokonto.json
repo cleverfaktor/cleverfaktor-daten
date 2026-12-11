@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "stand": "2026-12-12",
+  "rows": [
+    {
+      "id": "praemie",
+      "label": "Neukunden-Prämie¹",
+      "highlight": true,
+      "cells": [
+        [{ "t": "no", "v": "Aktuell keine Prämie" }],
+        [{ "t": "offer", "v": "200 €" }, { "t": "sub", "v": "Eröffnung bis 15.12.2026; 2 Monate je 1.000 € Geldeingang" }],
+        [{ "t": "offer", "v": "200 €" }, { "t": "sub", "v": "Antrag bis 31.01.2027; 3 Monate je 1.500 € Geldeingang von einer anderen Bank" }],
+        [{ "t": "offer", "v": "250 €" }, { "t": "sub", "v": "Antrag bis 14.02.2027; 5 Zahlungen ab 25 € in den ersten 3 Monaten" }],
+        [{ "t": "no", "v": "Aktuell keine Prämie" }]
+      ]
+    },
+    {
+      "id": "kontofuehrung",
+      "label": "Kontoführung",
+      "cells": [
+        [{ "t": "main", "v": "0 € ab 700 € Geldeingang" }, { "t": "sub", "v": "unter 28 Jahren immer 0 €, sonst 4,50 € pro Monat" }],
+        [{ "t": "main", "v": "0 € ab 1.000 € Geldeingang" }, { "t": "sub", "v": "unter 28 Jahren immer 0 €, sonst 4,90 € pro Monat" }],
+        [{ "t": "main", "v": "0 € ab 700 € Geldeingang" }, { "t": "sub", "v": "unter 31 Jahren immer 0 €, sonst 4,00 € pro Monat" }],
+        [{ "t": "main", "v": "36 Monate 0 € für Neukunden" }, { "t": "sub", "v": "ohne Bedingung (Aktion); danach 0 € bei aktiver Nutzung oder unter 28 Jahren, sonst 4,90 € pro Monat" }],
+        [{ "t": "best", "v": "0 € ohne Bedingung" }, { "t": "sub", "v": "kein Mindest-Geldeingang" }]
+      ]
+    },
+    {
+      "id": "debitkarte",
+      "label": "Debitkarte",
+      "cells": [
+        [{ "t": "main", "v": "Visa Debit: 0 €" }],
+        [{ "t": "main", "v": "Visa Debit: 0 €" }],
+        [{ "t": "main", "v": "Visa Debit: 0 €" }],
+        [{ "t": "main", "v": "Visa Debit: 0 €" }],
+        [{ "t": "main", "v": "Mastercard Debit" }, { "t": "sub", "v": "virtuelle Karte 0 €, Plastikkarte einmalig 10 €" }]
+      ]
+    },
+    {
+      "id": "girocard",
+      "label": "Girocard",
+      "cells": [
+        [{ "t": "main", "v": "0,99 € pro Monat" }, { "t": "sub", "v": "optional" }],
+        [{ "t": "main", "v": "1,49 € pro Monat" }, { "t": "sub", "v": "optional" }],
+        [{ "t": "best", "v": "0 €" }],
+        [{ "t": "main", "v": "1,00 € pro Monat" }, { "t": "sub", "v": "für Neukunden in der Aktion 3 Jahre 0 €" }],
+        [{ "t": "no", "v": "Nicht erhältlich" }]
+      ]
+    },
+    {
+      "id": "kreditkarte",
+      "label": "Kreditkarte",
+      "cells": [
+        [{ "t": "main", "v": "Visa: 2,49 € pro Monat" }, { "t": "sub", "v": "optional" }],
+        [{ "t": "no", "v": "Nicht zum Girokonto erhältlich" }],
+        [{ "t": "best", "v": "Visa: 0 €" }, { "t": "sub", "v": "Bonität vorausgesetzt" }],
+        [{ "t": "main", "v": "Visa: 1,90 € pro Monat" }, { "t": "sub", "v": "für Neukunden in der Aktion 3 Jahre 0 €; Bonität vorausgesetzt" }],
+        [{ "t": "no", "v": "Nicht im Standard-Konto" }]
+      ]
+    },
+    {
+      "id": "bargeld",
+      "label": "Bargeld abheben in Euro",
+      "cells": [
+        [{ "t": "main", "v": "Kostenlos, unbegrenzt" }, { "t": "sub", "v": "mit Visa Debit" }],
+        [{ "t": "main", "v": "Kostenlos ab 50 €" }, { "t": "sub", "v": "mit Visa Debit an Automaten mit Visa-Zeichen" }],
+        [{ "t": "main", "v": "Kostenlos, unbegrenzt" }],
+        [{ "t": "main", "v": "5× pro Monat kostenlos" }],
+        [{ "t": "main", "v": "2× pro Monat kostenlos" }, { "t": "sub", "v": "danach 2 € je Abhebung" }]
+      ]
+    },
+    {
+      "id": "fw_bargeld",
+      "label": "Bargeld abheben in Fremdwährung",
+      "cells": [
+        [{ "t": "best", "v": "0 %" }, { "t": "sub", "v": "mit Aktivstatus" }],
+        [{ "t": "main", "v": "2,2 %" }],
+        [{ "t": "best", "v": "0 %" }],
+        [{ "t": "best", "v": "0 %" }],
+        [{ "t": "main", "v": "1,7 %" }]
+      ]
+    },
+    {
+      "id": "fw_zahlung",
+      "label": "Kartenzahlung in Fremdwährung",
+      "cells": [
+        [{ "t": "best", "v": "0 %" }, { "t": "sub", "v": "mit Aktivstatus" }],
+        [{ "t": "main", "v": "2,2 %" }],
+        [{ "t": "best", "v": "0 %" }],
+        [{ "t": "main", "v": "1,75 %" }],
+        [{ "t": "best", "v": "0 %" }]
+      ]
+    },
+    {
+      "id": "einzahlen",
+      "label": "Bargeld einzahlen",
+      "cells": [
+        [{ "t": "text", "v": "1,5 % bei teilnehmenden Händlern" }],
+        [{ "t": "text", "v": "1 % (mind. 2,50 €, max. 7,50 €) bei teilnehmenden Händlern" }],
+        [{ "t": "text", "v": "9,50 € je angefangene 5.000 € bei der Reisebank" }],
+        [{ "t": "text", "v": "3× pro Jahr kostenlos bei teilnehmenden Händlern" }],
+        [{ "t": "text", "v": "1,5 % bei teilnehmenden Händlern" }]
+      ]
+    },
+    {
+      "id": "dispo",
+      "label": "Dispozins",
+      "cells": [
+        [{ "t": "main", "v": "9,66 % p. a." }],
+        [{ "t": "main", "v": "9,39 % p. a." }],
+        [{ "t": "main", "v": "9,90 % p. a." }],
+        [{ "t": "best", "v": "9,15 % p. a." }],
+        [{ "t": "main", "v": "13,40 % p. a." }]
+      ]
+    },
+    {
+      "id": "einlagensicherung",
+      "label": "Einlagensicherung²",
+      "cells": [
+        [{ "t": "main", "v": "Deutschland, 100.000 €" }, { "t": "sub", "v": "gesetzlich (EdB), zusätzlich Einlagensicherungsfonds öffentlicher Banken" }],
+        [{ "t": "main", "v": "Deutschland, 100.000 €" }, { "t": "sub", "v": "gesetzlich (EdB), zusätzlich Einlagensicherungsfonds deutscher Banken" }],
+        [{ "t": "main", "v": "Frankreich, 100.000 €" }, { "t": "sub", "v": "gesetzlich (FGDR), zusätzlich Einlagensicherungsfonds deutscher Banken" }],
+        [{ "t": "main", "v": "Deutschland, 100.000 €" }, { "t": "sub", "v": "gesetzlich (EdB), zusätzlich Einlagensicherungsfonds deutscher Banken" }],
+        [{ "t": "main", "v": "Deutschland, 100.000 €" }, { "t": "sub", "v": "gesetzlich (EdB)" }]
+      ]
+    },
+    {
+      "id": "besonderheiten",
+      "label": "Gut zu wissen",
+      "cells": [
+        [{ "t": "list", "items": ["Aktivstatus ab 700 € Geldeingang pro Monat", "Tagesgeldkonto zum Girokonto möglich"] }],
+        [{ "t": "list", "items": ["Gemeinschaftskonto zu denselben Bedingungen", "Extra-Konto (Tagesgeld) und Depot bei derselben Bank"] }],
+        [{ "t": "list", "items": ["Freie Kartenwahl inklusive kostenloser Kreditkarte", "Marke der BNP Paribas S.A. Niederlassung Deutschland"] }],
+        [{ "t": "list", "items": ["Aktive Nutzung z. B. über Geldeingang, Kartenzahlungen oder Wertpapier-Order", "Marke der Commerzbank AG"] }],
+        [{ "t": "list", "items": ["Reines Smartphone-Konto", "Unterkonten (Spaces) zum Sparen und Budgetieren"] }]
+      ]
+    }
+  ],
+  "hinweis": "Konditionen und Aktionen können sich jederzeit ändern. Maßgeblich sind die Bedingungen der jeweiligen Bank. Angaben nach den Konditionsseiten der Banken, dem Girokonto-Vergleich von Finanzfluss und aktuellen Berichten. Keine Anlage- oder Finanzberatung.",
+  "footnotes": [
+    { "mark": "¹", "title": "Neukunden-Prämie", "text": "Nur für Neukunden der jeweiligen Bank und nur bei Erfüllung aller Aktionsbedingungen, meist inklusive Einwilligung in werbliche Kommunikation. Die Prämie wird erst einige Monate nach der Kontoeröffnung gutgeschrieben." },
+    { "mark": "²", "title": "Einlagensicherung", "text": "Die gesetzliche Einlagensicherung schützt Guthaben bis 100.000 € pro Person und Bank. Freiwillige Sicherungsfonds der Bankenverbände schützen zusätzlich, ohne Rechtsanspruch." }
+  ]
+}

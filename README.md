@@ -111,6 +111,16 @@ Inhalte des Tagesgeld-Vergleichs. Monatlich am 25. automatisch geprüft.
   haben keine Zellen. Zelltypen: `main`, `best`, `sub`, `offer`, `yes`, `no`, `text`, `list` (mit `items`).
 - Muss zusammenpassen: Zahlen in `banken` = Zeilen „Aktionszins“, „Dauer Aktionszins“, „Höchstbetrag“, „Zins danach“.
 
+## girokonto.json
+
+Inhalte des Girokonto-Vergleichs. Monatlich am 28. automatisch geprüft.
+
+- `stand`: Datenstand als JJJJ-MM-TT.
+- `rows`: Zeilen mit `label`, optional `highlight`; immer genau 5 Zellen in fester Reihenfolge:
+  DKB, ING, Consorsbank, comdirect, N26. Zelltypen: `main`, `best` (grün, günstigster Wert der Zeile),
+  `sub`, `offer`, `yes`, `no`, `text`, `list` (mit `items`).
+- `hinweis`, `footnotes` (¹ Neukunden-Prämie, ² Einlagensicherung).
+
 Für beide gilt: Affiliate- und Partnerlinks, Logos, Überschriften und Werbehinweise
 stehen fest im Code auf der Website und gehören nicht in diese Dateien. Anbieter
 nicht hinzufügen, entfernen oder umsortieren (das geht nur zusammen mit dem Code).
