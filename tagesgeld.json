@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "stand": "2026-12-11",
+  "banken": {
+    "consorsbank":    { "name": "Consorsbank",      "zins_aktion": 3.80, "aktion_monate": 5,  "aktion_bis": "",           "max_aktion": 1000000, "zins_basis": 1.00 },
+    "bankofscotland": { "name": "Bank of Scotland", "zins_aktion": 3.25, "aktion_monate": 12, "aktion_bis": "",           "max_aktion": 100000,  "zins_basis": 1.50 },
+    "comdirect":      { "name": "comdirect",        "zins_aktion": 3.75, "aktion_monate": 6,  "aktion_bis": "",           "max_aktion": 1000000, "zins_basis": 0.75 },
+    "traderepublic":  { "name": "Trade Republic",   "zins_aktion": 5.00, "aktion_monate": 0,  "aktion_bis": "2027-02-01", "max_aktion": 20000,   "zins_basis": 2.50 },
+    "ing":            { "name": "ING",              "zins_aktion": 3.75, "aktion_monate": 4,  "aktion_bis": "",           "max_aktion": 250000,  "zins_basis": 0.75 },
+    "dkb":            { "name": "DKB",              "zins_aktion": null, "aktion_monate": 0,  "aktion_bis": "",           "max_aktion": 0,       "zins_basis": 1.00 }
+  },
+  "rows": [
+    {
+      "id": "aktionszins",
+      "label": "Aktionszins¹",
+      "highlight": true,
+      "cells": [
+        [{ "t": "offer", "v": "3,80 % p. a." }, { "t": "sub", "v": "für Neukunden" }],
+        [{ "t": "offer", "v": "3,25 % p. a." }, { "t": "sub", "v": "Willkommens-Zins für Neukunden" }],
+        [{ "t": "offer", "v": "3,75 % p. a." }, { "t": "sub", "v": "für Neukunden, ohne Girokonto" }],
+        [{ "t": "offer", "v": "5,00 % p. a." }, { "t": "sub", "v": "für Neukunden" }],
+        [{ "t": "offer", "v": "3,75 % p. a." }, { "t": "sub", "v": "für Neukunden; 4,00 % zusammen mit neuem Girokonto" }],
+        [{ "t": "no", "v": "Aktuell keine Aktion" }]
+      ]
+    },
+    {
+      "id": "dauer",
+      "label": "Dauer Aktionszins",
+      "cells": [
+        [{ "t": "main", "v": "5 Monate" }, { "t": "sub", "v": "ab Kontoeröffnung" }],
+        [{ "t": "main", "v": "12 Monate" }, { "t": "sub", "v": "ab Kontoeröffnung" }],
+        [{ "t": "main", "v": "6 Monate" }, { "t": "sub", "v": "ab Kontoeröffnung" }],
+        [{ "t": "main", "v": "bis 01.02.2027" }, { "t": "sub", "v": "fester Endtermin, unabhängig vom Eröffnungstag" }],
+        [{ "t": "main", "v": "4 Monate" }, { "t": "sub", "v": "ab Kontoeröffnung" }],
+        [{ "t": "text", "v": "–" }]
+      ]
+    },
+    {
+      "id": "max",
+      "label": "Höchstbetrag Aktionszins",
+      "cells": [
+        [{ "t": "main", "v": "1.000.000 €" }],
+        [{ "t": "main", "v": "100.000 €" }],
+        [{ "t": "main", "v": "1.000.000 €" }, { "t": "sub", "v": "mit Girokonto: 250.000 €" }],
+        [{ "t": "main", "v": "20.000 €" }, { "t": "sub", "v": "darüber gilt der reguläre Zins" }],
+        [{ "t": "main", "v": "250.000 €" }],
+        [{ "t": "text", "v": "–" }]
+      ]
+    },
+    {
+      "id": "basiszins",
+      "label": "Zins danach (regulär)",
+      "cells": [
+        [{ "t": "main", "v": "1,00 % p. a." }, { "t": "sub", "v": "variabel" }],
+        [{ "t": "main", "v": "1,50 % p. a." }, { "t": "sub", "v": "variabel" }],
+        [{ "t": "main", "v": "0,75 % p. a." }, { "t": "sub", "v": "variabel; mit Girokonto Aktiv 2,50 %" }],
+        [{ "t": "main", "v": "2,50 % p. a." }, { "t": "sub", "v": "variabel, orientiert sich am EZB-Einlagensatz" }],
+        [{ "t": "main", "v": "0,75 % p. a." }, { "t": "sub", "v": "variabel" }],
+        [{ "t": "main", "v": "1,00 % p. a." }, { "t": "sub", "v": "variabel, für Neu- und Bestandskunden" }]
+      ]
+    },
+    { "id": "schnitt", "label": "Ø Zins im 1. Jahr²", "calc": "schnitt" },
+    { "id": "ertrag", "label": "Zinsertrag 1. Jahr bei 10.000 €²", "calc": "ertrag" },
+    {
+      "id": "gutschrift",
+      "label": "Zinsgutschrift",
+      "cells": [
+        [{ "t": "main", "v": "Vierteljährlich" }, { "t": "sub", "v": "4× pro Jahr" }],
+        [{ "t": "main", "v": "Jährlich" }, { "t": "sub", "v": "1× pro Jahr, zum 31.12." }],
+        [{ "t": "main", "v": "Vierteljährlich" }, { "t": "sub", "v": "4× pro Jahr" }],
+        [{ "t": "main", "v": "Monatlich" }, { "t": "sub", "v": "12× pro Jahr" }],
+        [{ "t": "main", "v": "Jährlich" }, { "t": "sub", "v": "1× pro Jahr, zum 31.12." }],
+        [{ "t": "main", "v": "Vierteljährlich" }, { "t": "sub", "v": "4× pro Jahr" }]
+      ]
+    },
+    {
+      "id": "kundenkreis",
+      "label": "Aktionszins für",
+      "cells": [
+        [{ "t": "text", "v": "Volljährige ohne Consorsbank-Tagesgeld in den letzten 6 Monaten" }],
+        [{ "t": "text", "v": "Personen mit Wohnsitz in Deutschland ohne Tagesgeld bei der Bank in den letzten 6 Monaten" }],
+        [{ "t": "text", "v": "Neukunden von comdirect" }],
+        [{ "t": "text", "v": "Konten, die ab dem 01.12.2026 eröffnet wurden" }, { "t": "sub", "v": "Bestandskunden: 2 Monate je erfolgreicher Empfehlung" }],
+        [{ "t": "text", "v": "Personen ohne Extra-Konto bei der ING in den letzten 12 Monaten" }],
+        [{ "t": "text", "v": "–" }]
+      ]
+    },
+    {
+      "id": "kontotyp",
+      "label": "Kontotyp",
+      "cells": [
+        [{ "t": "text", "v": "Tagesgeldkonto" }],
+        [{ "t": "text", "v": "Tagesgeldkonto" }],
+        [{ "t": "text", "v": "Tagesgeldkonto (Tagesgeld PLUS)" }],
+        [{ "t": "text", "v": "Verrechnungskonto mit Girokonto-Funktion" }],
+        [{ "t": "text", "v": "Tagesgeldkonto (Extra-Konto)" }],
+        [{ "t": "text", "v": "Tagesgeldkonto" }]
+      ]
+    },
+    {
+      "id": "girokonto",
+      "label": "Girokonto bei der Bank nötig",
+      "cells": [
+        [{ "t": "no", "v": "Nein" }],
+        [{ "t": "no", "v": "Nein" }],
+        [{ "t": "no", "v": "Nein" }],
+        [{ "t": "no", "v": "Nein" }, { "t": "sub", "v": "Konto ist bereits enthalten" }],
+        [{ "t": "no", "v": "Nein" }],
+        [{ "t": "yes", "v": "Ja" }, { "t": "sub", "v": "DKB-Girokonto als Referenzkonto" }]
+      ]
+    },
+    {
+      "id": "einlagensicherung",
+      "label": "Einlagensicherung³",
+      "cells": [
+        [{ "t": "main", "v": "Frankreich, 100.000 €" }, { "t": "sub", "v": "gesetzlich (FGDR), zusätzlich Einlagensicherungsfonds deutscher Banken" }],
+        [{ "t": "main", "v": "Deutschland, 100.000 €" }, { "t": "sub", "v": "gesetzlich (EdB), keine freiwillige Zusatzsicherung" }],
+        [{ "t": "main", "v": "Deutschland, 100.000 €" }, { "t": "sub", "v": "gesetzlich (EdB), zusätzlich Einlagensicherungsfonds deutscher Banken" }],
+        [{ "t": "main", "v": "Deutschland, 100.000 €" }, { "t": "sub", "v": "gesetzlich je Partnerbank; ein Teil kann in Geldmarktfonds liegen, dafür gilt keine Einlagensicherung" }],
+        [{ "t": "main", "v": "Deutschland, 100.000 €" }, { "t": "sub", "v": "gesetzlich (EdB), zusätzlich Einlagensicherungsfonds deutscher Banken" }],
+        [{ "t": "main", "v": "Deutschland, 100.000 €" }, { "t": "sub", "v": "gesetzlich (EdB), zusätzlich Einlagensicherungsfonds öffentlicher Banken" }]
+      ]
+    },
+    {
+      "id": "kapst",
+      "label": "Kapitalertragsteuer automatisch abgeführt",
+      "cells": [
+        [{ "t": "yes", "v": "✓" }],
+        [{ "t": "yes", "v": "✓" }],
+        [{ "t": "yes", "v": "✓" }],
+        [{ "t": "yes", "v": "✓" }],
+        [{ "t": "yes", "v": "✓" }],
+        [{ "t": "yes", "v": "✓" }]
+      ]
+    },
+    {
+      "id": "besonderheiten",
+      "label": "Gut zu wissen",
+      "cells": [
+        [{ "t": "list", "items": ["Gilt auch für Consorsbank-Kunden ohne Tagesgeld in den letzten 6 Monaten", "Marke der BNP Paribas S.A. Niederlassung Deutschland"] }],
+        [{ "t": "list", "items": ["Langer Aktionszeitraum", "Aktionszins endet vorzeitig, falls der EZB-Einlagensatz unter 1,50 % fällt", "Zweigniederlassung der Lloyds Bank GmbH"] }],
+        [{ "t": "list", "items": ["Neukunden mit Girokonto Aktiv: 3,25 % für 6 Monate bis 250.000 €, danach 2,50 %", "Marke der Commerzbank AG"] }],
+        [{ "t": "list", "items": ["Kein klassisches Tagesgeld: Guthaben liegt bei Partnerbanken und teilweise in Geldmarktfonds", "Regulärer Zins folgt dem EZB-Einlagensatz"] }],
+        [{ "t": "list", "items": ["Bestandskunden erhalten gelegentlich persönliche Zinsaktionen für neues Geld"] }],
+        [{ "t": "list", "items": ["Gelegentlich Zinsaktionen für neues Geld, auch für Bestandskunden", "Keine Mindest- oder Höchstbeträge"] }]
+      ]
+    }
+  ],
+  "hinweis": "Alle Zinssätze sind variabel und können sich jederzeit ändern. Aktionszinsen gelten nur unter den Bedingungen der jeweiligen Bank. Datenstand siehe oben, Angaben nach den Konditionsseiten der Banken und aktuellen Berichten. Keine Anlage- oder Finanzberatung.",
+  "footnotes": [
+    { "mark": "¹", "title": "Aktionszins", "text": "Gilt nur für den genannten Kundenkreis, für die genannte Dauer und bis zum Höchstbetrag. Danach bzw. darüber gilt der reguläre Zins. Bei Trade Republic endet die Aktion an einem festen Termin, unabhängig vom Eröffnungstag." },
+    { "mark": "²", "title": "Ø Zins und Zinsertrag", "text": "Vereinfachte Beispielrechnung: 10.000 € Anlage, Kontoeröffnung am Datenstand, 12 Monate, Aktionszins für die Aktionsdauer, danach regulärer Zins, ohne Zinseszins und vor Steuern. Es wird angenommen, dass sich die Zinssätze nicht ändern." },
+    { "mark": "³", "title": "Einlagensicherung", "text": "Die gesetzliche Einlagensicherung schützt Guthaben bis 100.000 € pro Person und Bank. Freiwillige Sicherungsfonds der Bankenverbände schützen zusätzlich, ohne Rechtsanspruch." }
+  ]
+}

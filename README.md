@@ -97,6 +97,20 @@ automatisch geprüft.
 - Muss zur Tabelle passen: `kosten500` = Zeile „Kosten pro 500 € Kauf“,
   Gebührenbeispiele = Fußnote ⁴.
 
+## tagesgeld.json
+
+Inhalte des Tagesgeld-Vergleichs. Monatlich am 25. automatisch geprüft.
+
+- `stand`: Datenstand als JJJJ-MM-TT.
+- `banken`: Zinsdaten je Bank (IDs `consorsbank`, `bankofscotland`, `comdirect`, `traderepublic`, `ing`, `dkb`):
+  `zins_aktion` (Zahl in %, `null` = keine Aktion), `aktion_monate` (Dauer ab Eröffnung) **oder**
+  `aktion_bis` (fester Endtermin JJJJ-MM-TT, dann `aktion_monate` = 0), `max_aktion` (€), `zins_basis` (% nach der Aktion).
+  Daraus berechnet die Website die Zeilen „Ø Zins im 1. Jahr“ und „Zinsertrag 1. Jahr bei 10.000 €“ selbst.
+- `rows`: Zeilen mit `label`, optional `highlight`; immer genau 6 Zellen in fester Reihenfolge:
+  Consorsbank, Bank of Scotland, comdirect, Trade Republic, ING, DKB. Zeilen mit `calc` (`schnitt`, `ertrag`)
+  haben keine Zellen. Zelltypen: `main`, `best`, `sub`, `offer`, `yes`, `no`, `text`, `list` (mit `items`).
+- Muss zusammenpassen: Zahlen in `banken` = Zeilen „Aktionszins“, „Dauer Aktionszins“, „Höchstbetrag“, „Zins danach“.
+
 Für beide gilt: Affiliate- und Partnerlinks, Logos, Überschriften und Werbehinweise
 stehen fest im Code auf der Website und gehören nicht in diese Dateien. Anbieter
 nicht hinzufügen, entfernen oder umsortieren (das geht nur zusammen mit dem Code).
