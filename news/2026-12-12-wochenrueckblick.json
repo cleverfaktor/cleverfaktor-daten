@@ -1,0 +1,95 @@
+{
+  "id": "2026-12-12-wochenrueckblick",
+  "typ": "wochenrueckblick",
+  "erstellt": "2026-12-12T02:58:00+01:00",
+  "bezug_von": "2026-12-07",
+  "bezug_bis": "2026-12-11",
+  "titel": "Fed erhöht den Leitzins, Tesla und Nvidia mit schwachem Wochenstart",
+  "lead": "Die US-Notenbank hat den Leitzins in dieser Woche erneut angehoben und für 2027 weitere Schritte signalisiert. Zum Wochenstart standen vor allem große Technologiewerte unter Druck, während sich Bitcoin von seinem Ausverkauf am Wochenende erholte.",
+  "beschreibung": "Wochenrückblick: Fed hebt den Leitzins auf 4,00 bis 4,25 Prozent, Tesla und Nvidia schwach, Bitcoin erholt sich, Eli Lilly und Verizon mit Neuigkeiten.",
+  "themen": [
+    {
+      "titel": "Fed hebt den Leitzins erneut an",
+      "absaetze": [
+        "Die US-Notenbank Fed hat am Mittwoch die Spanne für ihren Leitzins um 0,25 Prozentpunkte auf 4,00 bis 4,25 Prozent erhöht. Die Entscheidung fiel einstimmig, es ist die zweite Anhebung innerhalb von drei Sitzungen. In ihrer Erklärung bezeichnet die Notenbank die Inflation weiterhin als erhöht und die Wirtschaft als kräftig wachsend.",
+        "Bemerkenswert sind die neuen Projektionen: Im Mittel rechnen die Mitglieder nun mit zwei weiteren Zinsschritten nach oben im Jahr 2027, im September war es noch einer. Der im Oktober gemessene PCE-Preisindex lag 3,8 Prozent über dem Vorjahr. Den Zinsforderungen aus dem Weißen Haus, das öffentlich auf Senkungen gedrängt hatte, folgte die Fed damit nicht. Die nächste Entscheidung steht am 27. Januar 2027 an."
+      ]
+    },
+    {
+      "titel": "Schwacher Wochenstart für Technologiewerte",
+      "absaetze": [
+        "Schon am Montag gaben die US-Börsen deutlich nach, besonders der technologielastige Nasdaq 100. Nach Berichten von dpa-AFX setzten Sorgen vor einer zu straffen Geldpolitik vor allem KI-Werten zu, zudem war der US-Arbeitsmarktbericht der Vorwoche schwach ausgefallen.",
+        "Nvidia verlor an diesem Tag rund 5,6 Prozent. Der Konzern hat seinen Quartalsbericht verschoben und prüft, ob bestimmte Lieferungen nach Taiwan den US-Vorschriften entsprechen. Der Cloud-Anbieter CoreWeave rutschte nach einer großen Aktienplatzierung ebenfalls ab."
+      ]
+    },
+    {
+      "titel": "Tesla: Fusion mit SpaceX vorerst vom Tisch",
+      "absaetze": [
+        "Den größten Rückschlag unter den Schwergewichten musste am Montag Tesla hinnehmen: Die Aktie fiel um rund 10 Prozent, nachdem eine geplante Fusion mit SpaceX laut dpa-AFX vorerst nicht weiterverfolgt wird. Auch die SpaceX-Aktie gab nach.",
+        "Für Anleger in breiten Technologie-ETFs zeigt der Tag, wie stark einzelne große Werte die Indizes bewegen können, wenn mehrere Schwergewichte gleichzeitig unter Druck geraten."
+      ]
+    },
+    {
+      "titel": "Eli Lilly und Verizon mit Neuigkeiten",
+      "absaetze": [
+        "Gegen den schwachen Gesamtmarkt behauptete sich Eli Lilly zum Wochenstart leicht im Plus. Der Pharmakonzern legte neue Studiendaten zu seinem Abnehmwirkstoff Retatrutid vor und kündigte ein neues Aktienrückkaufprogramm an. Am selben Tag fand der Innovation Day für Investoren statt.",
+        "Verizon gewann ebenfalls leicht. Der Telekomkonzern plant die Übernahme von Fidium, über die zuerst die Financial Times berichtet hatte."
+      ]
+    },
+    {
+      "titel": "Bitcoin erholt sich nach dem Ausverkauf",
+      "absaetze": [
+        "Am Kryptomarkt folgte auf einen heftigen Ausverkauf am Wochenende eine kräftige Gegenbewegung zum Wochenstart. Gestützt wurde die Erholung unter anderem von einer gemeinsamen Stellungnahme von OpenAI und Anthropic, wonach entdeckte Schwächen in Teilen der Internet-Verschlüsselung keine unmittelbare Bedrohung darstellen.",
+        "Die Stimmung blieb dennoch angespannt: Der Fear-and-Greed-Index für Kryptowährungen lag am Montag im Bereich extremer Angst. Aus US-Bitcoin-ETFs waren in der Vorwoche netto rund 1,8 Milliarden Dollar abgeflossen, zudem wurden gehebelte Positionen in Milliardenhöhe aufgelöst."
+      ]
+    }
+  ],
+  "eingeordnet": [
+    "Die Woche zeigt, wie eng Zinsen, Technologiewerte und Kryptowährungen derzeit zusammenhängen. Steigende Leitzinsen verteuern Kapital, was besonders hoch bewertete Wachstumswerte belasten kann. Die Aussicht auf weitere Zinsschritte im Jahr 2027 dürfte die Märkte daher noch eine Weile begleiten.",
+    "Starke Tagesbewegungen einzelner Schwergewichte wie Tesla oder Nvidia sind für langfristig orientierte Anleger mit breit gestreuten ETFs meist weniger entscheidend als für Einzelaktien-Depots. Wer stärker in einzelne Technologiewerte oder Kryptowährungen investiert ist, kann solche Phasen zum Anlass nehmen, die eigene Risikoverteilung zu überprüfen. Eine Anlageempfehlung ist das nicht."
+  ],
+  "ausblick": [
+    {
+      "datum": "2026-12-17",
+      "text": "Zinsentscheid der Europäischen Zentralbank (Einlagensatz aktuell 2,50 Prozent)"
+    },
+    {
+      "datum": "2026-12-17",
+      "text": "Zinsentscheid der Bank of England"
+    },
+    {
+      "datum": "2026-12-18",
+      "text": "Zinsentscheid der Bank of Japan (Leitzins aktuell 1,25 Prozent)"
+    }
+  ],
+  "quellen": [
+    {
+      "name": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "name": "Stock Analysis",
+      "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/"
+    },
+    {
+      "name": "OPB (NPR)",
+      "url": "https://www.opb.org/article/2026/12/09/federal-reserve-raises-interest-rate-despite-trump-pressure/"
+    },
+    {
+      "name": "FundResearch (dpa-AFX)",
+      "url": "https://www.fundresearch.de/nachrichten/2026/12/roundup-aktien-new-york-schluss-nasdaq-mit-weiterem-rueckschlag-554602.php"
+    },
+    {
+      "name": "Cryptoticker",
+      "url": "https://cryptoticker.io/de/kryptomarkt-7-dezember-2026/"
+    },
+    {
+      "name": "EZB",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "name": "Thrive in Markets (Wirtschaftskalender)",
+      "url": "https://thriveinmarkets.com/de/calendar/2026-12-14/"
+    }
+  ]
+}
