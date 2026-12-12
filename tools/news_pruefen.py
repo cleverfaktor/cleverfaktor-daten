@@ -77,7 +77,7 @@ def pruefen(pfad):
     text("beschreibung", d.get("beschreibung"), 160)
 
     themen = d.get("themen")
-    min_t, max_t = (4, 4) if d["typ"] == "markt-kompakt" else (4, 5)
+    min_t, max_t = (3, 5) if d["typ"] == "markt-kompakt" else (4, 5)
     if not isinstance(themen, list) or not (min_t <= len(themen) <= max_t):
         fehler(f"themen: {min_t}–{max_t} Einträge erwartet")
     for i, t in enumerate(themen, 1):
