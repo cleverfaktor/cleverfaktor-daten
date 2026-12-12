@@ -126,3 +126,23 @@ stehen fest im Code auf der Website und gehören nicht in diese Dateien. Anbiete
 nicht hinzufügen, entfernen oder umsortieren (das geht nur zusammen mit dem Code).
 Nur Angaben aus offiziellen Preis- und Leistungsverzeichnissen bzw. Gebührenseiten
 der Anbieter übernehmen. Im Zweifel den bisherigen Wert stehen lassen.
+
+## news/ (CleverFaktor News)
+
+Automatische Marktberichte für https://cleverfaktor.de/news/. Eine geplante Claude-Aufgabe schreibt
+Di–Sa gegen 2:45 Uhr (deutsche Zeit) eine Datei, das WordPress-Plugin „CleverFaktor News“ holt sie
+stündlich ab und legt einen Beitrag an. Kurse stehen NICHT in den Dateien – den Kurs-Kasten erzeugt
+das Plugin aus den CleverFaktor-Marktdaten.
+
+- `news/index.json`: `{"version": 1, "dateien": ["JJJJ-MM-TT-markt-kompakt.json", ...]}`, neueste zuerst,
+  höchstens 30 Einträge. Ältere Dateien werden gelöscht (die Beiträge stehen dann schon in WordPress).
+- Dateiname = `id` + `.json`, `id` = `JJJJ-MM-TT-markt-kompakt` oder `JJJJ-MM-TT-wochenrueckblick`
+  (Datum = Tag der Erstellung).
+- Felder: `id`, `typ` (`markt-kompakt` | `wochenrueckblick`), `erstellt` (ISO 8601 mit Zeitzone),
+  `bezug_von`, `bezug_bis` (JJJJ-MM-TT; Markt kompakt: beide = berichteter Handelstag; Wochenrückblick:
+  Montag und Freitag der Woche), `titel` (max. 110 Zeichen), `lead` (1–2 Sätze, max. 400),
+  `beschreibung` (Meta-Beschreibung für Google, max. 160), `themen` (2–6 Einträge `{titel, absaetze[1–4]}`),
+  `eingeordnet` (1–3 Absätze „Clever eingeordnet“), `ausblick` (`{datum, text}`, max. 8),
+  `quellen` (`{name, url}`, nur https, 1–12).
+- Nur Klartext, kein HTML. Das Plugin übernimmt jede Datei genau einmal und überschreibt nie einen
+  vorhandenen Beitrag. Dateien, die älter als 3 Tage sind, werden nicht mehr veröffentlicht.
