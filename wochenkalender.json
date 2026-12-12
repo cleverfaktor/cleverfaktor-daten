@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated": "2026-12-11T06:55:00+01:00",
-  "week_start": "2026-12-07",
-  "week_end": "2026-12-11",
+  "updated": "2026-12-12T18:40:00+01:00",
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-18",
   "rates": [
     {
       "id": "ecb",
@@ -29,127 +29,103 @@
       "value": "1,25 %",
       "since": "2026-09-18",
       "next_meeting": "2026-12-18",
-      "source": "https://www.cnbc.com/2026/10/30/boj-inflation-target-rates.html"
+      "source": "https://www.morningstar.com/news/dow-jones/20261130223/boj-governor-signals-possible-december-rate-hike-update"
     }
   ],
   "events": [
     {
-      "date": "2026-12-07",
-      "time": "08:00",
+      "date": "2026-12-14",
+      "time": "",
+      "type": "politik",
+      "region": "US",
+      "title": "G20-Gipfel in Miami (bis 15.12.)",
+      "source": "https://g20.utoronto.ca/summits/2026miami.html"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "11:00",
       "type": "konjunktur",
       "region": "DE",
-      "title": "Deutschland: Auftragseingang Industrie Oktober",
-      "source": "https://www.onvista.de/news/2026/12-04-wochenvorschau-termine-bis-18-dezember-2026-0-10-26587051"
+      "title": "ZEW-Konjunkturerwartungen Dezember",
+      "source": "https://www.zew.de/fileadmin/FTP/div/ZEW-Konjunkturerwartungen_Termine2026_2027.pdf"
     },
     {
-      "date": "2026-12-07",
-      "time": "15:00",
-      "type": "unternehmen",
-      "region": "US",
-      "title": "Eli Lilly: Innovation Day für Investoren",
-      "source": "https://investor.lilly.com/node/55371"
-    },
-    {
-      "date": "2026-12-08",
-      "time": "00:50",
-      "type": "konjunktur",
-      "region": "JP",
-      "title": "Japan: BIP 3. Quartal (2. Schätzung)",
-      "source": "https://www.onvista.de/news/2026/12-04-wochenvorschau-termine-bis-18-dezember-2026-0-10-26587051"
-    },
-    {
-      "date": "2026-12-08",
-      "time": "08:00",
-      "type": "konjunktur",
-      "region": "DE",
-      "title": "Deutschland: Industrieproduktion Oktober",
-      "source": "https://www.onvista.de/news/2026/12-04-wochenvorschau-termine-bis-18-dezember-2026-0-10-26587051"
-    },
-    {
-      "date": "2026-12-08",
-      "time": "14:30",
-      "type": "unternehmen",
-      "region": "US",
-      "title": "Johnson & Johnson: Enterprise Business Review",
-      "source": "https://www.jnj.com/media-center/press-releases/johnson-johnson-to-host-enterprise-business-review/2026"
-    },
-    {
-      "date": "2026-12-08",
-      "time": "17:30",
-      "type": "unternehmen",
-      "region": "US",
-      "title": "Microsoft: Hauptversammlung (virtuell)",
-      "source": "https://www.microsoft.com/en-us/investor/annual-meeting.aspx"
-    },
-    {
-      "date": "2026-12-09",
-      "time": "02:30",
-      "type": "inflation",
-      "region": "CN",
-      "title": "China: Verbraucherpreise November",
-      "source": "https://www.onvista.de/news/2026/12-04-wochenvorschau-termine-bis-18-dezember-2026-0-10-26587051"
-    },
-    {
-      "date": "2026-12-09",
-      "time": "20:00",
-      "type": "notenbank",
-      "region": "US",
-      "title": "Fed-Zinsentscheid (mit Projektionen)",
-      "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-    },
-    {
-      "date": "2026-12-10",
-      "time": "07:30",
-      "type": "unternehmen",
-      "region": "DE",
-      "title": "Münchener Rück: Ergebnisausblick 2027",
-      "source": "https://www.onvista.de/news/2026/12-04-wochenvorschau-termine-bis-18-dezember-2026-0-10-26587051"
-    },
-    {
-      "date": "2026-12-10",
-      "time": "08:00",
-      "type": "inflation",
-      "region": "DE",
-      "title": "Deutschland: Verbraucherpreise Nov. (endgültig)",
-      "source": "https://www.onvista.de/news/2026/12-04-wochenvorschau-termine-bis-18-dezember-2026-0-10-26587051"
-    },
-    {
-      "date": "2026-12-10",
+      "date": "2026-12-15",
       "time": "14:30",
       "type": "inflation",
       "region": "US",
-      "title": "US-Verbraucherpreise November (CPI)",
+      "title": "US-Erzeugerpreise November (PPI)",
       "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
     },
     {
-      "date": "2026-12-10",
-      "time": "",
-      "type": "unternehmen",
+      "date": "2026-12-16",
+      "time": "14:30",
+      "type": "konjunktur",
       "region": "US",
-      "title": "IBM: Quantum Day 2026",
-      "source": "https://www.ibm.com/investor/events/presentations"
+      "title": "US-Einzelhandelsumsätze November",
+      "source": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
     },
     {
-      "date": "2026-12-11",
-      "time": "08:00",
+      "date": "2026-12-17",
+      "time": "10:30",
       "type": "konjunktur",
+      "region": "DE",
+      "title": "ifo-Geschäftsklima Dezember",
+      "source": "https://www.ifo.de/en/survey/ifo-business-climate-index-germany"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "13:00",
+      "type": "notenbank",
       "region": "UK",
-      "title": "Großbritannien: BIP Oktober",
-      "source": "https://www.onvista.de/news/2026/12-04-wochenvorschau-termine-bis-18-dezember-2026-0-10-26587051"
+      "title": "Bank of England: Zinsentscheid",
+      "source": "https://thriveinmarkets.com/de/calendar/2026-12-14/"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "14:15",
+      "type": "notenbank",
+      "region": "EU",
+      "title": "EZB-Zinsentscheid (mit Projektionen)",
+      "source": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "",
+      "type": "politik",
+      "region": "EU",
+      "title": "EU-Gipfel in Brüssel (bis 18.12.)",
+      "source": "https://www.lbbw.de/artikel/maerkte-verstehen/termine-dezember-2026_antz7oxdg2_d.html"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "",
+      "type": "notenbank",
+      "region": "JP",
+      "title": "Bank of Japan: Zinsentscheid",
+      "source": "https://www.fxstreet.com/news/boj-to-raise-rates-by-a-quarter-point-in-december-reuters-poll-202612092334"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "",
+      "type": "boerse",
+      "region": "",
+      "title": "Großer Verfall („Hexensabbat“)",
+      "source": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
     }
   ],
   "earnings": [
     {
-      "date": "2026-12-09",
-      "company": "Broadcom"
+      "date": "2026-12-14",
+      "company": "Oracle"
     },
     {
-      "date": "2026-12-09",
-      "company": "Adobe"
+      "date": "2026-12-17",
+      "company": "Micron"
     },
     {
-      "date": "2026-12-10",
-      "company": "Costco"
+      "date": "2026-12-17",
+      "company": "Nike"
     }
   ]
 }
