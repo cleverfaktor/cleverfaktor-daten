@@ -21354,7 +21354,9 @@
   },
   {
    "land": "China",
-   "satz": 10
+   "satz": 10,
+   "einbehalt": "10 % (Aktien in Hongkong (H-Aktien) und über Stock Connect)",
+   "hinweis": "Entspricht dem Abkommenssatz. Ohne Nachweis der Ansässigkeit in Deutschland können bis zu 20 % einbehalten werden."
   },
   {
    "land": "Australien",
@@ -21374,10 +21376,145 @@
    "satz": 0
   },
   {
+   "land": "Dänemark",
+   "satz": 15,
+   "einbehalt": "27 %",
+   "hinweis": "Der Mehrbetrag (12 %) lässt sich nur auf Antrag bei der dänischen Steuerbehörde erstatten."
+  },
+  {
+   "land": "Finnland",
+   "satz": 15,
+   "einbehalt": "30 % (bei Verwahrung über eine Sammelstelle oft 35 %)",
+   "hinweis": "Der Mehrbetrag lässt sich nur auf Antrag bei der finnischen Steuerverwaltung erstatten."
+  },
+  {
+   "land": "Norwegen",
+   "satz": 15,
+   "einbehalt": "25 %",
+   "hinweis": "Der Mehrbetrag (10 %) lässt sich auf Antrag in Norwegen erstatten. Die deutsche Depotbank rechnet die norwegische Steuer zunächst nicht an; die verbleibenden 15 % lassen sich über die Steuererklärung anrechnen."
+  },
+  {
+   "land": "Belgien",
+   "satz": 15,
+   "einbehalt": "30 %",
+   "hinweis": "Der Mehrbetrag (15 %) lässt sich nur auf Antrag in Belgien erstatten."
+  },
+  {
+   "land": "Portugal",
+   "satz": 15,
+   "einbehalt": "28 %",
+   "hinweis": "Der Mehrbetrag (13 %) lässt sich nur auf Antrag in Portugal erstatten."
+  },
+  {
+   "land": "Österreich",
+   "satz": 15,
+   "einbehalt": "27,5 %",
+   "hinweis": "Der Mehrbetrag (12,5 %) lässt sich nur auf Antrag beim österreichischen Finanzamt erstatten."
+  },
+  {
+   "land": "Polen",
+   "satz": 15,
+   "einbehalt": "19 %",
+   "hinweis": "Der Mehrbetrag (4 %) lässt sich nur auf Antrag in Polen erstatten."
+  },
+  {
+   "land": "Griechenland",
+   "satz": 5,
+   "einbehalt": "5 %",
+   "hinweis": "Der Einbehalt liegt unter dem Abkommenssatz, keine Erstattung nötig."
+  },
+  {
+   "land": "Türkei",
+   "satz": 15,
+   "einbehalt": "15 %",
+   "hinweis": "Seit 22.12.2024 15 % (vorher 10 %); entspricht dem Abkommenssatz, keine Erstattung nötig."
+  },
+  {
+   "land": "Rumänien",
+   "satz": 15,
+   "einbehalt": "16 %",
+   "hinweis": "Seit 01.01.2026 16 % (vorher 10 %); der Mehrbetrag (1 %) lässt sich nur auf Antrag erstatten."
+  },
+  {
+   "land": "Mexiko",
+   "satz": 10,
+   "einbehalt": "10 %",
+   "hinweis": "Der Einbehalt liegt unter dem Abkommenssatz, keine Erstattung nötig."
+  },
+  {
+   "land": "Brasilien",
+   "satz": 10,
+   "einbehalt": "10 %",
+   "hinweis": "Seit 01.01.2026; vorher waren Dividenden frei. Kein Doppelbesteuerungsabkommen mit Deutschland. Zinsen auf das Eigenkapital (JCP), die viele brasilianische Unternehmen zusätzlich zahlen, werden mit 15 % besteuert."
+  },
+  {
+   "land": "Indien",
+   "satz": 10,
+   "einbehalt": "20 % zuzüglich Zuschlag (meist 20,8 %)",
+   "hinweis": "Der Abkommenssatz von 10 % gilt direkt nur mit Ansässigkeitsnachweis vor der Zahlung, sonst lässt sich der Mehrbetrag nur auf Antrag in Indien erstatten."
+  },
+  {
+   "land": "Indonesien",
+   "satz": 15,
+   "einbehalt": "20 %",
+   "hinweis": "Der Mehrbetrag (5 %) lässt sich nur auf Antrag in Indonesien erstatten."
+  },
+  {
+   "land": "Thailand",
+   "satz": 10,
+   "einbehalt": "10 %",
+   "hinweis": "Der Einbehalt liegt unter dem Abkommenssatz, keine Erstattung nötig."
+  },
+  {
+   "land": "Malaysia",
+   "satz": 0,
+   "hinweis": "Malaysia erhebt keine Quellensteuer auf Dividenden."
+  },
+  {
+   "land": "Philippinen",
+   "satz": 15,
+   "einbehalt": "25 %",
+   "hinweis": "Der Mehrbetrag (10 %) lässt sich nur auf Antrag auf den Philippinen erstatten."
+  },
+  {
+   "land": "Saudi-Arabien",
+   "satz": 5,
+   "einbehalt": "5 %",
+   "hinweis": "Kein Doppelbesteuerungsabkommen mit Deutschland."
+  },
+  {
+   "land": "Vereinigte Arabische Emirate",
+   "satz": 0,
+   "hinweis": "Die Emirate erheben keine Quellensteuer auf Dividenden."
+  },
+  {
+   "land": "Katar",
+   "satz": 0,
+   "hinweis": "Katar erhebt keine Quellensteuer auf Dividenden."
+  },
+  {
+   "land": "Israel",
+   "satz": 10,
+   "einbehalt": "25 %",
+   "hinweis": "Der Mehrbetrag (15 %) lässt sich nur auf Antrag in Israel erstatten. Bei Immobiliengesellschaften (REITs) erlaubt das Abkommen bis zu 15 %."
+  },
+  {
+   "land": "Südafrika",
+   "satz": 15,
+   "einbehalt": "20 %",
+   "hinweis": "Mit einer Ansässigkeitserklärung vor der Zahlung gilt direkt 15 %, sonst lässt sich der Mehrbetrag (5 %) nur auf Antrag erstatten."
+  },
+  {
+   "land": "Neuseeland",
+   "satz": 15,
+   "einbehalt": "30 % (bei voll mit Steuergutschrift ausgeschütteten Dividenden 15 %)",
+   "hinweis": "Der Mehrbetrag lässt sich nur auf Antrag in Neuseeland erstatten."
+  },
+  {
    "land": "ETFs mit Fondssitz Irland oder Deutschland",
    "satz": 0,
    "hinweis": "Auf Ausschüttungen dieser ETFs fällt keine ausländische Quellensteuer an."
   }
  ],
- "quellensteuer_stand": "2026-11-02"
+ "quellensteuer_stand": "2026-12-14"
 }
