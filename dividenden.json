@@ -19542,7 +19542,7 @@
    "isin": "US8740391003",
    "waehrung": "USD",
    "land": "Taiwan",
-   "qst": 21,
+   "qst": 10,
    "rhythmus": "quartalsweise",
    "zahlungen": [
     {
@@ -21349,8 +21349,9 @@
   },
   {
    "land": "Taiwan",
-   "satz": 21,
-   "hinweis": "Der Abkommenssatz von 10 % gilt nur nach Erstattungsantrag."
+   "satz": 10,
+   "hinweis": "Der Mehrbetrag (11 %) lässt sich nur auf Antrag in Taiwan erstatten. Für bestimmte Immobiliengesellschaften gilt der Abkommenssatz nicht.",
+   "einbehalt": "21 %"
   },
   {
    "land": "China",
@@ -21397,7 +21398,7 @@
    "land": "Belgien",
    "satz": 15,
    "einbehalt": "30 %",
-   "hinweis": "Der Mehrbetrag (15 %) lässt sich nur auf Antrag in Belgien erstatten."
+   "hinweis": "Der Mehrbetrag (15 %) lässt sich nur auf Antrag in Belgien erstatten. Laut Übersicht des Bundeszentralamts für Steuern rechnet die deutsche Depotbank die belgische Quellensteuer nicht an."
   },
   {
    "land": "Portugal",
