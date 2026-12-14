@@ -19542,7 +19542,7 @@
    "isin": "US8740391003",
    "waehrung": "USD",
    "land": "Taiwan",
-   "qst": 10,
+   "qst": 21,
    "rhythmus": "quartalsweise",
    "zahlungen": [
     {
@@ -21350,7 +21350,7 @@
   {
    "land": "Taiwan",
    "satz": 10,
-   "hinweis": "Der Mehrbetrag (11 %) lässt sich nur auf Antrag in Taiwan erstatten. Für bestimmte Immobiliengesellschaften gilt der Abkommenssatz nicht.",
+   "hinweis": "Der Mehrbetrag (11 %) lässt sich nur auf Antrag in Taiwan erstatten. Für das ADR von TSMC rechnet CleverDividende weiter mit 21 %, weil die 10 % dort nur über diese Erstattung erreichbar sind. Für bestimmte Immobiliengesellschaften gilt der Abkommenssatz nicht.",
    "einbehalt": "21 %"
   },
   {
