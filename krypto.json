@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-11-15T02:59:40+01:00",
- "stand": "2026-11-15",
+ "updated": "2026-12-15T03:05:42+01:00",
+ "stand": "2026-12-15",
  "boersen": [
   "okx",
   "bitvavo",
@@ -50,7 +50,7 @@
     [
      {
       "t": "main",
-      "v": "0,78 %"
+      "v": "0,80 %"
      },
      {
       "t": "sub",
@@ -94,13 +94,17 @@
      },
      {
       "t": "sub",
-      "v": "ab 200 € Kaufsumme, zzgl. Spread; Advanced 1,2 %"
+      "v": "ab 200 € Kaufsumme, zzgl. Spread; Advanced 0,25 % Maker, 0,50 % Taker (EU)"
      }
     ],
     [
      {
       "t": "main",
-      "v": "1,29 %"
+      "v": "1,49 %"
+     },
+     {
+      "t": "sub",
+      "v": "beim Sofortkauf, mit Empfehlungscode 1,29 %"
      }
     ]
    ]
@@ -266,7 +270,7 @@
     [
      {
       "t": "main",
-      "v": "70"
+      "v": "70+"
      }
     ],
     [
@@ -515,7 +519,7 @@
      },
      {
       "t": "sub",
-      "v": "Bitcoin: ca. 1,10 €"
+      "v": "Bitcoin: ca. 0,65 €"
      }
     ],
     [
@@ -545,7 +549,7 @@
      },
      {
       "t": "sub",
-      "v": "Bitcoin: ca. 29,25 €"
+      "v": "Bitcoin: ca. 17 €"
      }
     ],
     [
@@ -555,7 +559,7 @@
      },
      {
       "t": "sub",
-      "v": "Bitcoin: ca. 1,10 €"
+      "v": "Bitcoin: ca. 0,65 €"
      }
     ],
     [
@@ -575,7 +579,7 @@
      },
      {
       "t": "sub",
-      "v": "Bitcoin: ca. 0,15 €"
+      "v": "Bitcoin: ca. 0,09 €"
      }
     ],
     [
@@ -585,7 +589,7 @@
      },
      {
       "t": "sub",
-      "v": "Bitcoin: ca. 0,37 €, dynamische Gebühr"
+      "v": "Bitcoin: ca. 0,22 €, dynamische Gebühr"
      }
     ],
     [
@@ -595,7 +599,7 @@
      },
      {
       "t": "sub",
-      "v": "Bitcoin: ca. 0,73 €, automatischer Transfer möglich"
+      "v": "Bitcoin: ca. 0,42 €, automatischer Transfer möglich"
      }
     ]
    ]
@@ -745,7 +749,7 @@
      },
      {
       "t": "sub",
-      "v": "Daueraufträge werden bei Eingang sofort in Bitcoin investiert"
+      "v": "ab 10 €, ab dem 8. Tag ohne Kaufgebühr; Daueraufträge werden bei Eingang sofort in Bitcoin investiert"
      }
     ]
    ]
@@ -812,7 +816,7 @@
     [
      {
       "t": "main",
-      "v": "15 €"
+      "v": "10 €"
      }
     ]
    ]
@@ -1155,7 +1159,7 @@
       "t": "cons",
       "items": [
        "Gebührenmodell intransparent",
-       "Auch Coinbase Advanced vergleichsweise teuer"
+       "Kauf in der App deutlich teurer als in Coinbase Advanced"
       ]
      }
     ],
@@ -1266,17 +1270,17 @@
    ]
   }
  ],
- "hinweis": "Die Angaben beziehen sich auf den oben genannten Datenstand und stammen von den Gebührenseiten der Anbieter, den Registern der Aufsichtsbehörden sowie aus Praxistests von Vergleichsportalen. Gebühren, Spreads, Coin-Auswahl und Funktionen können sich jederzeit ändern. Maßgeblich sind die aktuellen Angaben des jeweiligen Anbieters. Kryptowährungen unterliegen starken Kursschwankungen, ein Totalverlust ist möglich.",
+ "hinweis": "Die Angaben beziehen sich auf den oben genannten Datenstand und stammen von den Gebührenseiten der Anbieter, den Registern der Aufsichtsbehörden sowie aus Praxistests von Vergleichsportalen. Gebühren, Spreads, Coin-Auswahl und Funktionen können sich jederzeit ändern. Maßgeblich sind die aktuellen Angaben des jeweiligen Anbieters. Kryptowährungen unterliegen starken Kursschwankungen, ein Totalverlust ist möglich. Seit 2026 fragen Kryptobörsen in der EU wegen der Meldepflicht an die Steuerbehörden (DAC8) die Steuer-Identifikationsnummer ab. In Deutschland muss sie bei Bestandskunden bis zum 01.01.2027 vorliegen.",
  "footnotes": [
   {
    "mark": "¹",
    "title": "Kosten pro 500 €",
-   "text": "Gesamtkosten für einen Kauf von Bitcoin im Wert von 500 € per SEPA-Einzahlung, einschließlich Gebühr und Spread, laut Praxistest des Kryptobörsen-Vergleichs von Finanzfluss (Stand 11/2026). Crypto.com und 21bitcoin sind dort aktuell nicht aufgeführt; für sie gelten die Werte aus Stand 10/2026. Der Spread schwankt je nach Marktlage, die Werte sind daher Richtwerte. Bei OKX gilt der Wert für den Handel im Exchange-Modus (Spot-Gebühren im EWR seit 25.09.2026: 0,10 % Maker, 0,20 % Taker). Bei Kraken Pro gilt der Wert für Limit-Orders (Maker); Marktorders kosten im untersten Tier 0,80 %. eToro ist im Praxistest nicht enthalten; der Wert ist eine Schätzung aus 1 % Gebühr und ca. 0,75 % Spread laut kryptovergleich.de, zzgl. Umtausch bei Einzahlung in Euro."
+   "text": "Gesamtkosten für einen Kauf von Bitcoin im Wert von 500 € per SEPA-Einzahlung, einschließlich Gebühr und Spread, laut Praxistest des Kryptobörsen-Vergleichs von Finanzfluss (Stand 11/2026). Crypto.com ist dort aktuell nicht aufgeführt; hier gilt der Wert aus Stand 10/2026. Der Spread schwankt je nach Marktlage, die Werte sind daher Richtwerte. Bei OKX gilt der Wert für den Handel im Exchange-Modus (Spot-Gebühren im EWR seit 25.09.2026: 0,10 % Maker, 0,20 % Taker). Bei Kraken Pro gilt der Wert für Limit-Orders (Maker); Marktorders kosten im untersten Tier 0,80 %. Bei Coinbase Advanced beruht der Wert noch auf 1,2 % Gebühr; seit 16.09.2026 gelten in der EU laut Medienberichten 0,25 % (Maker) und 0,50 % (Taker), die tatsächlichen Kosten können daher niedriger ausfallen. eToro ist im Praxistest nicht enthalten; der Wert ist eine Schätzung aus 1 % Gebühr und ca. 0,75 % Spread laut kryptovergleich.de, zzgl. Umtausch bei Einzahlung in Euro."
   },
   {
    "mark": "²",
    "title": "Auszahlung",
-   "text": "Kosten für eine Bitcoin-Auszahlung als Richtwert. Netzwerkgebühren ändern sich laufend und unterscheiden sich je nach Kryptowährung und Netzwerk."
+   "text": "Kosten für eine Bitcoin-Auszahlung als Richtwert, umgerechnet bei einem Bitcoin-Kurs von rund 42.400 € (Dezember 2026). Netzwerkgebühren ändern sich laufend und unterscheiden sich je nach Kryptowährung und Netzwerk."
   },
   {
    "mark": "³",
@@ -1331,7 +1335,7 @@
      "sepa",
      "card"
     ],
-    "minus": "Gesamtkosten beim Kauf höher als angezeigt, Bitcoin-Auszahlung ca. 29,25 €"
+    "minus": "Gesamtkosten beim Kauf höher als angezeigt, Bitcoin-Auszahlung ca. 17 €"
    },
    "kraken": {
     "name": "Kraken",
@@ -1376,7 +1380,7 @@
      "card",
      "paypal"
     ],
-    "minus": "Gebührenmodell intransparent, auch Coinbase Advanced vergleichsweise teuer"
+    "minus": "Gebührenmodell intransparent, Kauf in der App deutlich teurer als in Coinbase Advanced"
    },
    "21bitcoin": {
     "name": "21bitcoin",
@@ -1511,7 +1515,7 @@
      ],
      "bison": [
       2,
-      "70 ausgewählte Coins, darunter alle großen"
+      "Über 70 ausgewählte Coins, darunter alle großen"
      ],
      "kraken": [
       1,
@@ -1751,7 +1755,7 @@
      ],
      "traderepublic": [
       2,
-      "Günstige Bitcoin-Auszahlung (ca. 0,15 €)"
+      "Günstige Bitcoin-Auszahlung (ca. 0,09 €)"
      ],
      "coinbase": [
       1,
