@@ -1,0 +1,98 @@
+{
+  "id": "2026-12-15-markt-kompakt",
+  "typ": "markt-kompakt",
+  "erstellt": "2026-12-15T02:52:11+01:00",
+  "bezug_von": "2026-12-14",
+  "bezug_bis": "2026-12-14",
+  "titel": "Wall Street dreht ins Minus, Oracle wächst kräftig, Bitcoin gibt nach",
+  "lead": "Die US-Börsen haben am Montag frühe Gewinne abgegeben und klar im Minus geschlossen. Tesla stemmte sich gegen den Trend, Oracle meldete nach Börsenschluss ein deutliches Umsatzplus, und Kryptowährungen sowie Edelmetalle gerieten unter Druck.",
+  "beschreibung": "Markt kompakt: US-Börsen drehen ins Minus, Tesla legt zu, Oracle steigert den Umsatz um 38 Prozent, Bitcoin und Gold geben nach.",
+  "themen": [
+    {
+      "titel": "US-Börsen geben frühe Gewinne wieder ab",
+      "absaetze": [
+        "Nach einem freundlichen Start drehten die US-Börsen am Montag ins Minus. Der S&P 500 schloss unter der Marke von 7.000 Punkten und liegt damit wieder mehr als zehn Prozent unter seinem Rekord von Anfang Oktober. Ab diesem Abstand ist üblicherweise von einer Korrektur die Rede. Auch der Nasdaq 100 gab deutlich nach, der Volatilitätsindex VIX stieg.",
+        "Besonders schwach waren Halbleiterwerte: Der Branchenindex der Börse Philadelphia verlor rund drei Prozent. Unter den großen Technologiewerten fielen Meta, Nvidia und Microsoft spürbar. Bankaktien standen ebenfalls unter Druck, JPMorgan büßte knapp drei Prozent ein. Als Belastung wurde die Sorge genannt, dass hohe Zinsen die Wirtschaft bremsen und mehr Kredite ausfallen lassen."
+      ]
+    },
+    {
+      "titel": "Tesla legt gegen den Trend zu",
+      "absaetze": [
+        "Tesla gehörte zu den wenigen Gewinnern unter den Schwergewichten und stieg deutlich. Laut TradingKey führt die Website des Konzerns China nun als Region, in der das überwachte Fahrassistenzsystem FSD im Abonnement angeboten wird. Auf der chinesischen Tesla-Seite gab es demnach allerdings noch keine Möglichkeit, das Abo abzuschließen."
+      ]
+    },
+    {
+      "titel": "Oracle: Starkes Wachstum, hohe Investitionen",
+      "absaetze": [
+        "Oracle legte nach Börsenschluss Zahlen für das zweite Geschäftsquartal vor. Der Umsatz stieg um 38 Prozent auf 22,1 Milliarden Dollar und übertraf die Erwartungen. Das Geschäft mit Cloud-Infrastruktur wuchs um 146 Prozent. Die Aktie legte im nachbörslichen Handel zu.",
+        "Das Wachstum hat seinen Preis: Der freie Mittelzufluss lag bei minus 24,4 Milliarden Dollar. Die geplanten Investitionen bestätigte der Konzern mit 90 bis 95 Milliarden Dollar."
+      ]
+    },
+    {
+      "titel": "Starker Dollar drückt Gold, Ölpreis kaum verändert",
+      "absaetze": [
+        "Der US-Dollar zog an, der Euro gab entsprechend nach. Marktbeobachter verwiesen auf Wetten auf weitere Zinserhöhungen der Fed. Der Präsident der regionalen Fed von St. Louis, Alberto Musalem, hält einige weitere Schritte für möglicherweise nötig. Gold verlor vor diesem Hintergrund an Wert, Silber fiel noch stärker.",
+        "Brent-Öl bewegte sich kaum und notierte knapp unter 85 Dollar. Angebotsrisiken im Nahen Osten nach Angriffen der Huthi auf Ziele in Saudi-Arabien standen Sorgen vor einem Überangebot gegenüber."
+      ]
+    },
+    {
+      "titel": "Bitcoin und Ethereum unter Druck",
+      "absaetze": [
+        "Der Kryptomarkt folgte der schwachen Stimmung an den Aktienmärkten. Bitcoin gab deutlich nach, Ethereum verlor noch mehr. Einen eigenen Auslöser aus der Kryptobranche nannte Cryptoticker nicht, verwiesen wurde auf die Zinserwartungen und die Zurückhaltung vor den Oracle-Zahlen. Innerhalb von 24 Stunden wurden laut Motley Fool gehebelte Positionen im Wert von mehr als 320 Millionen Dollar aufgelöst.",
+        "Der Fear-and-Greed-Index für Kryptowährungen stand bei 6 von 100 Punkten und damit im Bereich extremer Angst. Ein Gegensignal kam aus der Vorwoche: In US-Bitcoin-ETFs flossen netto 571 Millionen Dollar, nach zuvor sechs Wochen mit Abflüssen."
+      ]
+    }
+  ],
+  "eingeordnet": [
+    "Der Montag zeigt, wie empfindlich die Märkte derzeit auf das Thema Zinsen reagieren. Aktien, Gold und Kryptowährungen gaben gleichzeitig nach, eine Streuung über diese Anlageklassen half an diesem Tag also wenig. Auf längere Sicht kann das anders aussehen, ein einzelner Handelstag sagt darüber kaum etwas aus.",
+    "Die Oracle-Zahlen verdeutlichen zudem die zentrale Frage rund um Künstliche Intelligenz: Die Nachfrage wächst stark, die Ausgaben aber ebenfalls. Ob sich die Investitionen auszahlen, dürfte die Kurse vieler Technologiewerte weiter bewegen. Eine Anlageempfehlung ist das nicht."
+  ],
+  "ausblick": [
+    {
+      "datum": "2026-12-15",
+      "text": "ZEW-Konjunkturerwartungen für Deutschland (11:00 Uhr) und US-Erzeugerpreise für November (14:30 Uhr)"
+    },
+    {
+      "datum": "2026-12-16",
+      "text": "US-Einzelhandelsumsätze für November (14:30 Uhr)"
+    },
+    {
+      "datum": "2026-12-17",
+      "text": "Zinsentscheid der Europäischen Zentralbank (14:15 Uhr, Einlagensatz aktuell 2,50 Prozent) und der Bank of England (13:00 Uhr)"
+    },
+    {
+      "datum": "2026-12-17",
+      "text": "Quartalszahlen von Micron und Nike"
+    },
+    {
+      "datum": "2026-12-18",
+      "text": "Zinsentscheid der Bank of Japan und großer Verfall an den Terminbörsen"
+    }
+  ],
+  "quellen": [
+    {
+      "name": "The Company Chronicle",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026"
+    },
+    {
+      "name": "TradingKey",
+      "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262348414-us-stocks-reverse-gains-as-tech-and-bank-fall-tradingkey"
+    },
+    {
+      "name": "Babypips",
+      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-14"
+    },
+    {
+      "name": "Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/crypto-market-today-dec-14-crypto-slides-as-risk-off-mood-prevails/"
+    },
+    {
+      "name": "Cryptoticker",
+      "url": "https://cryptoticker.io/en/crypto-news-vix-25-wall-street-sell-off-bitcoin/"
+    },
+    {
+      "name": "EZB (Terminkalender)",
+      "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+    }
+  ]
+}
