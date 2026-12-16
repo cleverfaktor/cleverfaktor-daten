@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-16-markt-kompakt",
+  "typ": "markt-kompakt",
+  "erstellt": "2026-12-16T02:52:09+01:00",
+  "bezug_von": "2026-12-15",
+  "bezug_bis": "2026-12-15",
+  "titel": "Zinssorgen drücken Wall Street, Nvidia auf Jahrestief, ZEW-Index bricht ein",
+  "lead": "Die US-Börsen haben am Dienstag erneut deutlich nachgegeben, obwohl Oracle nach starken Zahlen kräftig zulegte. In Deutschland enttäuschten die ZEW-Konjunkturerwartungen, der Dax schloss im Minus. Auch Öl und Bitcoin verbilligten sich.",
+  "beschreibung": "Markt kompakt: Zinssorgen belasten die US-Börsen, Nvidia fällt auf ein Jahrestief, Oracle springt an, der ZEW-Index enttäuscht, Öl und Bitcoin geben nach.",
+  "themen": [
+    {
+      "titel": "US-Börsen: Dow Jones gibt Jahresgewinn ab",
+      "absaetze": [
+        "Die Wall Street setzte ihre Talfahrt fort. Der S&P 500 rutschte unter 6.900 Punkte, der Nasdaq 100 verlor etwas weniger. Besonders hart traf es den Dow Jones: Er fiel um 1,6 Prozent auf rund 47.714 Punkte und liegt damit leicht unter seinem Stand von Ende 2025. Alle Branchen im S&P 500 gaben nach, am stärksten Energie- und Grundstoffwerte.",
+        "Als Belastung galten Sorgen um Inflation, Zinsen und die Gewinne mit Künstlicher Intelligenz. Die US-Erzeugerpreise sanken im November zwar wie erwartet um 0,1 Prozent zum Vormonat. Die Kernrate stieg aber um 0,4 Prozent und damit doppelt so stark wie prognostiziert. John Williams, Präsident der Fed von New York, hält zudem eine weitere Straffung im Jahr 2027 für wahrscheinlich."
+      ]
+    },
+    {
+      "titel": "Oracle springt an, Nvidia fällt auf Jahrestief",
+      "absaetze": [
+        "Oracle gewann nach den Quartalszahlen vom Vorabend knapp zehn Prozent. Gut kamen der Umsatzausblick und neue Verträge über 42 Milliarden Dollar mit großen Cloud-Anbietern an, darunter Google und Meta.",
+        "Nvidia war dagegen der schwächste Wert im Dow Jones und markierte ein neues Jahrestief. Berichten zufolge räumt der Konzern Großkunden längere Zahlungsziele ein. Außerdem wurde die Lieferung mehrerer KI-Chips nach China ausgesetzt. Tesla hielt sich mit einem leichten Plus besser: EU-Staaten unterstützen laut Reuters eine europaweite Einführung des Fahrassistenzsystems."
+      ]
+    },
+    {
+      "titel": "ZEW-Index enttäuscht, Dax im Minus",
+      "absaetze": [
+        "Die ZEW-Konjunkturerwartungen für Deutschland fielen im Dezember um 11,6 auf 24,0 Punkte. Erwartet worden waren rund 31 Punkte. Das Institut verwies laut Medienberichten auf fehlende Reformen und schwache Wirtschaftsdaten.",
+        "Der Dax schloss 0,85 Prozent tiefer bei rund 25.142 Punkten, nur neun der 40 Werte legten zu. Schlusslicht war Heidelberg Materials mit einem Minus von gut sieben Prozent, nachdem sich das Unternehmen in einem Gespräch mit Analysten überraschend vorsichtig gezeigt hatte. Rheinmetall führte den Index mit einem Plus von gut vier Prozent an."
+      ]
+    },
+    {
+      "titel": "Ölpreis auf Viermonatstief",
+      "absaetze": [
+        "Brent-Öl verbilligte sich und fiel unter 84 Dollar, den tiefsten Stand seit vier Monaten. Sorgen um die Nachfrage und ein reichliches Angebot wogen schwerer als die Risiken für die Schifffahrt im Nahen Osten. Gold bewegte sich dagegen nur wenig und blieb über 3.700 Dollar."
+      ]
+    },
+    {
+      "titel": "Bitcoin unter 45.000 Dollar",
+      "absaetze": [
+        "Bitcoin gab weiter nach und notierte in der Nacht zum Mittwoch unter 45.000 Dollar. Ethereum hielt sich stabiler. Als Gründe wurden die hartnäckige Inflation und die Furcht vor höheren Zinsen genannt. Aus US-Bitcoin-ETFs flossen am Montag 289 Millionen Dollar ab. Der Fear-and-Greed-Index für Kryptowährungen sank auf 5 von 100 Punkten und signalisiert extreme Angst."
+      ]
+    }
+  ],
+  "eingeordnet": [
+    "Der Dienstag zeigt, dass starke Zahlen eines einzelnen Unternehmens den Gesamtmarkt nicht unbedingt stützen. Oracle und Nvidia hängen beide am Ausbau der KI-Rechenzentren, entwickelten sich aber gegensätzlich. Anleger dürften inzwischen genauer unterscheiden, wer an den Investitionen verdient und wer dafür höhere Risiken eingeht.",
+    "Für die kommenden Tage bleibt das Zinsthema zentral. Eine höhere Kernrate bei den Erzeugerpreisen kann darauf hindeuten, dass der Preisdruck nur langsam nachlässt. Einzelne Monatswerte schwanken jedoch stark und sind noch kein Trend. Eine Anlageempfehlung ist das nicht."
+  ],
+  "ausblick": [
+    {
+      "datum": "2026-12-16",
+      "text": "US-Einzelhandelsumsätze für November (14:30 Uhr)"
+    },
+    {
+      "datum": "2026-12-17",
+      "text": "ifo-Geschäftsklima für Dezember"
+    },
+    {
+      "datum": "2026-12-17",
+      "text": "Zinsentscheid der Bank of England (13:00 Uhr) und der Europäischen Zentralbank (14:15 Uhr, Einlagensatz aktuell 2,50 Prozent)"
+    },
+    {
+      "datum": "2026-12-17",
+      "text": "Quartalszahlen von Micron und Nike"
+    },
+    {
+      "datum": "2026-12-18",
+      "text": "Zinsentscheid der Bank of Japan und großer Verfall an den Terminbörsen"
+    }
+  ],
+  "quellen": [
+    {
+      "name": "Yahoo Finance (Reuters)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-oracle-results-124422196.html"
+    },
+    {
+      "name": "Unusual Whales",
+      "url": "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15"
+    },
+    {
+      "name": "Eurasia Business News",
+      "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/"
+    },
+    {
+      "name": "aktiencheck.de",
+      "url": "https://aktiencheck.de/artikel/dax-tagesbilanz-zew-wall-street-fahrplan-mittwoch"
+    },
+    {
+      "name": "Goldesel",
+      "url": "https://goldesel.de/artikel/abendupdate-15-12-dax-schliesst-knapp-ueber-200-tage-linie-dow-faellt-unter-48-000-punkte"
+    }
+  ]
+}
