@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-12T18:40:00+01:00",
+  "updated": "2026-12-17T06:56:41+01:00",
   "week_start": "2026-12-14",
   "week_end": "2026-12-18",
   "rates": [
@@ -107,11 +107,27 @@
     },
     {
       "date": "2026-12-18",
+      "time": "08:00",
+      "type": "konjunktur",
+      "region": "DE",
+      "title": "NIM-Konsumklima für Januar",
+      "source": "https://nielseniq.com/global/de/news-center/2026/konsumklima-konsumklima-kaum-aufhellung-vor-weihnachten/"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "16:00",
+      "type": "konjunktur",
+      "region": "US",
+      "title": "US-Verbrauchervertrauen Uni Michigan (endgültig)",
+      "source": "https://www.sca.isr.umich.edu/"
+    },
+    {
+      "date": "2026-12-18",
       "time": "",
       "type": "boerse",
       "region": "",
       "title": "Großer Verfall („Hexensabbat“)",
-      "source": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+      "source": "https://www.ariva.de/news/wochenvorschau-termine-bis-30-dezember-2026-12244178"
     }
   ],
   "earnings": [
