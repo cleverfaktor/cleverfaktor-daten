@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-18-markt-kompakt",
+  "typ": "markt-kompakt",
+  "erstellt": "2026-12-18T09:07:59+01:00",
+  "bezug_von": "2026-12-17",
+  "bezug_bis": "2026-12-17",
+  "titel": "Nvidia führt Kursrally an, EZB erhöht Einlagensatz auf 2,75 Prozent",
+  "lead": "Die US-Börsen haben am Donnerstag kräftig zugelegt, angetrieben von Chipwerten wie Nvidia. Die Europäische Zentralbank hob ihre Zinsen wie erwartet an, der Dax beendete dennoch seine Verlustserie. Ölpreise und Anleiherenditen stiegen weiter.",
+  "beschreibung": "Markt kompakt: Nvidia und Chipwerte treiben die Wall Street an, die EZB erhöht den Einlagensatz auf 2,75 Prozent, Öl verteuert sich erneut.",
+  "themen": [
+    {
+      "titel": "Wall Street: Breite Rally mit Chipwerten an der Spitze",
+      "absaetze": [
+        "Die US-Börsen bauten ihre Erholung vom Mittwoch deutlich aus. S&P 500 und Nasdaq 100 stiegen kräftig, der Dow Jones gewann 2,2 Prozent auf rund 48.974 Punkte. Damit liegt er für 2026 wieder im Plus. Der Volatilitätsindex VIX gab stark nach.",
+        "Der Philadelphia-Halbleiterindex sprang um fast neun Prozent nach oben. Nvidia legte zweistellig zu, ebenso AMD und Arm. Marktberichte verwiesen auf neue Meldungen zu KI-Geschäften und auf Berichte, nach denen die USA mehr Chip-Exporte nach China zulassen könnten."
+      ]
+    },
+    {
+      "titel": "Micron übertrifft Erwartungen, Aktie fällt nachbörslich",
+      "absaetze": [
+        "Micron meldete nach Börsenschluss einen Quartalsumsatz von 63,6 Milliarden Dollar, erwartet worden waren rund 62,1 Milliarden. Auch der bereinigte Gewinn je Aktie lag mit 39,93 Dollar über der Prognose von 38,34 Dollar. Für das laufende Quartal stellt der Speicherchip-Hersteller etwa 68 Milliarden Dollar Umsatz in Aussicht. Im regulären Handel hatte die Aktie gut sieben Prozent gewonnen, nachbörslich gab sie rund fünf Prozent ab."
+      ]
+    },
+    {
+      "titel": "EZB erhöht die Zinsen zum dritten Mal in diesem Jahr",
+      "absaetze": [
+        "Die Europäische Zentralbank hob den Einlagensatz um 0,25 Prozentpunkte auf 2,75 Prozent an. Für 2026 und 2027 rechnet sie nun mit jeweils 3,1 Prozent Inflation, erst 2029 sollen 2,0 Prozent erreicht werden. Auf einen festen Zinspfad legte sie sich nicht fest. Der Euro stieg zum Dollar.",
+        "Die Bank of England ließ ihren Leitzins mit fünf zu vier Stimmen bei 4,0 Prozent. Der Dax gewann 1,4 Prozent, der Stoxx Europe 600 beendete mit plus 1,2 Prozent eine Serie von sechs Verlusttagen. Besonders gefragt waren europäische Technologiewerte."
+      ]
+    },
+    {
+      "titel": "Öl verteuert sich weiter, Renditen steigen",
+      "absaetze": [
+        "Brent-Öl legte am Donnerstag erneut deutlich zu und näherte sich der Marke von 90 Dollar. Als Grund gelten anhaltende Angriffe auf Tanker im Nahen Osten. Gold verteuerte sich ebenfalls, gestützt vom schwächeren Dollar.",
+        "Die Rendite zehnjähriger US-Staatsanleihen stieg auf 4,97 Prozent. Die US-Importpreise erhöhten sich im November überraschend um 0,8 Prozent, erwartet worden war ein Rückgang. Die Erstanträge auf Arbeitslosenhilfe sanken auf 181.000, könnten laut einem Marktbericht aber durch Cyberangriffe auf Behörden verzerrt sein."
+      ]
+    },
+    {
+      "titel": "Bitcoin erholt sich am Donnerstag",
+      "absaetze": [
+        "Bitcoin stieg im US-Handel zeitweise über 46.000 Dollar, nachdem der Kurs am Mittwoch noch unter 43.000 Dollar gefallen war. Marktberichte nannten den schwächeren Dollar und die höhere Risikobereitschaft als Gründe. Ether und Solana legten noch stärker zu. Bis Freitagmorgen gab Bitcoin einen Teil der Gewinne wieder ab."
+      ]
+    }
+  ],
+  "eingeordnet": [
+    "Auffällig ist, dass Aktien trotz höherer Zinsen, steigender Renditen und teureren Öls zulegten. Das deutet darauf hin, dass die Hoffnung auf das KI-Geschäft am Donnerstag schwerer wog. Solche Gegensätze können sich schnell wieder auflösen, zumal die Rally stark von Chipwerten getragen wurde.",
+    "Die Reaktion auf Micron zeigt, dass selbst Zahlen über den Erwartungen nach einem starken Kursanstieg nicht immer ausreichen. Am Freitag kann der große Verfall an den Terminbörsen zusätzlich für Schwankungen sorgen. Eine Anlageempfehlung ist das nicht."
+  ],
+  "ausblick": [
+    {
+      "datum": "2026-12-18",
+      "text": "Zinsentscheid der Bank of Japan (erwartet wurde eine Anhebung von 1,25 auf 1,50 Prozent)"
+    },
+    {
+      "datum": "2026-12-18",
+      "text": "US-Verbrauchervertrauen der Universität Michigan, endgültige Werte (16:00 Uhr)"
+    },
+    {
+      "datum": "2026-12-18",
+      "text": "Großer Verfall an den Terminbörsen"
+    },
+    {
+      "datum": "2027-01-27",
+      "text": "Nächster Zinsentscheid der US-Notenbank (Zielspanne aktuell 4,00 bis 4,25 Prozent)"
+    }
+  ],
+  "quellen": [
+    {
+      "name": "The Fed Up Report",
+      "url": "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday-f53"
+    },
+    {
+      "name": "Eurasia Business News",
+      "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-today-december-17-2026-nasdaq-jumps-almost-4-as-chip-rally-powers-wall-street/"
+    },
+    {
+      "name": "HNGN",
+      "url": "https://www.hngn.com/articles/274154/20261217/ecb-raises-rates-bank-england-holds-chip-stocks-rally.htm"
+    },
+    {
+      "name": "World Today News",
+      "url": "https://www.world-today-news.com/ecb-raises-deposit-rate-by-quarter-point-to-2-75-markets-price-in-further-2027-hike/"
+    },
+    {
+      "name": "Nexo",
+      "url": "https://nexo.com/blog/markets-today-december-17"
+    }
+  ]
+}
