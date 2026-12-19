@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-19-markt-kompakt",
+  "typ": "markt-kompakt",
+  "erstellt": "2026-12-19T07:26:29+01:00",
+  "bezug_von": "2026-12-18",
+  "bezug_bis": "2026-12-18",
+  "titel": "Breite Gewinne an der Wall Street, MTU-Aktie bricht ein",
+  "lead": "Die US-Börsen sind am Freitag zum dritten Mal in Folge gestiegen, diesmal quer durch alle Branchen. Auch der Dax legte zu, obwohl MTU Aero Engines stark verlor. Gold und der Euro gaben nach.",
+  "beschreibung": "Markt kompakt: Alle Branchen im S&P 500 steigen, Micron und Nike verlieren, der Dax gewinnt 1,15 Prozent, MTU bricht ein, Gold gibt nach.",
+  "themen": [
+    {
+      "titel": "Wall Street: Alle elf Branchen im Plus",
+      "absaetze": [
+        "Die US-Börsen haben am Freitag erneut deutlich zugelegt. Der S&P 500 stieg wieder über 7.300 Punkte, auch der Nasdaq 100 gewann kräftig. Der Dow Jones schloss 1,2 Prozent höher bei rund 49.575 Punkten. Laut Reuters lagen alle elf Branchen des S&P 500 im Plus, am stärksten zyklische Konsumwerte. Der Volatilitätsindex VIX fiel deutlich.",
+        "Als Gründe nannte der Bericht eine Erholung zuvor stark gefallener Aktien und nachlassende Verkäufe aus steuerlichen Gründen. Dazu kam der große Verfall an den Terminbörsen: Mit rund 27 Milliarden gehandelten Aktien lag der Umsatz weit über dem Durchschnitt der vergangenen 20 Handelstage von gut 20 Milliarden."
+      ]
+    },
+    {
+      "titel": "Micron und Nike fallen nach Quartalszahlen",
+      "absaetze": [
+        "Nicht alle Werte profitierten. Micron verlor 6,2 Prozent, obwohl die am Donnerstagabend vorgelegten Zahlen über den Erwartungen lagen. Der Speicherchip-Hersteller warnte unter anderem vor Exportkontrollen und einer Schwäche in China. Der Philadelphia-Halbleiterindex kam nach zwei sehr starken Tagen kaum noch voran, Nvidia legte dennoch zu.",
+        "Nike gab 6,7 Prozent nach. Der Umsatz verfehlte die Erwartungen, das Geschäft in China brach stark ein. Der Kreuzfahrtanbieter Carnival gewann dagegen nach seinen Quartalszahlen 6,5 Prozent. Unter den großen Technologiewerten stiegen Tesla, Microsoft und Apple besonders deutlich."
+      ]
+    },
+    {
+      "titel": "Dax steigt, MTU verliert fast neun Prozent",
+      "absaetze": [
+        "Der Dax gewann 1,15 Prozent auf 25.464,88 Punkte. Einen großen Teil des Anstiegs holte er am Nachmittag mit Rückenwind aus den USA. An der Spitze stand Infineon mit plus 4,3 Prozent, gefolgt von adidas mit plus 3,1 Prozent.",
+        "MTU Aero Engines fiel um 8,8 Prozent auf den tiefsten Stand seit Juni. Das Unternehmen bestätigte nach einem Bloomberg-Bericht, ein mögliches Angebot für den britischen Konzern Melrose Industries zu prüfen. Die Überlegungen sind demnach in einem frühen Stadium, ein konkreter Vorschlag liegt nicht vor."
+      ]
+    },
+    {
+      "titel": "Konjunktur und Rohstoffe: US-Verbraucher zuversichtlicher, Gold fällt",
+      "absaetze": [
+        "Das Verbrauchervertrauen der Universität Michigan stieg im Dezember auf 56,4 Punkte, nach 51,5 im November. Erwartet worden waren 55,7. Die Inflationserwartung auf Sicht von einem Jahr sank von 3,7 auf 3,5 Prozent. In Deutschland lagen die Erzeugerpreise im November 8,5 Prozent höher als ein Jahr zuvor.",
+        "Gold gab nach. Ein Marktbericht verwies auf Beth Hammack, Präsidentin der Fed von Cleveland, die weitere Zinserhöhungen im nächsten Jahr für möglicherweise nötig hält. Der Euro verlor zum Dollar. Brent-Öl hielt sich bei rund 90 Dollar. Am Kryptomarkt zogen die Kurse bis Samstagmorgen an, Ether stärker als Bitcoin."
+      ]
+    }
+  ],
+  "eingeordnet": [
+    "Dass am Freitag alle Branchen zulegten, während Chipwerte insgesamt kaum vorankamen, kann auf eine breitere Erholung hindeuten. An einem großen Verfallstag sind Umsätze und Kursbewegungen allerdings oft verzerrt. Wie tragfähig der Anstieg ist, dürfte sich erst später zeigen.",
+    "Micron und MTU machen deutlich, dass einzelne Aktien auch an einem starken Börsentag kräftig fallen können. Breit gestreute Anlagen können solche Ausschläge abfedern, ein allgemeines Marktrisiko bleibt aber bestehen. Eine Anlageempfehlung ist das nicht."
+  ],
+  "ausblick": [
+    {
+      "datum": "2026-12-21",
+      "text": "Verbrauchervertrauen in der Eurozone für Dezember, vorläufig (16:00 Uhr)"
+    },
+    {
+      "datum": "2026-12-22",
+      "text": "US-Verbrauchervertrauen des Conference Board für Dezember (16:00 Uhr)"
+    },
+    {
+      "datum": "2026-12-23",
+      "text": "US-Inflationsmaß PCE für November und US-Wirtschaftsleistung im dritten Quartal, dritte Schätzung (14:30 Uhr)"
+    }
+  ],
+  "quellen": [
+    {
+      "name": "WTAQ (Reuters)",
+      "url": "https://wtaq.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/"
+    },
+    {
+      "name": "Finviz (Schaeffer's)",
+      "url": "https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins"
+    },
+    {
+      "name": "ad-hoc-news.de",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-freitag-1-15-prozent-hoeher-nach-verfallstag/70687283"
+    },
+    {
+      "name": "AktienCheck",
+      "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-18"
+    }
+  ]
+}
