@@ -1,0 +1,108 @@
+{
+  "id": "2026-12-19-wochenrueckblick",
+  "typ": "wochenrueckblick",
+  "erstellt": "2026-12-19T02:52:08+01:00",
+  "bezug_von": "2026-12-14",
+  "bezug_bis": "2026-12-18",
+  "titel": "Wall Street dreht nach schwachem Start kräftig ins Plus, EZB erhöht Zinsen",
+  "lead": "Nach zwei Verlusttagen haben die US-Börsen die Woche mit deutlichen Gewinnen beendet, angeführt von Chipwerten. Die Europäische Zentralbank und die Bank of Japan hoben ihre Leitzinsen an. Öl verteuerte sich kräftig, Gold gab nach.",
+  "beschreibung": "Wochenrückblick: US-Börsen drehen kräftig ins Plus, EZB und Bank of Japan erhöhen die Zinsen, Öl steigt deutlich, Gold fällt, Bitcoin kaum verändert.",
+  "themen": [
+    {
+      "titel": "US-Börsen: Vom Rückschlag zur Rally",
+      "absaetze": [
+        "Die Woche begann schwach. Am Montag und Dienstag gaben die US-Börsen klar nach, belastet von Sorgen um Zinsen, Inflation und die Gewinne mit Künstlicher Intelligenz. Der S&P 500 fiel dabei unter 6.900 Punkte, der Dow Jones gab zeitweise seinen gesamten Jahresgewinn ab.",
+        "Ab Mittwoch drehte die Stimmung. Drei Gewinntage in Folge brachten den S&P 500 bis Freitag wieder über 7.300 Punkte. Laut Reuters war es für den Index der größte Dreitagesgewinn seit Ende April 2025. Auf Wochensicht legten der S&P 500 und noch stärker der Nasdaq 100 deutlich zu, der Dow Jones gewann 1,2 Prozent. Der Volatilitätsindex VIX fiel kräftig.",
+        "Am Freitag stiegen alle elf Branchen im S&P 500. Als Stützen galten nachlassende Verkäufe aus steuerlichen Gründen und Käufe bei zuvor stark gefallenen Werten außerhalb des KI-Bereichs. Der große Verfall an den Terminbörsen sorgte zudem für hohe Umsätze."
+      ]
+    },
+    {
+      "titel": "Chipwerte und KI: Nvidia erholt sich, Micron enttäuscht",
+      "absaetze": [
+        "Halbleiteraktien prägten den Wochenverlauf. Nvidia markierte am Dienstag noch ein Jahrestief und erholte sich danach kräftig. Der Philadelphia-Halbleiterindex gewann am Mittwoch und Donnerstag zusammen gut 15 Prozent. Auftrieb gaben unter anderem Berichte über mögliche Lockerungen bei Chip-Exporten nach China.",
+        "Oracle überzeugte zu Wochenbeginn mit 38 Prozent mehr Umsatz. Micron übertraf am Donnerstag mit 63,6 Milliarden Dollar Quartalsumsatz ebenfalls die Erwartungen, die Aktie verlor am Freitag dennoch gut sechs Prozent. Reuters verwies auf Warnungen des Konzerns, etwa zu Exportkontrollen und zur Schwäche in China. Nike fiel nach Umsätzen unter den Erwartungen um knapp sieben Prozent."
+      ]
+    },
+    {
+      "titel": "Notenbanken: EZB und Bank of Japan straffen",
+      "absaetze": [
+        "Die Europäische Zentralbank hob den Einlagensatz am Donnerstag auf 2,75 Prozent an, der dritte Schritt in diesem Jahr. Für 2026 und 2027 erwartet sie jeweils 3,1 Prozent Inflation. Die Bank of Japan folgte am Freitag mit einer Erhöhung von 1,25 auf 1,50 Prozent. Die Bank of England ließ ihren Leitzins mit knapper Mehrheit bei 4,0 Prozent.",
+        "Auch in den USA bleibt das Zinsthema präsent. Mehrere Vertreter der Fed, darunter John Williams aus New York und Beth Hammack aus Cleveland, hielten in dieser Woche weitere Erhöhungen für möglich oder nötig. Der Euro gab zum Dollar auf Wochensicht nach, obwohl er am Tag des EZB-Entscheids zulegte."
+      ]
+    },
+    {
+      "titel": "Dax rettet kleines Wochenplus",
+      "absaetze": [
+        "Der Dax holte seine Verluste erst spät auf. Am Dienstag belasteten schwache ZEW-Konjunkturerwartungen, am Mittwoch schloss der Index unter 25.000 Punkten. Am Donnerstag und Freitag ging es jeweils um mehr als ein Prozent nach oben, der Schlussstand lag bei rund 25.465 Punkten. AktienCheck beziffert das Wochenplus auf etwa 0,6 Prozent.",
+        "Am Freitag führte Infineon mit gut vier Prozent die Gewinner an. MTU Aero Engines brach dagegen um knapp neun Prozent ein, nachdem das Unternehmen bestätigt hatte, ein mögliches Angebot für den britischen Konzern Melrose zu prüfen. Die deutschen Erzeugerpreise lagen im November 8,5 Prozent höher als ein Jahr zuvor."
+      ]
+    },
+    {
+      "titel": "Öl deutlich teurer, Gold schwächer, Bitcoin kaum verändert",
+      "absaetze": [
+        "Brent-Öl fiel am Dienstag auf ein Viermonatstief und drehte danach kräftig nach oben. Zum Wochenschluss kostete das Fass mehr als 90 Dollar. Marktberichte führten den Anstieg auf Angriffe auf Tanker im Nahen Osten zurück. Gold verlor auf Wochensicht, am Freitag belasteten Hammacks Aussagen zu möglichen Zinserhöhungen im Jahr 2027.",
+        "Bitcoin rutschte bis Mittwoch unter 43.000 Dollar und machte die Verluste danach weitgehend wett. In Euro gerechnet blieb auf Wochensicht ein minimales Plus. Die Stimmung am Kryptomarkt bleibt sehr gedrückt: Der Fear-and-Greed-Index zeigt weiterhin extreme Angst an. Für den US-Aktienmarkt verbesserte er sich, liegt aber noch im Bereich Angst."
+      ]
+    }
+  ],
+  "eingeordnet": [
+    "Die Woche zeigt, wie schnell die Stimmung an den Märkten kippen kann. Wer nur auf den Dienstag oder nur auf den Donnerstag schaut, erhält zwei gegensätzliche Bilder. Ein Teil der Gewinne dürfte eine Gegenbewegung nach den vorherigen Verlusten sein. Dass am Freitag alle Branchen zulegten und nicht nur Chipwerte, kann als Zeichen einer breiteren Erholung gelten, ist aber noch kein Beleg für einen Trend.",
+    "Höhere Leitzinsen und teureres Öl bleiben mögliche Belastungen. Steigende Energiepreise können die Inflation stützen und den Notenbanken wenig Spielraum lassen. In der verkürzten Weihnachtswoche kann zudem ein dünner Handel einzelne Bewegungen verstärken. Eine Anlageempfehlung ist das nicht."
+  ],
+  "ausblick": [
+    {
+      "datum": "2026-12-21",
+      "text": "Verbrauchervertrauen in der Eurozone für Dezember, vorläufig (16:00 Uhr)"
+    },
+    {
+      "datum": "2026-12-22",
+      "text": "US-Verbrauchervertrauen des Conference Board für Dezember (16:00 Uhr)"
+    },
+    {
+      "datum": "2026-12-23",
+      "text": "US-Inflationsmaß PCE für November und US-Wirtschaftsleistung im dritten Quartal, dritte Schätzung (14:30 Uhr)"
+    },
+    {
+      "datum": "2026-12-24",
+      "text": "Heiligabend: Xetra und Frankfurt geschlossen, US-Börsen schließen um 19:00 Uhr deutscher Zeit"
+    },
+    {
+      "datum": "2026-12-25",
+      "text": "Weihnachten: Börsen in Deutschland und den USA geschlossen"
+    }
+  ],
+  "quellen": [
+    {
+      "name": "WTAQ (Reuters)",
+      "url": "https://wtaq.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/"
+    },
+    {
+      "name": "Finviz (Schaeffer's)",
+      "url": "https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins"
+    },
+    {
+      "name": "ad-hoc-news.de",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-freitag-1-15-prozent-hoeher-nach-verfallstag/70687283"
+    },
+    {
+      "name": "AktienCheck",
+      "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-18"
+    },
+    {
+      "name": "Bank of Japan",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+    },
+    {
+      "name": "HNGN",
+      "url": "https://www.hngn.com/articles/274154/20261217/ecb-raises-rates-bank-england-holds-chip-stocks-rally.htm"
+    },
+    {
+      "name": "The Company Chronicle",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026"
+    },
+    {
+      "name": "Unusual Whales",
+      "url": "https://unusualwhales.com/news/stock-market-close-oracle-cloudflare-nvidia-low-2026-12-15"
+    }
+  ]
+}
