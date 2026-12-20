@@ -127,6 +127,13 @@ nicht hinzufügen, entfernen oder umsortieren (das geht nur zusammen mit dem Cod
 Nur Angaben aus offiziellen Preis- und Leistungsverzeichnissen bzw. Gebührenseiten
 der Anbieter übernehmen. Im Zweifel den bisherigen Wert stehen lassen.
 
+## kalender-archiv/ (vergangene Börsenwochen)
+
+Kopien früherer Stände von `wochenkalender.json`, Dateiname = `week_start` der Woche (`JJJJ-MM-TT.json`, Montag). Das Plugin „CleverFaktor News“ zeigt daraus im Reiter „Börsentermine“ die Vorwoche und die Woche davor.
+
+- Die Samstags-Aufgabe „CleverFaktor Wochenkalender (Samstag, neue Woche)“ kopiert vor dem Aufbau der neuen Woche die bisherige `wochenkalender.json` unverändert nach `kalender-archiv/<week_start>.json`.
+- Es bleiben höchstens die 4 neuesten Dateien; ältere werden gelöscht.
+
 ## news/ (CleverFaktor News)
 
 Automatische Marktberichte für https://cleverfaktor.de/news/. Eine geplante Claude-Aufgabe schreibt

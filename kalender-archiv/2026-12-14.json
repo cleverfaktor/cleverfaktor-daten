@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "updated": "2026-12-18T09:07:05+01:00",
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-18",
+  "rates": [
+    {
+      "id": "ecb",
+      "name": "EZB",
+      "label": "Einlagensatz",
+      "value": "2,75 %",
+      "since": "2026-12-23",
+      "next_meeting": "2027-02-04",
+      "source": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "id": "fed",
+      "name": "Fed",
+      "label": "Zielspanne",
+      "value": "4,00 – 4,25 %",
+      "since": "2026-12-09",
+      "next_meeting": "2027-01-27",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "id": "boj",
+      "name": "Bank of Japan",
+      "label": "Leitzins",
+      "value": "1,50 %",
+      "since": "2026-12-18",
+      "next_meeting": "2027-01-22",
+      "source": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-14",
+      "time": "",
+      "type": "politik",
+      "region": "US",
+      "title": "G20-Gipfel in Miami (bis 15.12.)",
+      "source": "https://g20.utoronto.ca/summits/2026miami.html"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "11:00",
+      "type": "konjunktur",
+      "region": "DE",
+      "title": "ZEW-Konjunkturerwartungen Dezember",
+      "source": "https://www.zew.de/fileadmin/FTP/div/ZEW-Konjunkturerwartungen_Termine2026_2027.pdf"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "14:30",
+      "type": "inflation",
+      "region": "US",
+      "title": "US-Erzeugerpreise November (PPI)",
+      "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "14:30",
+      "type": "konjunktur",
+      "region": "US",
+      "title": "US-Einzelhandelsumsätze November",
+      "source": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "10:30",
+      "type": "konjunktur",
+      "region": "DE",
+      "title": "ifo-Geschäftsklima Dezember",
+      "source": "https://www.ifo.de/en/survey/ifo-business-climate-index-germany"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "13:00",
+      "type": "notenbank",
+      "region": "UK",
+      "title": "Bank of England: Zinsentscheid",
+      "source": "https://thriveinmarkets.com/de/calendar/2026-12-14/"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "14:15",
+      "type": "notenbank",
+      "region": "EU",
+      "title": "EZB-Zinsentscheid (mit Projektionen)",
+      "source": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "",
+      "type": "politik",
+      "region": "EU",
+      "title": "EU-Gipfel in Brüssel (bis 18.12.)",
+      "source": "https://www.lbbw.de/artikel/maerkte-verstehen/termine-dezember-2026_antz7oxdg2_d.html"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "",
+      "type": "notenbank",
+      "region": "JP",
+      "title": "Bank of Japan: Zinsentscheid",
+      "source": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "08:00",
+      "type": "konjunktur",
+      "region": "DE",
+      "title": "NIM-Konsumklima für Januar",
+      "source": "https://nielseniq.com/global/de/news-center/2026/konsumklima-konsumklima-kaum-aufhellung-vor-weihnachten/"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "16:00",
+      "type": "konjunktur",
+      "region": "US",
+      "title": "US-Verbrauchervertrauen Uni Michigan (endgültig)",
+      "source": "https://www.sca.isr.umich.edu/"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "",
+      "type": "boerse",
+      "region": "",
+      "title": "Großer Verfall („Hexensabbat“)",
+      "source": "https://www.finanznachrichten.de/nachrichten-2026-12/70420270-tagesvorschau-termine-am-18-dezember-2026-016.htm"
+    }
+  ],
+  "earnings": [
+    {
+      "date": "2026-12-14",
+      "company": "Oracle"
+    },
+    {
+      "date": "2026-12-17",
+      "company": "Micron"
+    },
+    {
+      "date": "2026-12-17",
+      "company": "Nike"
+    }
+  ]
+}
