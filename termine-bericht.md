@@ -1,8 +1,8 @@
-# Dividenden-Termine 13.12.2026
+# Dividenden-Termine 20.12.2026
 
 Quellen: Zahltag-Historie fuer 232 Werte (stockanalysis), 0 (Nasdaq), sonst Yahoo; Abruffehler stockanalysis: 0.
 
-Termine aktualisiert: 232 von 234 Werten. Zahlungen im Zeitraum: 862, davon mit Zahltag 862, mit Ex-Tag 862, angekuendigt 150, Zahltag aus Ex-Tag abgeleitet 4.
+Termine aktualisiert: 232 von 234 Werten. Zahlungen im Zeitraum: 864, davon mit Zahltag 864, mit Ex-Tag 864, angekuendigt 168, Zahltag aus Ex-Tag abgeleitet 3.
 
 ## Nicht abrufbar (2)
 
