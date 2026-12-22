@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-22-markt-kompakt",
+  "typ": "markt-kompakt",
+  "erstellt": "2026-12-22T02:53:25+01:00",
+  "bezug_von": "2026-12-21",
+  "bezug_bis": "2026-12-21",
+  "titel": "Dax startet kräftig in die Weihnachtswoche, GM springt in den Nasdaq 100",
+  "lead": "Der Dax hat zum Start der verkürzten Weihnachtswoche deutlich zugelegt, angeführt von MTU und Daimler Truck. Die Wall Street stieg den vierten Tag in Folge, während Gold und Bitcoin nachgaben.",
+  "beschreibung": "Markt kompakt: Dax gewinnt 1,3 Prozent, MTU erholt sich, S&P 500 mit viertem Plus in Folge, GM neu im Nasdaq 100, Gold und Bitcoin schwächer.",
+  "themen": [
+    {
+      "titel": "Dax: Erholung bei MTU, Autowerte gefragt",
+      "absaetze": [
+        "Der Dax schloss am Montag 1,26 Prozent höher bei 25.786,97 Punkten, der MDax gewann 1,28 Prozent auf 30.603,63 Punkte. Der Euro Stoxx 50 legte 0,65 Prozent zu. Marktberichte nannten Rückenwind aus Asien und eine Rückkehr des Interesses an KI- und Chipwerten, bei vorweihnachtlich dünnen Umsätzen.",
+        "Spitzenreiter war MTU Aero Engines mit fast 7 Prozent Plus. Die Aktie holte damit einen Teil des Einbruchs vom Freitag auf, als MTU bestätigt hatte, ein mögliches Angebot für Melrose Industries zu prüfen. Daimler Truck stieg um gut 5 Prozent; Händler werteten Berichte positiv, wonach die US-Umweltbehörde EPA bei den Emissionsregeln für schwere Lkw an der Frist 2027 festhält. Auch Volkswagen und Mercedes-Benz gewannen jeweils mehr als 3 Prozent, während zinssensible Werte wie Vonovia nachgaben."
+      ]
+    },
+    {
+      "titel": "Wall Street: Viertes Plus in Folge, General Motors zieht an",
+      "absaetze": [
+        "Der S&P 500 hielt sich über der Marke von 7.300 Punkten und stieg den vierten Handelstag in Folge, der Nasdaq 100 legte leicht zu. Der Dow Jones schloss 0,45 Prozent höher bei 49.799,83 Punkten. Gefragt waren laut Marktbericht vor allem Auto- und Technologiewerte, während Konsumwerte wie Target und Clorox schwächer tendierten.",
+        "General Motors gewann 7,4 Prozent. Die Aktie war am Montag erstmals im Nasdaq 100 gelistet, Indexfonds mussten entsprechend zukaufen. Ford stieg um 5,4 Prozent. Unter Druck standen dagegen Ausrüster der Chipindustrie wie KLA und Applied Materials: Ein Exportpaket gegen China, das der US-Senat am Sonntag gebilligt hatte, belastete Unternehmen mit hohem China-Umsatz. Die Abstimmung im Repräsentantenhaus stand am Abend noch aus."
+      ]
+    },
+    {
+      "titel": "Konjunktur und Zinsen: Verbraucher etwas zuversichtlicher, US-Rendite über 5 Prozent",
+      "absaetze": [
+        "Das Verbrauchervertrauen in der Eurozone verbesserte sich im Dezember laut Schnellschätzung auf minus 16,1 Punkte, nach minus 16,9 im Vormonat und besser als die erwarteten minus 16,6. Das ifo-Beschäftigungsbarometer für Deutschland fiel dagegen auf 93,4 Punkte von 94,7 und sank damit den zweiten Monat in Folge. Die Marktwirkung der Daten blieb gering.",
+        "Die Rendite zehnjähriger US-Staatsanleihen stieg wieder über 5 Prozent. Am Ölmarkt zogen die Preise etwas an, Brent notierte um 90 Dollar je Barrel."
+      ]
+    },
+    {
+      "titel": "Gold und Bitcoin geben nach",
+      "absaetze": [
+        "Gold verbilligte sich am Montag, ebenso Silber. Auch am Kryptomarkt überwogen die Abgaben: Bitcoin, Ether und Solana verloren spürbar, während Aktien eher gesucht waren. Der Euro bewegte sich zum Dollar um die Marke von 1,07 Dollar."
+      ]
+    }
+  ],
+  "eingeordnet": [
+    "Der Wochenstart zeigt eine Rotation hin zu konjunkturabhängigen Werten wie Autos und Luftfahrt, während defensive und zinssensible Titel zurückblieben. Bei dünnen Feiertagsumsätzen können einzelne Nachrichten und Indexanpassungen wie bei General Motors die Kurse stärker bewegen als üblich, das spricht dafür, Tagesbewegungen in dieser Woche nicht überzubewerten.",
+    "Eine US-Rendite über 5 Prozent bleibt ein Gegengewicht für hoch bewertete Aktien und Immobilienwerte. Ob die Stimmung hält, dürfte auch von den US-Inflationsdaten am Mittwoch abhängen. Eine Anlageempfehlung ist das nicht."
+  ],
+  "ausblick": [
+    {"datum": "2026-12-22", "text": "US-Verbrauchervertrauen Dezember (Conference Board), 16 Uhr"},
+    {"datum": "2026-12-23", "text": "US-Inflationsmaß PCE November und US-BIP 3. Quartal (3. Schätzung), 14:30 Uhr"},
+    {"datum": "2026-12-24", "text": "Heiligabend: Xetra geschlossen, US-Börsen schließen früher"},
+    {"datum": "2026-12-25", "text": "Weihnachten: Xetra und US-Börsen geschlossen"}
+  ],
+  "quellen": [
+    {"name": "aktiencheck.de (DAX Check am Abend)", "url": "https://aktiencheck.de/artikel/dax-check-am-abend-mtu-daimler-truck-und-airbus-treiben-den-dax-auf-25787-punkte"},
+    {"name": "aktiencheck.de (S&P 500 Analyse des Tages)", "url": "https://aktiencheck.de/artikel/sp-500-analyse-des-tages-21-12-2026"},
+    {"name": "finanzen.ch (dpa-AFX)", "url": "https://www.finanzen.ch/nachrichten/aktien/aktien-frankfurt-schluss-die-weihnachtsrally-lauft-1036849595"},
+    {"name": "NYSE (Handelskalender)", "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/"}
+  ]
+}
