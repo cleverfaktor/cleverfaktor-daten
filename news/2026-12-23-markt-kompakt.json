@@ -1,0 +1,56 @@
+{
+  "id": "2026-12-23-markt-kompakt",
+  "typ": "markt-kompakt",
+  "erstellt": "2026-12-23T02:53:10+01:00",
+  "bezug_von": "2026-12-22",
+  "bezug_bis": "2026-12-22",
+  "titel": "Chipwerte unter Druck, Dax mit viertem Plus, Öl und Bitcoin legen kräftig zu",
+  "lead": "Der Dax hat den vierten Handelstag in Folge zugelegt, während an der Wall Street Chipwerte um Nvidia deutlich nachgaben. Ölpreise und Bitcoin stiegen kräftig, das US-Verbrauchervertrauen enttäuschte.",
+  "beschreibung": "Markt kompakt: Dax mit viertem Plus, Nvidia und Chipwerte schwach nach US-Exportgesetz, Öl und Bitcoin kräftig höher, US-Verbrauchervertrauen sinkt.",
+  "themen": [
+    {
+      "titel": "Dax: Vierter Gewinntag, Mercedes und Allianz gefragt",
+      "absaetze": [
+        "Der Dax schloss am Dienstag 0,59 Prozent höher bei 25.939,93 Punkten und legte damit den vierten Tag in Folge zu. Im Tagesverlauf stieg er kurz über die Marke von 26.000 Punkten, konnte sie aber nicht halten. Einen großen Teil des Tagesgewinns steuerte die Allianz bei, die um 1,67 Prozent zulegte; auch Banken und Rückversicherer waren gefragt.",
+        "Mercedes-Benz gewann 2,56 Prozent. Der Konzern war laut Marktbericht der einzige der drei großen deutschen Pkw-Hersteller mit gestiegenen EU-Zulassungen im November. Daimler Truck stieg um 2,33 Prozent. Abwärts ging es für Infineon mit 2,25 Prozent und SAP mit 1,41 Prozent: SAP bestätigte exklusive Gespräche über die Übernahme des Planungssoftware-Anbieters Pigment, zudem belastete die Schwäche der US-Technologiewerte am Nachmittag."
+      ]
+    },
+    {
+      "titel": "Wall Street: Nvidia und Chipwerte nach US-Exportgesetz schwach",
+      "absaetze": [
+        "An der Wall Street standen Halbleiterwerte unter Druck. Der US-Kongress hat ein Gesetzespaket beschlossen, das leistungsstarke KI-Chips und Anlagen zur Chipfertigung von China fernhalten soll; es fehlt nur noch die Unterschrift von Präsident Trump. China kritisierte das Vorhaben scharf. Nvidia verlor bereits vorbörslich deutlich und schloss als schwächster Wert der Magnificent 7 klar im Minus. Zusätzlich steht Konzernchef Jensen Huang wegen Vorwürfen zum Chip-Schmuggel erneut in der Kritik.",
+        "Der technologielastige Nasdaq 100 gab spürbar nach, der S&P 500 schloss leicht im Minus und beendete damit seine Serie von vier Gewinntagen. Der Dow Jones hielt sich laut Marktberichten besser als die Technologiewerte. Amazon und Meta schlossen dagegen fester."
+      ]
+    },
+    {
+      "titel": "Konjunktur: US-Verbrauchervertrauen bricht ein, EU-Automarkt wächst",
+      "absaetze": [
+        "Das Verbrauchervertrauen des Conference Board fiel im Dezember auf 92,2 Punkte und lag damit klar unter den erwarteten rund 101,5 Punkten. In der EU stiegen die Neuzulassungen von Pkw im November um 7,8 Prozent. Mercedes-Benz verbuchte ein Plus von 9,5 Prozent, BMW ein Minus von 4,2 Prozent.",
+        "Die Rendite zehnjähriger US-Staatsanleihen blieb um die Marke von 5 Prozent. Der Euro bewegte sich zum Dollar weiter um 1,07 Dollar."
+      ]
+    },
+    {
+      "titel": "Öl und Bitcoin mit kräftigem Plus, Gold etwas schwächer",
+      "absaetze": [
+        "Die Ölpreise zogen deutlich an, Brent stieg über die Marke von 93 Dollar je Barrel. Gold verbilligte sich leicht, Silber gab etwas stärker nach.",
+        "Bitcoin erholte sich kräftig und stieg auf über 47.000 Dollar, auch Ether und Solana legten zu. Der Anstieg folgt auf einen schwachen Dezember: Bis Mitte des Monats hatte Bitcoin laut Marktberichten mehr als 20 Prozent verloren und lag im Jahresverlauf rund die Hälfte unter dem Stand vom Jahresende 2025."
+      ]
+    }
+  ],
+  "eingeordnet": [
+    "Der Tag zeigt, wie stark politische Entscheidungen derzeit die Chipbranche bewegen können: Das neue US-Exportgesetz und mögliche Gegenmaßnahmen aus China dürften Halbleiterwerte weiter beschäftigen. Gleichzeitig hält die Rotation hin zu Finanz- und Autowerten in Europa an, was den Dax trotz schwacher US-Technologiewerte stützte.",
+    "Der deutliche Rückgang des US-Verbrauchervertrauens kann ein erstes Warnsignal für den Konsum sein, einzelne Monatswerte sind aber schwankungsanfällig. Kräftige Tagesgewinne bei Bitcoin ändern wenig an einem bislang schwachen Krypto-Jahr. Bei dünnen Feiertagsumsätzen sind Tagesbewegungen mit Vorsicht zu lesen. Eine Anlageempfehlung ist das nicht."
+  ],
+  "ausblick": [
+    {"datum": "2026-12-23", "text": "US-Inflationsmaß PCE November, US-BIP 3. Quartal (3. Schätzung) und Aufträge für langlebige Güter, 14:30 Uhr"},
+    {"datum": "2026-12-23", "text": "US-Verkäufe neuer Häuser November, 16 Uhr"},
+    {"datum": "2026-12-24", "text": "Heiligabend: Xetra geschlossen, US-Börsen schließen früher"},
+    {"datum": "2026-12-25", "text": "Weihnachten: Xetra und US-Börsen geschlossen"}
+  ],
+  "quellen": [
+    {"name": "aktiencheck.de (DAX-Analyse des Tages)", "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-22"},
+    {"name": "Yahoo Finance (Stock market today)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"},
+    {"name": "PrimeXBT (Crypto Briefing)", "url": "https://primexbt.com/news/bitcoin-falls-over-20-in-december-and-loses-about-half-its-value-in-2026/"},
+    {"name": "NYSE (Handelskalender)", "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/"}
+  ]
+}
