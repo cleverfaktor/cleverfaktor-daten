@@ -1293,28 +1293,28 @@
     {
      "datum": "2027-03-04",
      "ex": "2027-02-25",
-     "betrag": 0.47,
+     "betrag": 0.4,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-05-21",
      "ex": "2027-05-14",
-     "betrag": 0.47,
+     "betrag": 0.4,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-08-18",
      "ex": "2027-08-11",
-     "betrag": 0.47,
+     "betrag": 0.4,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-11-17",
      "ex": "2027-11-10",
-     "betrag": 0.47,
+     "betrag": 0.4,
      "status": "geschaetzt",
      "q": "plan"
     }
@@ -2324,7 +2324,7 @@
     {
      "datum": "2027-10-15",
      "ex": "2027-09-03",
-     "betrag": 0.262,
+     "betrag": 0.14,
      "status": "geschaetzt",
      "q": "plan"
     }
@@ -2359,7 +2359,11 @@
     }
    ],
    "plan_bis": "2027-11-30",
-   "termine_stand": "2026-12-20"
+   "termine_stand": "2026-12-20",
+   "schaetzung_nach_monat": {
+    "5": 0.262,
+    "10": 0.14
+   }
   },
   {
    "id": "welltower",
@@ -3076,12 +3080,12 @@
     1,
     7
    ],
-   "schaetzung_betrag": 0.75,
+   "schaetzung_betrag": 1.0,
    "quelle": "Zahlungen 15.01.2026 und 22.07.2026 je 0,75 $ (Sekundärquelle Digrin); nächste Ankündigung steht aus",
    "aenderung": {
     "art": "erhoehung",
-    "datum": "2025-12",
-    "text": "Halbjahresdividende von 0,50 $ auf 0,75 $ erhöht (50 % mehr), erste Zahlung zum neuen Betrag im Januar 2026."
+    "datum": "2026-11",
+    "text": "Halbjahresdividende von 0,75 $ auf 1,00 $ erhöht (rund 33 % mehr), erste Zahlung zum neuen Betrag am 22.01.2027."
    },
    "abgerufen": "2026-12-13",
    "termine": [
@@ -12567,7 +12571,8 @@
      "ex": "2026-12-07",
      "betrag": 0.46,
      "status": "bestaetigt",
-     "q": "quelle"
+     "q": "quelle",
+     "sub": "Sonderdividende"
     },
     {
      "datum": "2027-03-24",
@@ -12587,7 +12592,7 @@
      "datum": "2027-09-22",
      "ex": "2027-09-20",
      "betrag": 0.27,
-     "status": "bestaetigt",
+     "status": "geschaetzt",
      "q": "quelle"
     },
     {
@@ -16828,8 +16833,8 @@
    "abgerufen": "2026-12-20",
    "aenderung": {
     "art": "erhoehung",
-    "datum": "2026-10",
-    "text": "Dividende je Aktie zuletzt 0,864 USD (Zahlung 10/2026) nach 0,785 USD (Zahlung 10/2025)."
+    "datum": "2026-11",
+    "text": "Quartalsdividende von 0,864 $ auf 0,993 $ erhöht (rund 15 % mehr), erste Zahlung zum neuen Betrag am 06.01.2027."
    },
    "termine": [
     {
