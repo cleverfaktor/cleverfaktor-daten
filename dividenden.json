@@ -1582,9 +1582,8 @@
     {
      "datum": "2027-04-16",
      "ex": "2027-03-05",
-     "betrag": 2.52,
-     "status": "geschaetzt",
-     "q": "plan"
+     "betrag": 2.54,
+     "status": "geschaetzt"
     },
     {
      "datum": "2027-09-24",
@@ -1600,13 +1599,17 @@
    ],
    "schaetzung_betrag": 2.11,
    "schaetzung_nach_monat": {
-    "4": 2.52
+    "4": 2.54,
+    "9": 2.11
    },
    "quelle": "Rio Tinto Interim-Dividende 2026: 211 US-Cent, gezahlt 24.09.2026 (SEC-Meldung); Schlussdividende (April) mit Interim-Betrag geschätzt, tatsächlich meist abweichend Schlussdividende (April) mit letzter Schlussdividende 2,52 $ geschätzt (Datenseite stockanalysis.com).",
    "aenderung": {
-    "art": "kuerzung",
-    "datum": "2025-03",
-    "text": "Gesamtdividende 2025 rund 15 % niedriger als 2024 (3,705 $ statt 4,34 $). 2026 wieder höher: Schlussdividende 2,52 $ im April, Zwischendividende 2,11 $ im September."
+    "art": "erhoehung",
+    "datum": "2026-07",
+    "text": "Zwischendividende von 1,48 $ auf 2,11 $ erhöht (rund 43 % mehr, gezahlt im September 2026), Schlussdividende für 2025 von 2,25 $ auf 2,54 $ (April 2026). Zusammen 4,65 $ statt 3,73 $ (rund 25 % mehr).",
+    "alt": 3.73,
+    "neu": 4.65,
+    "n": 1
    },
    "abgerufen": "2026-12-20",
    "termine": [
@@ -2531,9 +2534,12 @@
    "schaetzung_betrag": 3.2,
    "quelle": "Hauptversammlung 17.06.2026: 3,20 € je Stammaktie (Vorzug: 3,22 €), Zahlung 22.06.2026 laut Einladung; Folgejahr geschätzt",
    "aenderung": {
-    "art": "kuerzung",
-    "datum": "2025-06",
-    "text": "Zahlung im Juni 2025: 2,70 € je Stammaktie nach 3,90 € im Vorjahr (rund 31 % weniger). Im Juni 2026 wieder 3,20 €."
+    "art": "erhoehung",
+    "datum": "2026-06",
+    "text": "Dividende je Stammaktie von 2,70 € auf 3,20 € erhöht (rund 18,5 % mehr), gezahlt ab 22.06.2026.",
+    "alt": 2.7,
+    "neu": 3.2,
+    "n": 1
    },
    "abgerufen": "2026-12-20",
    "termine": [
@@ -2574,9 +2580,12 @@
    "schaetzung_betrag": 3.22,
    "quelle": "Hauptversammlung 17.06.2026: 3,22 € je Vorzugsaktie (Stammaktie: 3,20 €), Zahlung 22.06.2026 laut Einladung; Folgejahr geschätzt. Vorjahre laut Einladung zur Hauptversammlung 2025: 2,72 € (für 2024) und 3,92 € (für 2023)",
    "aenderung": {
-    "art": "kuerzung",
-    "datum": "2025-06",
-    "text": "Zahlung im Juni 2025: 2,72 € je Vorzugsaktie nach 3,92 € im Vorjahr (rund 31 % weniger). Im Juni 2026 wieder 3,22 €."
+    "art": "erhoehung",
+    "datum": "2026-06",
+    "text": "Dividende je Vorzugsaktie von 2,72 € auf 3,22 € erhöht (rund 18,5 % mehr), gezahlt ab 22.06.2026.",
+    "alt": 2.72,
+    "neu": 3.22,
+    "n": 1
    },
    "abgerufen": "2026-12-20",
    "termine": [
