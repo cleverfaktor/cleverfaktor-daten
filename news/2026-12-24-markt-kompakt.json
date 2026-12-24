@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-24-markt-kompakt",
+  "typ": "markt-kompakt",
+  "erstellt": "2026-12-24T03:05:00+01:00",
+  "bezug_von": "2026-12-23",
+  "bezug_bis": "2026-12-23",
+  "titel": "Nvidia erholt sich, Ölpreise fallen deutlich, US-Kerninflation steigt",
+  "lead": "Am letzten vollen Handelstag vor Weihnachten legten US-Technologiewerte um Nvidia deutlich zu, während die Ölpreise kräftig nachgaben. Die US-Inflation nach dem PCE-Maß schwächte sich im Monatsvergleich ab, die Kernrate stieg im Jahresvergleich jedoch weiter.",
+  "beschreibung": "Markt kompakt: Nvidia erholt sich kräftig, Nasdaq 100 fester, Ölpreise deutlich tiefer, PCE-Kerninflation auf höchstem Stand seit 2023.",
+  "themen": [
+    {
+      "titel": "Wall Street: Technologiewerte gefragt, Nvidia mit kräftiger Erholung",
+      "absaetze": [
+        "Nach den Verlusten vom Dienstag, als ein vom US-Kongress beschlossenes Gesetz zu Chip-Exporten nach China Halbleiterwerte belastet hatte, ging es für Nvidia am Mittwoch deutlich aufwärts. Die Aktie war der mit Abstand stärkste Wert unter den Magnificent 7. Apple, Microsoft, Amazon und Tesla legten leicht zu, Alphabet und Meta traten nahezu auf der Stelle.",
+        "Der technologielastige Nasdaq 100 gewann spürbar und hielt sich damit besser als der breite S&P 500, der ebenfalls fester schloss. Auch der MSCI World ETF lag im Plus. Das Angstbarometer VIX gab deutlich nach, was auf eine ruhigere Stimmung vor den Feiertagen hindeutet."
+      ]
+    },
+    {
+      "titel": "US-Inflation: Monatsrate sinkt, Kernrate steigt im Jahresvergleich",
+      "absaetze": [
+        "Der von der US-Notenbank Fed bevorzugte Preisindex der persönlichen Konsumausgaben (PCE) stieg im November laut Trading Economics um 0,1 Prozent gegenüber dem Vormonat, nach 0,3 Prozent im Oktober. Ausschlaggebend waren vor allem fallende Energiepreise, insbesondere für Benzin; Dienstleistungen verteuerten sich weiter um 0,3 Prozent.",
+        "Im Jahresvergleich lag die Gesamtrate bei 3,8 Prozent und damit leicht über der Erwartung von 3,7 Prozent. Die Kernrate ohne Energie und Nahrungsmittel stieg auf 3,4 Prozent, den höchsten Stand seit November 2023. Die Fed-Zielspanne liegt derzeit bei 4,00 bis 4,25 Prozent, die nächste Sitzung ist für den 27. Januar 2027 angesetzt."
+      ]
+    },
+    {
+      "titel": "Rohstoffe: Öl deutlich schwächer, Edelmetalle fester",
+      "absaetze": [
+        "Die Ölpreise gaben kräftig nach: Brent-Öl war der schwächste Wert im Kurs-Kasten und rutschte in Richtung 90 Dollar je Barrel, auch die US-Sorte WTI verlor deutlich. Erdgas in den USA verbilligte sich ebenfalls.",
+        "Bei den Edelmetallen ging es dagegen aufwärts. Gold legte moderat zu, Silber, Palladium und vor allem Platin gewannen deutlicher. Die Rendite zehnjähriger US-Staatsanleihen hielt sich knapp über 5 Prozent, der Euro gab zum US-Dollar leicht nach."
+      ]
+    },
+    {
+      "titel": "Krypto: Bitcoin tritt auf der Stelle, Optionsverfall am Freitag",
+      "absaetze": [
+        "Am Kryptomarkt blieb es nach den kräftigen Gewinnen vom Dienstag ruhig. Bitcoin war auf 24-Stunden-Sicht kaum verändert, Ether und Solana legten leicht zu. Am ersten Weihnachtstag steht der Quartalsverfall der Bitcoin-Optionen an der Kryptobörse Deribit an, der für zusätzliche Bewegung sorgen kann."
+      ]
+    }
+  ],
+  "eingeordnet": [
+    "Die kräftige Erholung bei Nvidia zeigt, wie schnell sich die Stimmung bei Chipwerten drehen kann. Ob das Thema Exportbeschränkungen damit ausgestanden ist, bleibt offen; politische Entscheidungen dürften die Branche weiter beschäftigen. Bei dünnen Umsätzen kurz vor Weihnachten sind einzelne Tagesbewegungen ohnehin mit Vorsicht zu lesen.",
+    "Die PCE-Daten senden ein gemischtes Signal: Die niedrige Monatsrate geht vor allem auf Energie zurück, während die steigende Kernrate darauf hindeuten kann, dass der Preisdruck im Kern hartnäckig bleibt. Für die Zinspolitik der Fed dürfte das Spielraum für schnelle Senkungen eher begrenzen. Eine Anlageempfehlung ist das nicht."
+  ],
+  "ausblick": [
+    {
+      "datum": "2026-12-24",
+      "text": "Heiligabend: Xetra geschlossen, US-Börsen schließen früher (19 Uhr)"
+    },
+    {
+      "datum": "2026-12-24",
+      "text": "US-Erstanträge auf Arbeitslosenhilfe, 14:30 Uhr"
+    },
+    {
+      "datum": "2026-12-25",
+      "text": "Weihnachten: Xetra und US-Börsen geschlossen; Quartalsverfall der Bitcoin-Optionen bei Deribit, 9 Uhr"
+    },
+    {
+      "datum": "2027-01-27",
+      "text": "Nächster Zinsentscheid der US-Notenbank Fed"
+    }
+  ],
+  "quellen": [
+    {
+      "name": "Trading Economics (US-PCE)",
+      "url": "https://tradingeconomics.com/united-states/pce-price-index-monthly-change"
+    },
+    {
+      "name": "US-Notenbank Fed (Zinsentscheid Dezember)",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "name": "ARIVA (dpa-AFX Wochenvorschau)",
+      "url": "https://www.ariva.de/news/wochenvorschau-termine-bis-31-dezember-2026-12245719"
+    },
+    {
+      "name": "NYSE (Handelskalender)",
+      "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/"
+    },
+    {
+      "name": "Blockchain Reporter (Krypto-Termine Dezember)",
+      "url": "https://blockchainreporter.net/crypto-events-calendar-december-2026/"
+    }
+  ]
+}
