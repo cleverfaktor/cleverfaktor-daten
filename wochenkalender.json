@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-19T02:24:41+01:00",
+  "updated": "2026-12-24T07:00:00+01:00",
   "week_start": "2026-12-21",
   "week_end": "2026-12-25",
   "rates": [
@@ -107,6 +107,14 @@
     },
     {
       "date": "2026-12-23",
+      "time": "14:30",
+      "type": "arbeitsmarkt",
+      "region": "US",
+      "title": "US-Erstanträge auf Arbeitslosenhilfe",
+      "source": "https://kelo.com/2026/12/23/us-weekly-jobless-claims-unchanged-at-historically-low-levels/"
+    },
+    {
+      "date": "2026-12-23",
       "time": "16:00",
       "type": "konjunktur",
       "region": "US",
@@ -120,14 +128,6 @@
       "region": "DE",
       "title": "Heiligabend: Xetra und Frankfurt geschlossen",
       "source": "https://live.deutsche-boerse.com/handeln/handelszeiten-und-kalender"
-    },
-    {
-      "date": "2026-12-24",
-      "time": "14:30",
-      "type": "arbeitsmarkt",
-      "region": "US",
-      "title": "US-Erstanträge auf Arbeitslosenhilfe",
-      "source": "https://www.ariva.de/news/wochenvorschau-termine-bis-31-dezember-2026-12245719"
     },
     {
       "date": "2026-12-24",
