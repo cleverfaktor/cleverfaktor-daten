@@ -44,6 +44,11 @@ Daten des Dividendenkalenders CleverDividende (https://cleverfaktor.de/dividende
   optional `zq: "regel"` (Zahltag aus dem Ex-Tag abgeleitet), `sub` (z. B. „Sonderdividende“), `hand`.
 - **Von Hand gepflegte Zahlungen** (Quartalsprüfung) ohne `q` gehen immer vor und bleiben stehen. Einträge mit
   `q` werden bei jedem Lauf neu berechnet – nicht von Hand ändern.
+- `aenderung` (Kachel „Dividendenänderungen“ in CleverDividende): `art` (`erhoehung` | `kuerzung` | `wiederaufnahme`),
+  `datum` (JJJJ-MM, Monat der Ankündigung), `text` (ein sachlicher Satz), seit 24.12.2026 zusätzlich `alt` und `neu`
+  (Betrag je Zahlung in der Währung des Eintrags; bei Jahresvergleichen wie SL Green der Jahresbetrag, Wiederaufnahme
+  `alt: 0`) und optional `n` (Zahlungen pro Jahr zum neuen Betrag; damit rechnet das Plugin „Für dich: … € im Jahr“,
+  ohne `n` „je Zahlung“). Ohne `alt`/`neu` (z. B. überholte Kürzung) zeigt das Plugin keinen Euro-Betrag.
 - Die `id` eines Werts nie ändern (Besucher verlieren sonst ihren Eintrag).
 
 ### Quellensteuer-Tabelle (`quellensteuer`, seit 04.12.2026)

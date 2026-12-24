@@ -1293,28 +1293,28 @@
     {
      "datum": "2027-03-04",
      "ex": "2027-02-25",
-     "betrag": 0.4,
+     "betrag": 0.47,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-05-21",
      "ex": "2027-05-14",
-     "betrag": 0.4,
+     "betrag": 0.47,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-08-18",
      "ex": "2027-08-11",
-     "betrag": 0.4,
+     "betrag": 0.47,
      "status": "geschaetzt",
      "q": "plan"
     },
     {
      "datum": "2027-11-17",
      "ex": "2027-11-10",
-     "betrag": 0.4,
+     "betrag": 0.47,
      "status": "geschaetzt",
      "q": "plan"
     }
@@ -1514,7 +1514,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-04",
-    "text": "Quartalsdividende von 0,82 $ auf 0,95 $ erhöht (rund 16 % mehr)."
+    "text": "Quartalsdividende von 0,82 $ auf 0,95 $ erhöht (rund 16 % mehr).",
+    "alt": 0.82,
+    "neu": 0.95,
+    "n": 4
    },
    "abgerufen": "2026-12-20",
    "termine": [
@@ -2025,7 +2028,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-08",
-    "text": "Quartalsdividende von 0,45 $ auf 0,52 $ erhöht (rund 16 % mehr)."
+    "text": "Quartalsdividende von 0,45 $ auf 0,52 $ erhöht (rund 16 % mehr).",
+    "alt": 0.45,
+    "neu": 0.52,
+    "n": 4
    },
    "abgerufen": "2026-12-20",
    "termine": [
@@ -2325,8 +2331,7 @@
      "datum": "2027-10-15",
      "ex": "2027-09-03",
      "betrag": 0.14,
-     "status": "geschaetzt",
-     "q": "plan"
+     "status": "geschaetzt"
     }
    ],
    "schaetzung_monate": [
@@ -2414,7 +2419,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-08",
-    "text": "Quartalsdividende von 0,74 $ auf 0,85 $ erhöht (rund 15 % mehr)."
+    "text": "Quartalsdividende von 0,74 $ auf 0,85 $ erhöht (rund 15 % mehr).",
+    "alt": 0.74,
+    "neu": 0.85,
+    "n": 4
    },
    "abgerufen": "2026-12-20",
    "termine": [
@@ -2635,7 +2643,10 @@
    "aenderung": {
     "art": "kuerzung",
     "datum": "2026-04",
-    "text": "Umstellung von monatlich 0,2575 $ auf quartalsweise 0,6175 $ ab April 2026: rund 20 % weniger pro Jahr (3,09 $ statt 2,47 $)."
+    "text": "Umstellung von monatlich 0,2575 $ auf quartalsweise 0,6175 $ ab April 2026: rund 20 % weniger pro Jahr (2,47 $ statt 3,09 $).",
+    "alt": 3.09,
+    "neu": 2.47,
+    "n": 1
    },
    "abgerufen": "2026-12-20",
    "termine": [
@@ -2850,7 +2861,10 @@
    "aenderung": {
     "art": "wiederaufnahme",
     "datum": "2026-03",
-    "text": "Nach der Zahlung 2022 (0,10 €) gab es keine Dividende. 2026 wieder 0,70 € je Aktie."
+    "text": "Nach der Zahlung 2022 (0,10 €) gab es keine Dividende. 2026 wieder 0,70 € je Aktie.",
+    "alt": 0,
+    "neu": 0.7,
+    "n": 1
    },
    "abgerufen": "2026-12-20",
    "termine": [
@@ -3085,7 +3099,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-11",
-    "text": "Halbjahresdividende von 0,75 $ auf 1,00 $ erhöht (rund 33 % mehr), erste Zahlung zum neuen Betrag am 22.01.2027."
+    "text": "Halbjahresdividende von 0,75 $ auf 1,00 $ erhöht (rund 33 % mehr), erste Zahlung zum neuen Betrag am 22.01.2027.",
+    "alt": 0.75,
+    "neu": 1.0,
+    "n": 2
    },
    "abgerufen": "2026-12-13",
    "termine": [
@@ -3362,7 +3379,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-03",
-    "text": "Quartalsdividende von 0,36 $ auf 0,47 $ erhöht (rund 31 % mehr)."
+    "text": "Quartalsdividende von 0,36 $ auf 0,47 $ erhöht (rund 31 % mehr).",
+    "alt": 0.36,
+    "neu": 0.47,
+    "n": 4
    },
    "abgerufen": "2026-12-20",
    "termine": [
@@ -3563,7 +3583,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-06",
-    "text": "Quartalsdividende von 0,01 $ auf 0,25 $ angehoben, erste Zahlung zum neuen Betrag im Juni 2026."
+    "text": "Quartalsdividende von 0,01 $ auf 0,25 $ angehoben, erste Zahlung zum neuen Betrag im Juni 2026.",
+    "alt": 0.01,
+    "neu": 0.25,
+    "n": 4
    },
    "abgerufen": "2026-12-20",
    "termine": [
@@ -4461,7 +4484,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-09",
-    "text": "Dividende je Aktie zuletzt 0,65 USD (Zahlung 09/2026) nach 0,59 USD (Zahlung 09/2025)."
+    "text": "Dividende je Aktie zuletzt 0,65 USD (Zahlung 09/2026) nach 0,59 USD (Zahlung 09/2025).",
+    "alt": 0.59,
+    "neu": 0.65,
+    "n": 4
    },
    "termine": [
     {
@@ -4941,7 +4967,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-12",
-    "text": "Dividende je Aktie zuletzt 0,78 USD (Zahlung 12/2026) nach 0,67 USD (Zahlung 12/2025)."
+    "text": "Dividende je Aktie zuletzt 0,78 USD (Zahlung 12/2026) nach 0,67 USD (Zahlung 12/2025).",
+    "alt": 0.67,
+    "neu": 0.78,
+    "n": 4
    },
    "termine": [
     {
@@ -5038,7 +5067,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-11",
-    "text": "Dividende je Aktie zuletzt 0,87 USD (Zahlung 11/2026) nach 0,76 USD (Zahlung 11/2025)."
+    "text": "Dividende je Aktie zuletzt 0,87 USD (Zahlung 11/2026) nach 0,76 USD (Zahlung 11/2025).",
+    "alt": 0.76,
+    "neu": 0.87,
+    "n": 4
    },
    "termine": [
     {
@@ -5140,7 +5172,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-11",
-    "text": "Dividende je Aktie zuletzt 1,15 USD (Zahlung 11/2026) nach 1 USD (Zahlung 11/2025)."
+    "text": "Dividende je Aktie zuletzt 1,15 USD (Zahlung 11/2026) nach 1 USD (Zahlung 11/2025).",
+    "alt": 1.0,
+    "neu": 1.15,
+    "n": 4
    },
    "termine": [
     {
@@ -5237,7 +5272,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-09",
-    "text": "Dividende je Aktie zuletzt 5 USD (Zahlung 09/2026) nach 4 USD (Zahlung 09/2025)."
+    "text": "Dividende je Aktie zuletzt 5 USD (Zahlung 09/2026) nach 4 USD (Zahlung 09/2025).",
+    "alt": 4.0,
+    "neu": 5.0,
+    "n": 4
    },
    "termine": [
     {
@@ -5533,7 +5571,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-10",
-    "text": "Dividende je Aktie zuletzt 1,7 USD (Zahlung 10/2026) nach 1,54 USD (Zahlung 10/2025)."
+    "text": "Dividende je Aktie zuletzt 1,7 USD (Zahlung 10/2026) nach 1,54 USD (Zahlung 10/2025).",
+    "alt": 1.54,
+    "neu": 1.7,
+    "n": 4
    },
    "termine": [
     {
@@ -5732,7 +5773,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-09",
-    "text": "Dividende je Aktie zuletzt 0,32 USD (Zahlung 09/2026) nach 0,28 USD (Zahlung 09/2025)."
+    "text": "Dividende je Aktie zuletzt 0,32 USD (Zahlung 09/2026) nach 0,28 USD (Zahlung 09/2025).",
+    "alt": 0.28,
+    "neu": 0.32,
+    "n": 4
    },
    "termine": [
     {
@@ -5834,7 +5878,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-09",
-    "text": "Dividende je Aktie zuletzt 0,5 USD (Zahlung 09/2026) nach 0,45 USD (Zahlung 09/2025)."
+    "text": "Dividende je Aktie zuletzt 0,5 USD (Zahlung 09/2026) nach 0,45 USD (Zahlung 09/2025).",
+    "alt": 0.45,
+    "neu": 0.5,
+    "n": 4
    },
    "termine": [
     {
@@ -5931,7 +5978,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-09",
-    "text": "Dividende je Aktie zuletzt 1,25 USD (Zahlung 09/2026) nach 1,1 USD (Zahlung 09/2025)."
+    "text": "Dividende je Aktie zuletzt 1,25 USD (Zahlung 09/2026) nach 1,1 USD (Zahlung 09/2025).",
+    "alt": 1.1,
+    "neu": 1.25,
+    "n": 4
    },
    "termine": [
     {
@@ -8147,7 +8197,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-09",
-    "text": "Dividende je Aktie zuletzt 1,73 USD (Zahlung 09/2026) nach 1,5 USD (Zahlung 09/2025)."
+    "text": "Dividende je Aktie zuletzt 1,73 USD (Zahlung 09/2026) nach 1,5 USD (Zahlung 09/2025).",
+    "alt": 1.5,
+    "neu": 1.73,
+    "n": 4
    },
    "termine": [
     {
@@ -8441,7 +8494,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-09",
-    "text": "Dividende je Aktie zuletzt 0,6232 USD (Zahlung 09/2026) nach 0,5665 USD (Zahlung 09/2025)."
+    "text": "Dividende je Aktie zuletzt 0,6232 USD (Zahlung 09/2026) nach 0,5665 USD (Zahlung 09/2025).",
+    "alt": 0.5665,
+    "neu": 0.6232,
+    "n": 4
    },
    "termine": [
     {
@@ -9110,7 +9166,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-09",
-    "text": "Dividende je Aktie zuletzt 0,945 USD (Zahlung 09/2026) nach 0,825 USD (Zahlung 09/2025)."
+    "text": "Dividende je Aktie zuletzt 0,945 USD (Zahlung 09/2026) nach 0,825 USD (Zahlung 09/2025).",
+    "alt": 0.825,
+    "neu": 0.945,
+    "n": 4
    },
    "termine": [
     {
@@ -9304,7 +9363,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-08",
-    "text": "Dividende je Aktie zuletzt 2 USD (Zahlung 08/2026) nach 1,7 USD (Zahlung 08/2025)."
+    "text": "Dividende je Aktie zuletzt 2 USD (Zahlung 08/2026) nach 1,7 USD (Zahlung 08/2025).",
+    "alt": 1.7,
+    "neu": 2.0,
+    "n": 4
    },
    "termine": [
     {
@@ -9876,7 +9938,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-11",
-    "text": "Dividende je Aktie zuletzt 0,82 USD (Zahlung 11/2026) nach 0,745 USD (Zahlung 11/2025)."
+    "text": "Dividende je Aktie zuletzt 0,82 USD (Zahlung 11/2026) nach 0,745 USD (Zahlung 11/2025).",
+    "alt": 0.745,
+    "neu": 0.82,
+    "n": 4
    },
    "termine": [
     {
@@ -10519,7 +10584,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-05",
-    "text": "Dividende je Aktie zuletzt 12,5 EUR (Zahlung 05/2026) nach 9 EUR (Zahlung 05/2025)."
+    "text": "Dividende je Aktie zuletzt 12,5 EUR (Zahlung 05/2026) nach 9 EUR (Zahlung 05/2025).",
+    "alt": 9.0,
+    "neu": 12.5,
+    "n": 1
    },
    "termine": [
     {
@@ -10643,7 +10711,10 @@
    "aenderung": {
     "art": "kuerzung",
     "datum": "2026-04",
-    "text": "Dividende je Aktie zuletzt 3,5 EUR (Zahlung 04/2026) nach 4,3 EUR (Zahlung 05/2025)."
+    "text": "Dividende je Aktie zuletzt 3,5 EUR (Zahlung 04/2026) nach 4,3 EUR (Zahlung 05/2025).",
+    "alt": 4.3,
+    "neu": 3.5,
+    "n": 1
    },
    "termine": [
     {
@@ -10838,7 +10909,10 @@
    "aenderung": {
     "art": "kuerzung",
     "datum": "2026-06",
-    "text": "Dividende je Aktie zuletzt 5,26 EUR (Zahlung 06/2026) nach 6,36 EUR (Zahlung 05/2025)."
+    "text": "Dividende je Aktie zuletzt 5,26 EUR (Zahlung 06/2026) nach 6,36 EUR (Zahlung 05/2025).",
+    "alt": 6.36,
+    "neu": 5.26,
+    "n": 1
    },
    "termine": [
     {
@@ -11074,7 +11148,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-05",
-    "text": "Dividende je Aktie zuletzt 3,6 EUR (Zahlung 05/2026) nach 2,2 EUR (Zahlung 05/2025)."
+    "text": "Dividende je Aktie zuletzt 3,6 EUR (Zahlung 05/2026) nach 2,2 EUR (Zahlung 05/2025).",
+    "alt": 2.2,
+    "neu": 3.6,
+    "n": 1
    },
    "termine": [
     {
@@ -11223,7 +11300,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-03",
-    "text": "Dividende je Aktie zuletzt 10,8 CHF (Zahlung 03/2026) nach 9,7 CHF (Zahlung 03/2025)."
+    "text": "Dividende je Aktie zuletzt 10,8 CHF (Zahlung 03/2026) nach 9,7 CHF (Zahlung 03/2025).",
+    "alt": 9.7,
+    "neu": 10.8,
+    "n": 1
    }
   },
   {
@@ -11252,7 +11332,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-03",
-    "text": "Dividende je Aktie zuletzt 10,8 CHF (Zahlung 03/2026) nach 9,7 CHF (Zahlung 03/2025)."
+    "text": "Dividende je Aktie zuletzt 10,8 CHF (Zahlung 03/2026) nach 9,7 CHF (Zahlung 03/2025).",
+    "alt": 9.7,
+    "neu": 10.8,
+    "n": 1
    },
    "termine": [
     {
@@ -11956,7 +12039,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-05",
-    "text": "Dividende je Aktie zuletzt 3,3636 EUR (Zahlung 05/2026) nach 3 EUR (Zahlung 05/2025)."
+    "text": "Dividende je Aktie zuletzt 3,3636 EUR (Zahlung 05/2026) nach 3 EUR (Zahlung 05/2025).",
+    "alt": 3.0,
+    "neu": 3.3636,
+    "n": 1
    },
    "termine": [
     {
@@ -12465,7 +12551,9 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-11",
-    "text": "Dividende je Aktie zuletzt 0,127 EUR (Zahlung 11/2026) nach 0,115 EUR (Zahlung 11/2025)."
+    "text": "Dividende je Aktie zuletzt 0,127 EUR (Zahlung 11/2026) nach 0,115 EUR (Zahlung 11/2025).",
+    "alt": 0.115,
+    "neu": 0.127
    },
    "termine": [
     {
@@ -12530,7 +12618,9 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-05",
-    "text": "Dividende je Aktie zuletzt 0,19 EUR (Zahlung 05/2026) nach 0,171 EUR (Zahlung 05/2025)."
+    "text": "Dividende je Aktie zuletzt 0,19 EUR (Zahlung 05/2026) nach 0,171 EUR (Zahlung 05/2025).",
+    "alt": 0.171,
+    "neu": 0.19
    },
    "termine": [
     {
@@ -12571,7 +12661,6 @@
      "ex": "2026-12-07",
      "betrag": 0.46,
      "status": "bestaetigt",
-     "q": "quelle",
      "sub": "Sonderdividende"
     },
     {
@@ -13031,7 +13120,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-11",
-    "text": "Dividende je Aktie zuletzt 1,76 CAD (Zahlung 11/2026) nach 1,54 CAD (Zahlung 11/2025)."
+    "text": "Dividende je Aktie zuletzt 1,76 CAD (Zahlung 11/2026) nach 1,54 CAD (Zahlung 11/2025).",
+    "alt": 1.54,
+    "neu": 1.76,
+    "n": 4
    },
    "termine": [
     {
@@ -13606,7 +13698,9 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-12",
-    "text": "Dividende je Aktie zuletzt 70 JPY (Zahlung 12/2026) nach 55 JPY (Zahlung 12/2025)."
+    "text": "Dividende je Aktie zuletzt 70 JPY (Zahlung 12/2026) nach 55 JPY (Zahlung 12/2025).",
+    "alt": 55.0,
+    "neu": 70.0
    },
    "termine": [
     {
@@ -13676,7 +13770,9 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-12",
-    "text": "Dividende je Aktie zuletzt 62 JPY (Zahlung 12/2026) nach 55 JPY (Zahlung 12/2025)."
+    "text": "Dividende je Aktie zuletzt 62 JPY (Zahlung 12/2026) nach 55 JPY (Zahlung 12/2025).",
+    "alt": 55.0,
+    "neu": 62.0
    },
    "termine": [
     {
@@ -13876,7 +13972,9 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-09",
-    "text": "Dividende je Aktie zuletzt 136 JPY (Zahlung 09/2026) nach 104 JPY (Zahlung 09/2025)."
+    "text": "Dividende je Aktie zuletzt 136 JPY (Zahlung 09/2026) nach 104 JPY (Zahlung 09/2025).",
+    "alt": 104.0,
+    "neu": 136.0
    },
    "termine": [
     {
@@ -14287,7 +14385,9 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-09",
-    "text": "Dividende je Aktie zuletzt 7,43 HKD (Zahlung 09/2026) nach 6 HKD (Zahlung 09/2025)."
+    "text": "Dividende je Aktie zuletzt 7,43 HKD (Zahlung 09/2026) nach 6 HKD (Zahlung 09/2025).",
+    "alt": 6.0,
+    "neu": 7.43
    },
    "termine": [
     {
@@ -14606,7 +14706,9 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-11",
-    "text": "Dividende je Aktie zuletzt 50 JPY (Zahlung 11/2026) nach 45 JPY (Zahlung 11/2025)."
+    "text": "Dividende je Aktie zuletzt 50 JPY (Zahlung 11/2026) nach 45 JPY (Zahlung 11/2025).",
+    "alt": 45.0,
+    "neu": 50.0
    },
    "termine": [
     {
@@ -14676,7 +14778,9 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-12",
-    "text": "Dividende je Aktie zuletzt 17,5 JPY (Zahlung 12/2026) nach 12,5 JPY (Zahlung 12/2025)."
+    "text": "Dividende je Aktie zuletzt 17,5 JPY (Zahlung 12/2026) nach 12,5 JPY (Zahlung 12/2025).",
+    "alt": 12.5,
+    "neu": 17.5
    },
    "termine": [
     {
@@ -16168,7 +16272,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-09",
-    "text": "Dividende je Aktie zuletzt 0,33 USD (Zahlung 09/2026) nach 0,3 USD (Zahlung 09/2025)."
+    "text": "Dividende je Aktie zuletzt 0,33 USD (Zahlung 09/2026) nach 0,3 USD (Zahlung 09/2025).",
+    "alt": 0.3,
+    "neu": 0.33,
+    "n": 4
    },
    "termine": [
     {
@@ -16640,7 +16747,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-09",
-    "text": "Dividende je Aktie zuletzt 5,16 USD (Zahlung 09/2026) nach 4,69 USD (Zahlung 09/2025)."
+    "text": "Dividende je Aktie zuletzt 5,16 USD (Zahlung 09/2026) nach 4,69 USD (Zahlung 09/2025).",
+    "alt": 4.69,
+    "neu": 5.16,
+    "n": 4
    },
    "termine": [
     {
@@ -16834,7 +16944,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-11",
-    "text": "Quartalsdividende von 0,864 $ auf 0,993 $ erhöht (rund 15 % mehr), erste Zahlung zum neuen Betrag am 06.01.2027."
+    "text": "Quartalsdividende von 0,864 $ auf 0,993 $ erhöht (rund 15 % mehr), erste Zahlung zum neuen Betrag am 06.01.2027.",
+    "alt": 0.864,
+    "neu": 0.993,
+    "n": 4
    },
    "termine": [
     {
@@ -17421,7 +17534,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-10",
-    "text": "Dividende je Aktie zuletzt 1,75 USD (Zahlung 10/2026) nach 1,55 USD (Zahlung 10/2025)."
+    "text": "Dividende je Aktie zuletzt 1,75 USD (Zahlung 10/2026) nach 1,55 USD (Zahlung 10/2025).",
+    "alt": 1.55,
+    "neu": 1.75,
+    "n": 4
    },
    "termine": [
     {
@@ -17620,7 +17736,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-10",
-    "text": "Dividende je Aktie zuletzt 0,39 USD (Zahlung 10/2026) nach 0,335 USD (Zahlung 10/2025)."
+    "text": "Dividende je Aktie zuletzt 0,39 USD (Zahlung 10/2026) nach 0,335 USD (Zahlung 10/2025).",
+    "alt": 0.335,
+    "neu": 0.39,
+    "n": 4
    },
    "termine": [
     {
@@ -18865,7 +18984,10 @@
    "aenderung": {
     "art": "kuerzung",
     "datum": "2026-08",
-    "text": "Dividende je Aktie zuletzt 0,17 USD (Zahlung 08/2026) nach 0,3 USD (Zahlung 08/2025)."
+    "text": "Dividende je Aktie zuletzt 0,17 USD (Zahlung 08/2026) nach 0,3 USD (Zahlung 08/2025).",
+    "alt": 0.3,
+    "neu": 0.17,
+    "n": 4
    },
    "termine": [
     {
@@ -19158,7 +19280,10 @@
    "aenderung": {
     "art": "kuerzung",
     "datum": "2026-10",
-    "text": "Dividende je Aktie zuletzt 0,01 USD (Zahlung 10/2026) nach 0,125 USD (Zahlung 10/2025)."
+    "text": "Dividende je Aktie zuletzt 0,01 USD (Zahlung 10/2026) nach 0,125 USD (Zahlung 10/2025).",
+    "alt": 0.125,
+    "neu": 0.01,
+    "n": 4
    },
    "termine": [
     {
@@ -21183,7 +21308,10 @@
    "aenderung": {
     "art": "erhoehung",
     "datum": "2026-02",
-    "text": "Quartalsdividende von 0,68 USD auf 0,75 USD erhöht (Ankündigung 19.02.2026)."
+    "text": "Quartalsdividende von 0,68 USD auf 0,75 USD erhöht (Ankündigung 19.02.2026).",
+    "alt": 0.68,
+    "neu": 0.75,
+    "n": 4
    },
    "termine": [
     {
