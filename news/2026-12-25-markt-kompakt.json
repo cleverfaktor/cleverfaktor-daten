@@ -1,0 +1,81 @@
+{
+  "id": "2026-12-25-markt-kompakt",
+  "typ": "markt-kompakt",
+  "erstellt": "2026-12-25T03:10:00+01:00",
+  "bezug_von": "2026-12-24",
+  "bezug_bis": "2026-12-24",
+  "titel": "Wall Street mit Gewinnen an Heiligabend, Dow über 50.000, Bitcoin zieht an",
+  "lead": "Während Xetra an Heiligabend geschlossen blieb, beendeten die US-Börsen den verkürzten Handelstag mit Gewinnen. Der Dow Jones hielt sich über der Marke von 50.000 Punkten, am Kryptomarkt legte Bitcoin deutlich zu.",
+  "beschreibung": "Markt kompakt: US-Börsen fester vor Weihnachten, Dow über 50.000 Punkten, Bitcoin mit kräftigem Plus, Xetra an Heiligabend geschlossen.",
+  "themen": [
+    {
+      "titel": "Wall Street: Freundlicher Abschluss vor der Weihnachtspause",
+      "absaetze": [
+        "Am Heiligabend wurde in Frankfurt nicht gehandelt, in New York dagegen verkürzt bis 19 Uhr deutscher Zeit. Die US-Börsen starteten fester und hielten die Gewinne bis zum Schluss. Der Dow Jones Industrial legte laut Moneycab (dpa-AFX) um 0,86 Prozent auf 50.539 Punkte zu, nachdem er am Mittwoch erstmals seit fast zwei Wochen wieder über 50.000 Punkte gestiegen war.",
+        "Auch der breite S&P 500 und der technologielastige Nasdaq 100 schlossen im Plus, der Nasdaq 100 blieb dabei leicht hinter dem breiten Markt zurück. Der MSCI World ETF gewann ebenfalls. Bei den Magnificent 7 überwogen die Gewinner: Microsoft und Alphabet zählten zu den stärkeren Werten, Tesla gab als einziger der sieben leicht nach. Das Angstbarometer VIX sank weiter und notierte unter 15 Punkten."
+      ]
+    },
+    {
+      "titel": "Rohstoffe und Devisen: Edelmetalle gefragt, Erdgas schwächer",
+      "absaetze": [
+        "Bei den Edelmetallen setzte sich die Aufwärtsbewegung fort. Gold legte moderat zu, Silber und vor allem Platin gewannen deutlicher. Nach den kräftigen Verlusten vom Mittwoch stabilisierte sich Brent-Öl und lag kaum verändert, die US-Sorte WTI gab leicht nach. Schwächster Wert unter den beobachteten Rohstoffen war US-Erdgas.",
+        "Der Euro zog zum US-Dollar etwas an und hielt sich über 1,07 Dollar. Die Rendite zehnjähriger US-Staatsanleihen blieb nahezu unverändert knapp über 5 Prozent. Marktbewegende Konjunkturdaten spielten am verkürzten Handelstag keine größere Rolle."
+      ]
+    },
+    {
+      "titel": "Krypto: Bitcoin mit kräftigem Plus vor dem Optionsverfall",
+      "absaetze": [
+        "Am Kryptomarkt ging es nach dem ruhigen Mittwoch deutlich aufwärts. Bitcoin war auf 24-Stunden-Sicht der stärkste Wert im Kurs-Kasten, auch Solana und Ether legten spürbar zu.",
+        "Am ersten Weihnachtstag um 9 Uhr deutscher Zeit steht der Quartalsverfall der Bitcoin-Optionen an der Kryptobörse Deribit an. Solche Termine können bei geringen Umsätzen über die Feiertage zu stärkeren Kursausschlägen führen. Anders als Aktien wird Bitcoin auch an Feiertagen rund um die Uhr gehandelt."
+      ]
+    }
+  ],
+  "eingeordnet": [
+    "Der freundliche Abschluss passt zum typischen Muster der Tage um Weihnachten, an denen Anleger oft auf eine Jahresendrally setzen. Bei dünnen Umsätzen und verkürzten Handelszeiten haben einzelne Tagesbewegungen allerdings nur begrenzte Aussagekraft. Mit den gestiegenen US-Renditen und der zuletzt hartnäckigen Kerninflation bleiben die Zinsen ein Thema, das die Märkte auch zum Jahreswechsel beschäftigen dürfte.",
+    "Der kräftige Anstieg bei Bitcoin zeigt, wie schwankungsanfällig der Kryptomarkt gerade an Feiertagen sein kann, wenn wenige Marktteilnehmer aktiv sind. Ob sich die Bewegung über den Optionsverfall hinaus hält, ist offen. Eine Anlageempfehlung ist das nicht."
+  ],
+  "ausblick": [
+    {
+      "datum": "2026-12-25",
+      "text": "Weihnachten: Xetra und US-Börsen geschlossen; Quartalsverfall der Bitcoin-Optionen bei Deribit, 9 Uhr"
+    },
+    {
+      "datum": "2026-12-28",
+      "text": "Handelsbeginn in die verkürzte Woche zum Jahreswechsel an Xetra und Wall Street"
+    },
+    {
+      "datum": "2027-01-01",
+      "text": "Neujahr: Xetra und US-Börsen geschlossen"
+    },
+    {
+      "datum": "2027-01-27",
+      "text": "Nächster Zinsentscheid der US-Notenbank Fed"
+    },
+    {
+      "datum": "2027-02-04",
+      "text": "Nächste Zinssitzung der EZB"
+    }
+  ],
+  "quellen": [
+    {
+      "name": "Moneycab (dpa-AFX, US-Börsen Heiligabend)",
+      "url": "https://www.moneycab.com/maerkte/us-eroeffnung-gewinne-vor-der-weihnachtspause/"
+    },
+    {
+      "name": "NYSE (Handelskalender)",
+      "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/"
+    },
+    {
+      "name": "US-Notenbank Fed (Zinsentscheid Dezember)",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "name": "EZB (Leitzinsen)",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html"
+    },
+    {
+      "name": "Blockchain Reporter (Krypto-Termine Dezember)",
+      "url": "https://blockchainreporter.net/crypto-events-calendar-december-2026/"
+    }
+  ]
+}
