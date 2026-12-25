@@ -102,7 +102,7 @@
       "label": "Girokonto bei der Bank nötig",
       "cells": [
         [{ "t": "no", "v": "Nein" }],
-        [{ "t": "no", "v": "Nein" }, { "t": "sub", "v": "Referenzkonto bei einer Bank in Deutschland nötig, Auszahlungen nur dorthin" }],
+        [{ "t": "no", "v": "Nein" }, { "t": "sub", "v": "Girokonto bei einer beliebigen Bank in Deutschland als Referenzkonto nötig" }],
         [{ "t": "no", "v": "Nein" }],
         [{ "t": "no", "v": "Nein" }, { "t": "sub", "v": "Konto ist bereits enthalten" }],
         [{ "t": "no", "v": "Nein" }],
