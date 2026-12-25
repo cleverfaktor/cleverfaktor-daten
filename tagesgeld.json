@@ -5,7 +5,7 @@
     "consorsbank":    { "name": "Consorsbank",      "zins_aktion": 3.80, "aktion_monate": 5,  "aktion_bis": "",           "max_aktion": 1000000, "zins_basis": 1.00 },
     "bankofscotland": { "name": "Bank of Scotland", "zins_aktion": 3.25, "aktion_monate": 12, "aktion_bis": "",           "max_aktion": 100000,  "zins_basis": 1.50 },
     "comdirect":      { "name": "comdirect",        "zins_aktion": 3.75, "aktion_monate": 6,  "aktion_bis": "",           "max_aktion": 1000000, "zins_basis": 0.75 },
-    "traderepublic":  { "name": "Trade Republic",   "zins_aktion": 5.00, "aktion_monate": 0,  "aktion_bis": "2027-02-01", "max_aktion": 20000,   "zins_basis": 2.50 },
+    "traderepublic":  { "name": "Trade Republic",   "zins_aktion": 5.00, "aktion_monate": 0,  "aktion_bis": "2027-02-01", "max_aktion": 20000,   "zins_basis": 2.75 },
     "ing":            { "name": "ING",              "zins_aktion": 3.50, "aktion_monate": 4,  "aktion_bis": "",           "max_aktion": 250000,  "zins_basis": 0.75 },
     "dkb":            { "name": "DKB",              "zins_aktion": null, "aktion_monate": 0,  "aktion_bis": "",           "max_aktion": 0,       "zins_basis": 1.00 }
   },
@@ -54,7 +54,7 @@
         [{ "t": "main", "v": "1,00 % p. a." }, { "t": "sub", "v": "variabel" }],
         [{ "t": "main", "v": "1,50 % p. a." }, { "t": "sub", "v": "variabel" }],
         [{ "t": "main", "v": "0,75 % p. a." }, { "t": "sub", "v": "variabel; mit Girokonto Aktiv 2,50 %" }],
-        [{ "t": "main", "v": "2,50 % p. a." }, { "t": "sub", "v": "variabel, orientiert sich am EZB-Einlagensatz" }],
+        [{ "t": "main", "v": "2,75 % p. a." }, { "t": "sub", "v": "variabel, orientiert sich am EZB-Einlagensatz" }],
         [{ "t": "main", "v": "0,75 % p. a." }, { "t": "sub", "v": "variabel" }],
         [{ "t": "main", "v": "1,00 % p. a." }, { "t": "sub", "v": "variabel, für Neu- und Bestandskunden" }]
       ]
@@ -102,7 +102,7 @@
       "label": "Girokonto bei der Bank nötig",
       "cells": [
         [{ "t": "no", "v": "Nein" }],
-        [{ "t": "no", "v": "Nein" }],
+        [{ "t": "no", "v": "Nein" }, { "t": "sub", "v": "Girokonto bei einer anderen Bank als Referenzkonto nötig" }],
         [{ "t": "no", "v": "Nein" }],
         [{ "t": "no", "v": "Nein" }, { "t": "sub", "v": "Konto ist bereits enthalten" }],
         [{ "t": "no", "v": "Nein" }],
