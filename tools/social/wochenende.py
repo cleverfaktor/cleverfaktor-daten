@@ -80,9 +80,9 @@ def main():
                 lab=lambda k,v:k if w=='€' else f'{k} ({de(v)} {w})'
                 F.append(dict(name=x['name'],tag=x['tag'],farbe=c,werte=[['Umsatz zum Vorjahr',f"{'+' if u>=0 else '−'}{abs(u):.0f} %",G if u>=0 else R],[lab('Gewinn/Aktie',g),de(g/kurs)+' €',G if g>=z else R],[lab('Erwartet',z),de(z/kurs)+' €','#ffffff']]))
             S.append(dict(art='quartal',datei='5',t1='Quartals',t2='zahlen',sub1='für die Woche',sub2=L['woche'],firmen=F,ein=q['text'])); n=6
-        hw=' '.join(z[0] for z in t['hook']).split()
-        if len(hw)>7 or not 2<=len(t['hook'])<=4 or re.search(r'\d',' '.join(hw)): sys.exit('FEHLER Hook: hoechstens 7 Woerter, 2 bis 4 Zeilen, keine Zahlen')
-        rendern('titelbild.py',dict(woche=L['woche'],trend=L['Z']['I'][0]['chg'],hook=t['hook']),o/'1.jpg')
+        sz=t.get('satz') or 'Die wichtigsten Kurse der Woche kompakt auf einen Blick, alles in Euro.'
+        if len(sz)>95: sys.exit('FEHLER Satz auf dem Titelbild zu lang (hoechstens 95 Zeichen)')
+        rendern('titelbild.py',dict(woche=L['woche'],trend=L['Z']['I'][0]['chg'],satz=sz,quartal=bool(q)),o/'1.jpg')
         rendern('vorlagen2.py',S,o)
         rendern('render.py',dict(typ='feargreed',datum=f'{jetzt:%d.%m.%Y}',titel=['Fear & ','Greed Index'],maerkte=L['fg'],einordnung=t['text_feargreed']),o/f'{n}.jpg')
         (o/'neue-basis.json').write_text(json.dumps(L['neu'],indent=1)+'\n'); print('OK',n,'Seiten, Woche',L['woche'])

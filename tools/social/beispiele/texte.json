@@ -1,1 +1,25 @@
-{"hook": [["Die Kurse", "w"], ["steigen.", "g"], ["Warum noch", "w"], ["Angst?", "r"]], "text_indizes": "Starke Woche nach schwachem Start: Ab Mittwoch drehten die US-Börsen nach oben. Technologiewerte legten kräftig zu.", "text_krypto": "Alle drei legen zu, vor allem Ethereum. Die Stimmung bleibt trotzdem sehr angespannt.", "text_feargreed": "Die Angst hat nachgelassen, ist aber noch nicht weg. Eine gute Woche reicht vielen Anlegern nicht, um wieder Vertrauen zu fassen.", "quartal": {"text": "Micron übertraf die Erwartungen, trotzdem fiel die Aktie am Freitag deutlich.", "firmen": [{"name": "Oracle", "tag": "MO 14.12.", "umsatz_prozent": 38, "gewinn": 2.04, "erwartet": 1.89}, {"name": "Nike", "tag": "DO 17.12.", "umsatz_prozent": -11, "gewinn": 0.37, "erwartet": 0.39}]}}
+{
+ "text_indizes": "Starke Woche nach schwachem Start: Ab Mittwoch drehten die US-Börsen nach oben. Technologiewerte legten kräftig zu.",
+ "text_krypto": "Alle drei legen zu, vor allem Ethereum. Die Stimmung bleibt trotzdem sehr angespannt.",
+ "text_feargreed": "Die Angst hat nachgelassen, ist aber noch nicht weg. Eine gute Woche reicht vielen Anlegern nicht, um wieder Vertrauen zu fassen.",
+ "quartal": {
+  "text": "Micron übertraf die Erwartungen, trotzdem fiel die Aktie am Freitag deutlich.",
+  "firmen": [
+   {
+    "name": "Oracle",
+    "tag": "MO 14.12.",
+    "umsatz_prozent": 38,
+    "gewinn": 2.04,
+    "erwartet": 1.89
+   },
+   {
+    "name": "Nike",
+    "tag": "DO 17.12.",
+    "umsatz_prozent": -11,
+    "gewinn": 0.37,
+    "erwartet": 0.39
+   }
+  ]
+ },
+ "satz": "Kurze Feiertagswoche: S&P 500 und Bitcoin im Plus, Krypto-Stimmung weiter ängstlich."
+}
