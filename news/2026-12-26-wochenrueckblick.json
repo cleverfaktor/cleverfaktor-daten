@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-26-wochenrueckblick",
+  "typ": "wochenrueckblick",
+  "erstellt": "2026-12-26T02:58:00+01:00",
+  "bezug_von": "2026-12-21",
+  "bezug_bis": "2026-12-25",
+  "titel": "Weihnachtsrally an den Börsen: Dax mit fünf Gewinntagen, Dow über 50.000",
+  "lead": "In der verkürzten Weihnachtswoche haben die Aktienmärkte auf beiden Seiten des Atlantiks deutlich zugelegt. Der Dax stieg an allen fünf Handelstagen in Folge, Chipwerte schwankten wegen eines US-Exportgesetzes kräftig, und Bitcoin beendete die Woche klar im Plus.",
+  "beschreibung": "Wochenrückblick: Dax mit fünf Gewinntagen, Dow über 50.000, Chipwerte schwanken wegen US-Exportgesetz, Bitcoin mit klarem Wochenplus.",
+  "themen": [
+    {
+      "titel": "Dax: Fünf Gewinntage bis zur Weihnachtspause",
+      "absaetze": [
+        "Der Dax hat in der Weihnachtswoche durchgehend zugelegt. Bereits am Montag ging es mit Rückenwind aus Asien um mehr als ein Prozent nach oben, angeführt von MTU Aero Engines, die einen Teil ihres Kurseinbruchs aus der Vorwoche aufholten. Am Dienstag folgte das vierte Plus in Folge, getragen unter anderem von Allianz und Mercedes-Benz.",
+        "Am Mittwoch, dem letzten Xetra-Handelstag vor den Feiertagen, gewann der Dax laut dpa-AFX noch einmal rund 1,4 Prozent und schloss bei rund 26.306 Punkten. Damit erreichte er wieder das Niveau von Mitte November und markierte den fünften Gewinntag in Folge. 39 der 40 Dax-Werte schlossen im Plus, vorn lagen Rheinmetall und Siemens Energy. Gegenüber dem Schluss der Vorwoche bei rund 25.465 Punkten ergibt sich ein Wochenplus von gut drei Prozent. Von Heiligabend bis zum zweiten Weihnachtstag blieb Xetra geschlossen."
+      ]
+    },
+    {
+      "titel": "Wall Street: Breites Plus, Dow Jones über 50.000 Punkten",
+      "absaetze": [
+        "Auch die US-Börsen beendeten die Woche mit Gewinnen. Der S&P 500 stieg am Montag den vierten Tag in Folge und legte auf Wochensicht deutlich zu, der Volatilitätsindex VIX gab spürbar nach. General Motors sprang zum Wochenstart nach der Aufnahme in den Nasdaq 100 um 7,4 Prozent nach oben, Ford gewann 5,4 Prozent.",
+        "Der Dow Jones überwand am Mittwoch erstmals seit fast zwei Wochen wieder die Marke von 50.000 Punkten und schloss am verkürzten Heiligabend laut dpa-AFX bei 50.539 Punkten. Am ersten Weihnachtstag blieben die US-Börsen geschlossen. Der Fear-and-Greed-Index für den US-Aktienmarkt verbesserte sich im Wochenvergleich deutlich und liegt nun im neutralen Bereich."
+      ]
+    },
+    {
+      "titel": "Chipwerte: Exportgesetz sorgt für Auf und Ab",
+      "absaetze": [
+        "Halbleiterwerte prägten die Wochenmitte. Am Dienstag beschloss der US-Kongress ein Gesetzespaket, das leistungsstarke KI-Chips und Anlagen zur Chipfertigung von China fernhalten soll; es fehlt nur noch die Unterschrift von Präsident Trump. China kritisierte das Vorhaben scharf. Nvidia fiel daraufhin als schwächster Wert der Magnificent 7 deutlich zurück, belastet zusätzlich durch Vorwürfe zum Chip-Schmuggel.",
+        "Schon am Mittwoch erholte sich die Aktie kräftig und war der stärkste Wert unter den Magnificent 7. Der technologielastige Nasdaq 100 schloss die Woche zwar im Plus, blieb aber klar hinter dem breiten S&P 500 zurück."
+      ]
+    },
+    {
+      "titel": "Konjunktur und Zinsen: US-Verbraucher pessimistisch, Kerninflation steigt",
+      "absaetze": [
+        "Die Konjunkturdaten fielen gemischt aus. Das Verbrauchervertrauen in der Eurozone verbesserte sich im Dezember leicht auf minus 16,1 Punkte. In den USA brach das Verbrauchervertrauen des Conference Board dagegen auf 92,2 Punkte ein und verfehlte die Erwartungen deutlich. Die EU-Neuzulassungen von Pkw stiegen im November um 7,8 Prozent.",
+        "Der PCE-Preisindex, das von der Fed bevorzugte Inflationsmaß, stieg im November nur um 0,1 Prozent zum Vormonat, vor allem wegen fallender Benzinpreise. Die Kernrate kletterte im Jahresvergleich jedoch auf 3,4 Prozent, den höchsten Stand seit November 2023. Die Rendite zehnjähriger US-Staatsanleihen hielt sich die ganze Woche um die Marke von 5 Prozent, der Euro pendelte um 1,07 Dollar und lag auf Wochensicht leicht im Minus."
+      ]
+    },
+    {
+      "titel": "Rohstoffe und Krypto: Öl schwankt, Bitcoin mit klarem Wochenplus",
+      "absaetze": [
+        "Brent-Öl stieg bis Dienstag über 93 Dollar je Barrel, gab am Mittwoch kräftig nach und stabilisierte sich an Heiligabend um 90 Dollar. Unter dem Strich blieb ein kleines Wochenplus. Gold verbilligte sich zu Wochenbeginn und zog ab Mittwoch wieder an, schloss die Woche in Euro gerechnet aber leicht im Minus. Silber und Platin gewannen in der zweiten Wochenhälfte deutlich.",
+        "Bitcoin erholte sich nach einem schwachen Dezember kräftig: Nach Abgaben am Montag stieg die Kryptowährung am Dienstag über 47.000 Dollar und legte an Heiligabend erneut deutlich zu. Auf Wochensicht steht ein klares Plus. Die Stimmung am Kryptomarkt bleibt dennoch gedrückt, der Fear-and-Greed-Index zeigt trotz leichter Verbesserung weiter extreme Angst."
+      ]
+    }
+  ],
+  "eingeordnet": [
+    "Die Woche lieferte die klassische Weihnachtsrally, allerdings bei dünnen Umsätzen. Solche Phasen können Bewegungen verstärken, sodass die Gewinne nicht automatisch einen neuen Trend anzeigen. Bemerkenswert ist die Breite des Anstiegs: Im Dax lag am Mittwoch fast jeder Wert im Plus, und an der Wall Street hielten sich auch Werte außerhalb des Technologiesektors gut.",
+    "Belastungsfaktoren bleiben bestehen. Die steigende Kerninflation in den USA und Renditen um 5 Prozent dürften der Fed wenig Spielraum für Zinssenkungen lassen, und das Exportgesetz kann Chipwerte weiter beschäftigen. In der kommenden Woche mit nur wenigen Handelstagen und dem Fed-Protokoll könnten einzelne Meldungen stärker wirken als sonst. Eine Anlageempfehlung ist das nicht."
+  ],
+  "ausblick": [
+    {
+      "datum": "2026-12-28",
+      "text": "Japan: Industrieproduktion November (00:50 Uhr), Dallas-Fed-Industrieindex Dezember (16:30 Uhr)"
+    },
+    {
+      "datum": "2026-12-29",
+      "text": "US-Hauspreisindex FHFA für Oktober (15:00 Uhr)"
+    },
+    {
+      "datum": "2026-12-30",
+      "text": "Xetra-Handel nur bis 14 Uhr; Chicago-Einkaufsmanagerindex (15:45 Uhr); Protokoll der Fed-Sitzung vom 8./9. Dezember (20:00 Uhr)"
+    },
+    {
+      "datum": "2026-12-31",
+      "text": "Silvester: Xetra geschlossen; China-Einkaufsmanagerindizes (02:30 Uhr), US-Erstanträge auf Arbeitslosenhilfe (14:30 Uhr)"
+    },
+    {
+      "datum": "2027-01-01",
+      "text": "Neujahr: Börsen in Deutschland und den USA geschlossen"
+    }
+  ],
+  "quellen": [
+    {"name": "Börsen-Zeitung (dpa-AFX)", "url": "https://www.boersen-zeitung.de/kapitalmaerkte/dax-geht-mit-gewinnen-in-die-weihnachtspause"},
+    {"name": "Münster Aktuell", "url": "https://ms-aktuell.de/welt/dax-weihnachtsrally-23-12-2026/"},
+    {"name": "AktienCheck", "url": "https://aktiencheck.de/artikel/dax-check-am-abend-mtu-daimler-truck-und-airbus-treiben-den-dax-auf-25787-punkte"},
+    {"name": "AktienCheck", "url": "https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-22"},
+    {"name": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"},
+    {"name": "Trading Economics", "url": "https://tradingeconomics.com/united-states/pce-price-index-monthly-change"},
+    {"name": "Moneycab (dpa-AFX)", "url": "https://www.moneycab.com/maerkte/us-eroeffnung-gewinne-vor-der-weihnachtspause/"},
+    {"name": "ARIVA (dpa-AFX)", "url": "https://www.ariva.de/news/wochenvorschau-termine-bis-4-januar-2027-12248977"}
+  ]
+}
