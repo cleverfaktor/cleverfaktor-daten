@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T02:47:35+01:00",
- "stand": "2026-12-10",
+ "updated": "2026-12-26T01:10:29+01:00",
+ "stand": "2026-12-26",
  "anbieter": [
   "tr",
   "tp",
@@ -109,7 +109,7 @@
      },
      {
       "t": "sub",
-      "v": "Neukunden · bis 20.000 € · Aktivierung in der App · Aktion bis 01.02.2027 · danach 2,50 %"
+      "v": "Neukunden · bis 20.000 € · Aktivierung in der App · Aktion bis 01.02.2027 · danach 2,75 %"
      }
     ],
     [
@@ -898,12 +898,12 @@
     ],
     [
      {
-      "t": "neutral",
-      "v": "Nicht angekündigt"
+      "t": "check",
+      "v": "✓ ab Januar 2027"
      },
      {
       "t": "sub",
-      "v": "nur Infoseite ohne Angebotszusage"
+      "v": "Standarddepot mit Vanguard-ETFs · bis 31.12.2029 0 € Depot und keine ETF-Kosten (TER), zzgl. Spread · ab 2030 0,15 % p.a. · Sparplan ab 10 € · weitere Varianten (WisdomTree, VanEck, Xtrackers) im 1. Quartal 2027"
      }
     ],
     [
@@ -1044,7 +1044,7 @@
     [
      {
       "t": "main",
-      "v": "2,50 % p.a."
+      "v": "2,75 % p.a."
      },
      {
       "t": "sub",
@@ -1054,7 +1054,7 @@
     [
      {
       "t": "main",
-      "v": "2,25 % p.a."
+      "v": "2,50 % p.a."
      },
      {
       "t": "sub",
@@ -1064,11 +1064,11 @@
     [
      {
       "t": "main",
-      "v": "2,25 % p.a."
+      "v": "2,50 % p.a."
      },
      {
       "t": "sub",
-      "v": "Zinskonto bis 100.000 € · darüber 2,00 %"
+      "v": "Zinskonto bis 100.000 € · darüber 2,25 %"
      }
     ],
     [
@@ -1992,7 +1992,7 @@
     "auslandText": "Rund 30 Börsen wählbar für 2 € je Order",
     "telefon": 0,
     "zins": 2,
-    "zinsText": "2,50 % p.a. auf nicht investiertes Guthaben (Neukunden bis 01.02.2027: 5 % bis 20.000 €)",
+    "zinsText": "2,75 % p.a. auf nicht investiertes Guthaben (Neukunden bis 01.02.2027: 5 % bis 20.000 €)",
     "minus": "Kein Telefonservice",
     "typ": "neo",
     "steuer": true,
@@ -2015,7 +2015,7 @@
     "auslandText": "40+ Handelsplätze, auch international",
     "telefon": 0,
     "zins": 1,
-    "zinsText": "Zinskonto mit 2,25 % p.a. (ab 5.000 € Einlage)",
+    "zinsText": "Zinskonto mit 2,50 % p.a. (ab 5.000 € Einlage)",
     "minus": "0-€-Sparplan nur bei Partner-ETFs",
     "typ": "neo",
     "steuer": true,
@@ -2038,7 +2038,7 @@
     "auslandText": "Rund 30 Handelsplätze, auch international, Währungskonten",
     "telefon": 0,
     "zins": 2,
-    "zinsText": "Zinskonto mit 2,25 % p.a. bis 100.000 €",
+    "zinsText": "Zinskonto mit 2,50 % p.a. bis 100.000 €",
     "minus": "Andere deutsche Börsen ab 4 € zzgl. Fremdspesen",
     "typ": "neo",
     "steuer": true,
