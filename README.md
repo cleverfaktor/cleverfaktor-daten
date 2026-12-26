@@ -65,7 +65,9 @@ die kommen im Browser von TradingView. Etwa einmal im Quartal prüfen (Umbenennu
   `NYSE:…`). Mindestens eines von `e` und `h` muss vorhanden sein. Ohne `e` fehlt die Aktie im Vergleich.
 - Optional `g` („Womit verdient das Unternehmen Geld?“) und `a` („Wovon hängt das Geschäft ab?“), immer beide zusammen,
   zeitlos und ohne Zahlen. Optional `s`: zusätzliche Suchwörter.
-- Optional `p: 0`: TradingView hat noch keinen Profiltext, die Kachel „Unternehmensprofil“ wird ausgeblendet. Entfernen, sobald es einen gibt.
+- `b` (Branche) und `l` (Sitz) auf Deutsch, bei jeder Aktie: erscheinen im Unternehmensprofil. Grundlage ist die freie FinanceDatabase
+  (MIT-Lizenz), übersetzt und von Hand korrigiert. Fehlt eines, wird nur dieses Feld ausgeblendet.
+- `p: 0` wird seit Snippet-Version 1.6 nicht mehr benötigt (früher: TradingView-Profil ausblenden).
 - Reihenfolge = Rang in der Suche; die ersten 8 stehen als Knöpfe auf der Seite.
 - Die Website lehnt die Datei ab, wenn sie weniger als 100 Aktien enthält oder einem Eintrag Name, ISIN oder Kürzel fehlt.
 
