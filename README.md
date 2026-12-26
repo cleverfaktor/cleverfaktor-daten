@@ -56,6 +56,18 @@ Daten des Dividendenkalenders CleverDividende (https://cleverfaktor.de/dividende
 - CleverDividende zeigt die Tabelle unter „Hilfe & FAQ“. Der `qst`-Wert je Aktie muss zum `satz` ihres Landes passen (Ausnahmen wie Australien „fully franked“ stehen im `hinweis`).
 - Wird von der Quartalsprüfung kontrolliert; die Actions ändern sie nicht.
 
+## aktien.json
+
+Aktienliste des Aktien-Checks (WPCode-Snippet „CleverFaktor – Aktien-Check“). Nur Stammdaten, keine Kurse –
+die kommen im Browser von TradingView. Etwa einmal im Quartal prüfen (Umbenennungen, Delistings, neue Werte).
+
+- `aktien`: je Aktie `n` (Name), `i` (ISIN), `e` (Kürzel für den Euro-Kurs, `GETTEX:…`), `h` (`XETR:…`, `NASDAQ:…` oder
+  `NYSE:…`). Mindestens eines von `e` und `h` muss vorhanden sein. Ohne `e` fehlt die Aktie im Vergleich.
+- Optional `g` („Womit verdient das Unternehmen Geld?“) und `a` („Wovon hängt das Geschäft ab?“), immer beide zusammen,
+  zeitlos und ohne Zahlen. Optional `s`: zusätzliche Suchwörter.
+- Reihenfolge = Rang in der Suche; die ersten 8 stehen als Knöpfe auf der Seite.
+- Die Website lehnt die Datei ab, wenn sie weniger als 100 Aktien enthält oder einem Eintrag Name, ISIN oder Kürzel fehlt.
+
 ## amex.json
 
 Inhalte des Amex-Kreditkarten-Vergleichs. Monatlich am 5. automatisch geprüft.
