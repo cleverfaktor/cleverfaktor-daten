@@ -44,7 +44,7 @@ for i in range(18):
 svg=f'<svg viewBox="0 0 1080 900" style="position:absolute;left:0;top:585px;width:1080px"><defs><filter id="b" filterUnits="userSpaceOnUse" x="-100" y="-100" width="1300" height="1100"><feGaussianBlur stdDeviation="20"/></filter></defs>{sk}<g opacity=".45">{c}</g>'+'<defs></defs>'+'</svg>'
 F={'w':'','g':'class=g','r':'class=r','b':'class=b'}
 ic=lambda n:(H/'icons'/f'{n}.svg').read_text()
-T=[('chart-line','Indizes & ETF'),('building-2','Aktien'),('bitcoin','Krypto')]+([('receipt-text','Quartalszahlen')] if d.get('quartal') else [])
+T=[('chart-line','Indizes & ETF'),('building-2','Aktien'),('bitcoin','Krypto')]+[('receipt-text','Quartalszahlen')]
 K=''.join(f'<div class="it{" w" if len(T)==3 and i==2 else ""}"><span>{ic(n)}</span><b>{e(t)}</b></div>' for i,(n,t) in enumerate(T))
 css='''*{box-sizing:border-box;margin:0}body{width:1080px;height:1440px;position:relative;overflow:hidden;font-family:Poppins;color:#fff;background:radial-gradient(900px 620px at 75% 10%,#0f4077,transparent 70%),radial-gradient(900px 600px at 60% 62%,GLOW,transparent 70%),linear-gradient(#050b16,#061427 70%,#040812)}
 .map{position:absolute;left:170px;top:0;width:880px;opacity:.36}.logo{position:absolute;left:22px;top:20px;width:176px}.wk{position:absolute;left:218px;top:186px;font-size:37px;font-weight:500}.wk b{font-weight:700}
