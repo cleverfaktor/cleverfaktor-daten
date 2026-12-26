@@ -80,7 +80,7 @@ def main():
                 lab=lambda k,v:k if w=='€' else f'{k} ({de(v)} {w})'
                 F.append(dict(name=x['name'],tag=x['tag'],farbe=c,werte=[['Umsatz zum Vorjahr',f"{'+' if u>=0 else '−'}{abs(u):.0f} %",G if u>=0 else R],[lab('Gewinn/Aktie',g),de(g/kurs)+' €',G if g>=z else R],[lab('Erwartet',z),de(z/kurs)+' €','#ffffff']]))
             S.append(dict(art='quartal',datei='5',t1='Quartals',t2='zahlen',sub1='für die Woche',sub2=L['woche'],firmen=F,ein=q['text'])); n=6
-        sz=t.get('satz') or 'Die wichtigsten Kurse der Woche kompakt auf einen Blick, alles in Euro.'
+        sz=t.get('satz') or 'Wer lag vorn, wer hinten, und wie nervös sind die Anleger? Wisch dich durch.'
         if len(sz)>95: sys.exit('FEHLER Satz auf dem Titelbild zu lang (hoechstens 95 Zeichen)')
         rendern('titelbild.py',dict(woche=L['woche'],trend=L['Z']['I'][0]['chg'],satz=sz,quartal=bool(q)),o/'1.jpg')
         rendern('vorlagen2.py',S,o)
