@@ -16,12 +16,12 @@ _A='''<div class=q style="top:300px">Wie viele<br>schaffst <i>du?</i></div>
 <div style="width:100%;height:100%;border-radius:50%;background:radial-gradient(#0b2238,#050c18);display:grid;place-items:center;font:400 190px/1 Anton"><span><span style="color:#ffd21a;text-shadow:0 0 40px #ffc400">?</span><span style="color:#8aa0b8">/5</span></span></div></div></div>
 <div class=fx style="top:1090px"><span>5 neue Fragen</span><span>ca. 2 Minuten</span><span>kostenlos</span></div>'''
 opts=[('A','Kauf'),('B','Halten'),('C','Verkauf'),('D','Abwarten')]
-B='''<div class=q style="top:285px;font-size:100px">Neues Wochenquiz!<br><span style="font-size:76px">Wie viele schaffst <i>du?</i></span></div>
-<div class=card style="position:absolute;left:110px;right:110px;top:540px;padding:28px 40px 30px;transform:rotate(-2deg)">
+B='''<div class=q style="top:285px;font-size:100px">Neues Wochenquiz!<br><span style="font-size:70px;line-height:1.1;display:block;margin-top:8px">Wie viele richtige Antworten<br>schaffst <i>du?</i></span></div>
+<div class=card style="position:absolute;left:110px;right:110px;top:590px;padding:24px 40px 26px;transform:rotate(-2deg)">
 <div style="display:flex;justify-content:space-between;font-size:30px;font-weight:600;color:#9fb3c8"><span>Frage 1 von 5</span><span style="color:#25dcc8">● ○ ○ ○ ○</span></div>
-<div style="margin:22px 0 26px;font:400 64px/1.1 Anton;text-transform:uppercase;filter:blur(9px)">Geheime Frage dieser Woche</div>
-'''+''.join(f'<div style="display:flex;align-items:center;gap:22px;margin-top:12px;padding:12px 24px;border-radius:20px;background:#0d2238;border:2px solid {"#22e683" if k=="B" else "#25dcc833"}"><b style="width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font:400 34px Anton;background:linear-gradient(135deg,#39a8ff,#b4f02a);color:#04101c">{k}</b><span style="height:22px;flex:1;border-radius:11px;background:#284058"></span></div>' for k,_ in opts)+'''</div>
-<div class=fx style="top:1170px"><span>5 neue Fragen</span><span>ca. 2 Minuten</span><span>kostenlos</span></div>'''
+<div style="margin:16px 0 18px;font:400 58px/1.1 Anton;text-transform:uppercase;filter:blur(9px)">Geheime Frage dieser Woche</div>
+'''+''.join(f'<div style="display:flex;align-items:center;gap:22px;margin-top:10px;padding:9px 24px;border-radius:20px;background:#0d2238;border:2px solid {"#22e683" if k=="B" else "#25dcc833"}"><b style="width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font:400 34px Anton;background:linear-gradient(135deg,#39a8ff,#b4f02a);color:#04101c">{k}</b><span style="height:22px;flex:1;border-radius:11px;background:#284058"></span></div>' for k,_ in opts)+'''</div>
+<div class=fx style="top:1172px"><span>5 neue Fragen</span><span>ca. 2 Minuten</span><span>kostenlos</span></div>'''
 with sync_playwright() as p:
     br=p.chromium.launch();g=br.new_page(viewport={'width':1080,'height':1440})
     g.set_content(f'<!doctype html><meta charset=utf-8><style>{css}</style><img class=map src="data:image/svg+xml;base64,{b("map.svg")}"><img class=logo src="data:image/png;base64,{b("logo.png")}"><h1>Wochen<i>quiz</i></h1><div class=wk>jeden Sonntag neu · Finanzwissen</div>{B}<div class=url>cleverfaktor.de/wochenquiz</div>')
