@@ -65,6 +65,7 @@ die kommen im Browser von TradingView. Etwa einmal im Quartal prüfen (Umbenennu
   `NYSE:…`). Mindestens eines von `e` und `h` muss vorhanden sein. Ohne `e` fehlt die Aktie im Vergleich.
 - Optional `g` („Womit verdient das Unternehmen Geld?“) und `a` („Wovon hängt das Geschäft ab?“), immer beide zusammen,
   zeitlos und ohne Zahlen. Optional `s`: zusätzliche Suchwörter.
+- Optional `p: 0`: TradingView hat noch keinen Profiltext, die Kachel „Unternehmensprofil“ wird ausgeblendet. Entfernen, sobald es einen gibt.
 - Reihenfolge = Rang in der Suche; die ersten 8 stehen als Knöpfe auf der Seite.
 - Die Website lehnt die Datei ab, wenn sie weniger als 100 Aktien enthält oder einem Eintrag Name, ISIN oder Kürzel fehlt.
 
