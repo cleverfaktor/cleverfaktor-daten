@@ -3,7 +3,7 @@
   wochenende.py fakten                      -> Zahlen der Woche fuer Hook, Texte und Caption anzeigen
   wochenende.py bilanz  texte.json  ordner  -> Seiten der Wochenbilanz + neue-basis.json
   wochenende.py dividenden JJJJ-MM-TT       -> Kandidaten der Woche ab diesem Montag
-  wochenende.py termine termine.json ordner -> Seiten der Boersentermine
+  wochenende.py termine termine.json ordner -> Seiten der Boersentermine (letzte Seite: Wochenquiz)
 Bricht mit Fehler ab, wenn Daten fehlen, veraltet oder unplausibel sind."""
 import sys,json,re,html,subprocess,pathlib,datetime as dt
 from zoneinfo import ZoneInfo
@@ -111,5 +111,6 @@ def main():
                     z.append([f'{KT[d.weekday()]} {d:%d.%m.}',x['name'],de(eur+1e-9)+' €','' if w=='€' else de(x['betrag']+1e-9)+' '+w])
                 if z: teile.append([ti,un,z])
             rendern('vorlagen2.py',[dict(art='liste',datei='3',t1='Dividenden',t2='termine',sub1='für die Woche',sub2=wo,stand='Beträge je Aktie vor Steuern',fuss='Euro-Werte gerundet, nach aktuellem Wechselkurs',teile=teile)],o); n=3
+        n+=1; rendern('wochenquiz.py',{},o/f'{n}.jpg')
         print('OK',n,'Seiten, Woche',wo)
 main()
