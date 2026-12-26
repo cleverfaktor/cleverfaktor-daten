@@ -71,6 +71,24 @@ die kommen im Browser von TradingView. Etwa einmal im Quartal prüfen (Umbenennu
 - Reihenfolge = Rang in der Suche; die ersten 8 stehen als Knöpfe auf der Seite.
 - Die Website lehnt die Datei ab, wenn sie weniger als 100 Aktien enthält oder einem Eintrag Name, ISIN oder Kürzel fehlt.
 
+## quiz-fragen.json und quiz-rueckblick.json
+
+Fragen des Wochenquiz (https://cleverfaktor.de/wochenquiz/, WPCode-Snippet „CleverFaktor – Wochenquiz“).
+Jeden Sonntag um 0 Uhr beginnt eine neue Runde, die Website berechnet sie aus dem Datum.
+
+- `start`: Sonntag der ersten Runde (Runde 0). **Nie ändern**, sonst verschieben sich alle Runden.
+- Runde n besteht aus: Frage zur Woche, `mittel[2n]`, `mittel[2n+1]`, `knifflig[n]`, `schaetz[n]`. Deshalb
+  neue Fragen **nur hinten anhängen**, bestehende nie umsortieren oder löschen (Texte korrigieren ist erlaubt).
+  Ist der Vorrat zu Ende, beginnt er von vorn.
+- `ueben`: nur für „Weiter üben“ (hier ist die Reihenfolge egal) und als Ersatz, wenn die Frage zur Woche fehlt.
+- Auswahlfrage: `id`, `k` (Kategorie), `f` (Frage), `a` (2–4 Antworten), `r` (Index der richtigen, ab 0),
+  `e` (Erklärung), `t` und `l` (Text und Adresse des Links, nur eigene Seiten wie `/etf/`), `p: 1` = jährlich prüfen.
+- Schätzfrage: `wert`, `min`, `max`, `schritt`, `start` (Startwert des Reglers), `einheit`, `rund` (1 = „rund“ anzeigen),
+  optional `teile` (zwei Anteile für den Balken, Summe = `wert`). Richtig ist alles bis 10 % Abweichung.
+- `quiz-rueckblick.json`: `runden` mit dem Sonntag (JJJJ-MM-TT) als Schlüssel und je einer Auswahlfrage ohne `id`.
+  Es bleiben höchstens die 8 neuesten.
+- Prüfen: `python3 tools/quiz_pruefen.py`.
+
 ## amex.json
 
 Inhalte des Amex-Kreditkarten-Vergleichs. Monatlich am 5. automatisch geprüft.
