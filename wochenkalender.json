@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated": "2026-12-25T06:55:00+01:00",
-  "week_start": "2026-12-21",
-  "week_end": "2026-12-25",
+  "updated": "2026-12-26T02:35:00+01:00",
+  "week_start": "2026-12-28",
+  "week_end": "2027-01-01",
   "rates": [
     {
       "id": "ecb",
@@ -34,132 +34,100 @@
   ],
   "events": [
     {
-      "date": "2026-12-21",
+      "date": "2026-12-28",
+      "time": "00:50",
+      "type": "konjunktur",
+      "region": "JP",
+      "title": "Japan: Industrieproduktion November (vorläufig)",
+      "source": "https://www.ariva.de/news/wochenvorschau-termine-bis-4-januar-2027-12248977"
+    },
+    {
+      "date": "2026-12-28",
+      "time": "16:30",
+      "type": "konjunktur",
+      "region": "US",
+      "title": "Dallas Fed: Industrieindex Dezember",
+      "source": "https://www.ariva.de/news/wochenvorschau-termine-bis-4-januar-2027-12248977"
+    },
+    {
+      "date": "2026-12-29",
+      "time": "15:00",
+      "type": "konjunktur",
+      "region": "US",
+      "title": "US-Hauspreisindex FHFA Oktober",
+      "source": "https://www.ariva.de/news/wochenvorschau-termine-bis-4-januar-2027-12248977"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "10:00",
+      "type": "konjunktur",
+      "region": "EU",
+      "title": "Eurozone: Geldmenge M3 November",
+      "source": "https://www.ariva.de/news/wochenvorschau-termine-bis-4-januar-2027-12248977"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "14:00",
+      "type": "boerse",
+      "region": "DE",
+      "title": "Xetra und Frankfurt: Handel nur bis 14 Uhr",
+      "source": "https://live.deutsche-boerse.com/handeln/handelszeiten-und-kalender"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "15:45",
+      "type": "konjunktur",
+      "region": "US",
+      "title": "Chicago-Einkaufsmanagerindex Dezember",
+      "source": "https://www.ariva.de/news/wochenvorschau-termine-bis-4-januar-2027-12248977"
+    },
+    {
+      "date": "2026-12-30",
+      "time": "20:00",
+      "type": "notenbank",
+      "region": "US",
+      "title": "Fed: Protokoll der Sitzung vom 8./9. Dezember",
+      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "02:30",
+      "type": "konjunktur",
+      "region": "CN",
+      "title": "China: Einkaufsmanagerindizes Dezember",
+      "source": "https://www.ariva.de/news/wochenvorschau-termine-bis-4-januar-2027-12248977"
+    },
+    {
+      "date": "2026-12-31",
       "time": "",
       "type": "boerse",
       "region": "DE",
-      "title": "MDAX-Änderung: Befesa rein, Süss Microtec raus",
-      "source": "https://stoxx.com/stoxx-announces-scheduled-adjustments-to-dax-blue-chip-indices-dec-3-2026/"
+      "title": "Silvester: Xetra und Frankfurt geschlossen",
+      "source": "https://live.deutsche-boerse.com/handeln/handelszeiten-und-kalender"
     },
     {
-      "date": "2026-12-21",
-      "time": "",
-      "type": "boerse",
-      "region": "US",
-      "title": "S&P 500: Cheniere und Roivant neu im Index",
-      "source": "https://www.stocktitan.net/articles/sp-500-rebalance-december-2026-stocks-added-removed"
-    },
-    {
-      "date": "2026-12-21",
-      "time": "16:00",
-      "type": "konjunktur",
-      "region": "EU",
-      "title": "Verbrauchervertrauen Eurozone Dezember (vorläufig)",
-      "source": "https://www.ariva.de/news/wochenvorschau-termine-bis-31-dezember-2026-12245719"
-    },
-    {
-      "date": "2026-12-22",
-      "time": "06:00",
-      "type": "konjunktur",
-      "region": "EU",
-      "title": "Pkw-Neuzulassungen in der EU im November (ACEA)",
-      "source": "https://www.ariva.de/news/wochenvorschau-termine-bis-31-dezember-2026-12245719"
-    },
-    {
-      "date": "2026-12-22",
-      "time": "08:00",
-      "type": "konjunktur",
-      "region": "UK",
-      "title": "BIP Großbritannien 3. Quartal (2. Meldung)",
-      "source": "https://www.ariva.de/news/wochenvorschau-termine-bis-31-dezember-2026-12245719"
-    },
-    {
-      "date": "2026-12-22",
-      "time": "16:00",
-      "type": "konjunktur",
-      "region": "US",
-      "title": "US-Verbrauchervertrauen Dezember (Conf. Board)",
-      "source": "https://www.ariva.de/news/wochenvorschau-termine-bis-31-dezember-2026-12245719"
-    },
-    {
-      "date": "2026-12-23",
-      "time": "14:30",
-      "type": "inflation",
-      "region": "US",
-      "title": "US-Inflationsmaß PCE November",
-      "source": "https://www.bea.gov/news/schedule"
-    },
-    {
-      "date": "2026-12-23",
-      "time": "14:30",
-      "type": "konjunktur",
-      "region": "US",
-      "title": "US-BIP 3. Quartal (3. Schätzung)",
-      "source": "https://www.bea.gov/news/schedule"
-    },
-    {
-      "date": "2026-12-23",
-      "time": "14:30",
-      "type": "konjunktur",
-      "region": "US",
-      "title": "US-Aufträge für langlebige Güter November",
-      "source": "https://www.ariva.de/news/wochenvorschau-termine-bis-31-dezember-2026-12245719"
-    },
-    {
-      "date": "2026-12-23",
+      "date": "2026-12-31",
       "time": "14:30",
       "type": "arbeitsmarkt",
       "region": "US",
       "title": "US-Erstanträge auf Arbeitslosenhilfe",
-      "source": "https://kelo.com/2026/12/23/us-weekly-jobless-claims-unchanged-at-historically-low-levels/"
+      "source": "https://www.ariva.de/news/wochenvorschau-termine-bis-4-januar-2027-12248977"
     },
     {
-      "date": "2026-12-23",
-      "time": "16:00",
-      "type": "konjunktur",
-      "region": "US",
-      "title": "US-Verkäufe neuer Häuser November",
-      "source": "https://www.ariva.de/news/wochenvorschau-termine-bis-31-dezember-2026-12245719"
-    },
-    {
-      "date": "2026-12-24",
+      "date": "2027-01-01",
       "time": "",
       "type": "boerse",
       "region": "DE",
-      "title": "Heiligabend: Xetra und Frankfurt geschlossen",
+      "title": "Neujahr: Xetra und Frankfurt geschlossen",
       "source": "https://live.deutsche-boerse.com/handeln/handelszeiten-und-kalender"
     },
     {
-      "date": "2026-12-24",
-      "time": "19:00",
-      "type": "boerse",
-      "region": "US",
-      "title": "US-Börsen schließen früher (19 Uhr)",
-      "source": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "",
-      "type": "boerse",
-      "region": "DE",
-      "title": "Weihnachten: Xetra und Frankfurt geschlossen",
-      "source": "https://live.deutsche-boerse.com/handeln/handelszeiten-und-kalender"
-    },
-    {
-      "date": "2026-12-25",
+      "date": "2027-01-01",
       "time": "",
       "type": "boerse",
       "region": "US",
-      "title": "Weihnachten: US-Börsen geschlossen",
+      "title": "Neujahr: US-Börsen geschlossen",
       "source": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/"
-    },
-    {
-      "date": "2026-12-25",
-      "time": "09:00",
-      "type": "krypto",
-      "region": "",
-      "title": "Quartalsverfall der Bitcoin-Optionen (Deribit)",
-      "source": "https://blockchainreporter.net/crypto-events-calendar-december-2026/"
     }
   ],
   "earnings": []
