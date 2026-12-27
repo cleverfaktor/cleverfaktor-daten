@@ -103,7 +103,7 @@ def main():
         rendern('render.py',dict(B,typ='termine1',top=t['top']),o/'1.jpg'); rendern('render.py',dict(B,typ='termine2',tage=t['tage']),o/'2.jpg'); n=2
         if t.get('dividenden'):
             teile=[]
-            for ti,un,k in (('Zahltag','Das Geld kommt aufs Konto','zahltag'),('Ex-Tag','Ab hier ohne Anspruch auf die Dividende','ex')):
+            for ti,un,k in (('Zahltag','Das Geld kommt aufs Konto','zahltag'),('Ex-Tag','Dividende nur für Aktien, die vorher gekauft wurden','ex')):
                 z=[]
                 for x in sorted(t['dividenden'].get(k,[]),key=lambda x:x['datum']):
                     d=dt.date.fromisoformat(x['datum']); assert mo<=d<=mo+dt.timedelta(days=4),x
