@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "stand": "2026-12-12",
+  "stand": "2026-12-28",
   "rows": [
     {
       "id": "praemie",
@@ -8,7 +8,7 @@
       "highlight": true,
       "cells": [
         [{ "t": "no", "v": "Aktuell keine Prämie" }],
-        [{ "t": "offer", "v": "200 €" }, { "t": "sub", "v": "Eröffnung bis 15.12.2026; 2 Monate je 1.000 € Geldeingang" }],
+        [{ "t": "no", "v": "Aktuell keine Prämie" }],
         [{ "t": "offer", "v": "200 €" }, { "t": "sub", "v": "Antrag bis 31.01.2027; 3 Monate je 1.500 € Geldeingang von einer anderen Bank" }],
         [{ "t": "offer", "v": "250 €" }, { "t": "sub", "v": "Antrag bis 14.02.2027; 5 Zahlungen ab 25 € in den ersten 3 Monaten" }],
         [{ "t": "no", "v": "Aktuell keine Prämie" }]
@@ -52,7 +52,7 @@
       "label": "Kreditkarte",
       "cells": [
         [{ "t": "main", "v": "Visa: 2,49 € pro Monat" }, { "t": "sub", "v": "optional" }],
-        [{ "t": "no", "v": "Nicht zum Girokonto erhältlich" }],
+        [{ "t": "main", "v": "Visa: 1,99 € pro Monat" }, { "t": "sub", "v": "erst ab 7 Monaten Kontolaufzeit; Bonität vorausgesetzt" }],
         [{ "t": "best", "v": "Visa: 0 €" }, { "t": "sub", "v": "Bonität vorausgesetzt" }],
         [{ "t": "main", "v": "Visa: 1,90 € pro Monat" }, { "t": "sub", "v": "für Neukunden in der Aktion 3 Jahre 0 €; Bonität vorausgesetzt" }],
         [{ "t": "no", "v": "Nicht im Standard-Konto" }]
