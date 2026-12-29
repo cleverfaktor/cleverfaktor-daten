@@ -1,0 +1,56 @@
+{
+  "id": "2026-12-29-markt-kompakt",
+  "typ": "markt-kompakt",
+  "erstellt": "2026-12-29T03:05:00+01:00",
+  "bezug_von": "2026-12-28",
+  "bezug_bis": "2026-12-28",
+  "titel": "Dax mit sechstem Gewinntag, Chip-Exportgesetz belastet Halbleiter, Erdgas bricht ein",
+  "lead": "Nach der Weihnachtspause setzte der Dax seine Gewinnserie fort und schloss auf dem höchsten Stand seit Mitte November. An der Wall Street ging es dagegen leicht abwärts, Chipwerte standen wegen eines neuen US-Gesetzes zu Exporten nach China im Fokus.",
+  "beschreibung": "Markt kompakt: Dax mit sechstem Gewinntag in Folge, US-Börsen leicht im Minus, Chip-Exportgesetz tritt in Kraft, Erdgas deutlich billiger.",
+  "themen": [
+    {
+      "titel": "Dax: Sechster Gewinntag in Folge nach der Weihnachtspause",
+      "absaetze": [
+        "Am ersten Handelstag nach Weihnachten legte der Dax laut ad-hoc-news um 0,57 Prozent auf 26.454,58 Punkte zu, verglichen mit dem Schluss vom 23. Dezember. Xetra war vom 24. bis 26. Dezember geschlossen. Für den Leitindex war es der sechste Gewinntag in Folge, im späten Handel erreichte er das höchste Niveau seit Mitte November.",
+        "Zum Handelsbeginn hatten Berichte über einen US-Angriff auf Ziele in Kuba sowie Sorgen vor strengeren Exportregeln für Halbleiter belastet. Im Tagesverlauf reagierten die Märkte auf die politischen Meldungen insgesamt jedoch zurückhaltend."
+      ]
+    },
+    {
+      "titel": "Chip-Exportgesetz: Inkrafttreten ohne Unterschrift, China kündigt Gegenmaßnahmen an",
+      "absaetze": [
+        "Wie am Sonntag bekannt wurde, tritt das vom US-Kongress beschlossene Gesetz zur strengeren Kontrolle von KI-Chip-Exporten nach China in Kraft, ohne dass Präsident Trump es unterzeichnet oder ein Veto eingelegt hat. Laut finanzen.ch soll es ab 2027 gelten. China kündigte Gegenmaßnahmen an, signalisierte aber zugleich Zustimmung zu einer Verlängerung des Handelsfriedens mit den USA, was den Verkaufsdruck dämpfte.",
+        "In Asien gerieten Chipwerte unter Druck, auch Nvidia, Infineon und ASML notierten im europäischen Vormittagshandel schwächer. Nvidia schloss in New York letztlich nahezu unverändert. Die Börsen in Asien gaben insgesamt nach, der Hongkonger Hang Seng verlor laut finanzen.ch rund 1,5 Prozent."
+      ]
+    },
+    {
+      "titel": "Wall Street: Leichte Abgaben, Tesla schwächster Wert der Magnificent 7",
+      "absaetze": [
+        "In New York schlossen der S&P 500 und der Nasdaq 100 leicht im Minus. Unter den Magnificent 7 gab Tesla am deutlichsten nach, auch Meta, Alphabet, Microsoft und Apple lagen etwas tiefer. Amazon und Nvidia hielten sich knapp im Plus.",
+        "Der MSCI World ETF legte in Euro gerechnet zu, auch weil der Euro gegenüber dem Dollar etwas nachgab. Das Angstbarometer VIX stieg leicht an, blieb aber auf einem vergleichsweise niedrigen Niveau. Die Rendite zehnjähriger US-Staatsanleihen hielt sich knapp über der Marke von 5 Prozent."
+      ]
+    },
+    {
+      "titel": "Rohstoffe und Krypto: Erdgas deutlich billiger, Bitcoin leicht fester",
+      "absaetze": [
+        "Der mit Abstand größte Ausschlag kam vom US-Erdgas, das kräftig an Wert verlor und der schwächste Wert in den CleverFaktor-Marktdaten war. Brent-Öl trat dagegen nahezu auf der Stelle. Gold gab leicht nach, während Platin und Palladium zulegten.",
+        "Am Kryptomarkt ging es ruhig zu: Bitcoin, Ether und Solana verbuchten leichte Gewinne, größere Impulse blieben in der Feiertagswoche aus."
+      ]
+    }
+  ],
+  "eingeordnet": [
+    "Die Gewinnserie im Dax zeigt eine robuste Stimmung zum Jahresende. In den Tagen zwischen den Feiertagen sind die Umsätze allerdings oft dünn, sodass einzelne Bewegungen weniger Aussagekraft haben können als in normalen Handelswochen.",
+    "Das Chip-Exportgesetz dürfte Halbleiterwerte noch länger beschäftigen, zumal China Gegenmaßnahmen angekündigt hat. Wie stark sich das auf Umsätze und Gewinne der betroffenen Unternehmen auswirkt, ist bisher offen. Eine Anlageempfehlung ist das nicht."
+  ],
+  "ausblick": [
+    {"datum": "2026-12-29", "text": "US-Hauspreisindex FHFA für Oktober, 15 Uhr"},
+    {"datum": "2026-12-30", "text": "Xetra und Frankfurt: verkürzter Handel bis 14 Uhr; Eurozone: Geldmenge M3 für November, 10 Uhr"},
+    {"datum": "2026-12-30", "text": "Fed: Protokoll der Zinssitzung vom 8./9. Dezember, 20 Uhr"},
+    {"datum": "2026-12-31", "text": "Silvester: Xetra geschlossen; US-Erstanträge auf Arbeitslosenhilfe, 14:30 Uhr"},
+    {"datum": "2027-01-01", "text": "Neujahr: Xetra und US-Börsen geschlossen"}
+  ],
+  "quellen": [
+    {"name": "ad-hoc-news (Dax-Schluss)", "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-montag-0-57-prozent-hoeher-bei-26-454-58-punkten/70706903"},
+    {"name": "finanzen.ch (Börse aktuell)", "url": "https://www.finanzen.ch/nachrichten/aktien/boerse-aktuell-28-12-2026-1036852162"},
+    {"name": "US-Notenbank Fed (Zinsentscheid Dezember)", "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"}
+  ]
+}
