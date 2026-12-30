@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-30-markt-kompakt",
+  "typ": "markt-kompakt",
+  "erstellt": "2026-12-30T03:02:00+01:00",
+  "bezug_von": "2026-12-29",
+  "bezug_bis": "2026-12-29",
+  "titel": "Wall Street erneut leichter, Ölpreise geben nach, Bitcoin und Ether schwächer",
+  "lead": "Am vorletzten US-Handelstag vor Neujahr gaben S&P 500 und Nasdaq 100 erneut leicht nach, Technologiewerte wie Alphabet und Nvidia lagen im Minus. Rohöl verbilligte sich spürbar, und am Kryptomarkt überwogen die Verluste.",
+  "beschreibung": "Markt kompakt: US-Indizes erneut leicht im Minus, Alphabet und Nvidia schwächer, Öl billiger, Platin fester, Bitcoin und Ether mit Abgaben.",
+  "themen": [
+    {
+      "titel": "Wall Street: Zweiter leichter Rückgang in Folge, Technologiewerte uneinheitlich",
+      "absaetze": [
+        "In New York schlossen der S&P 500 und der Nasdaq 100 laut den CleverFaktor-Marktdaten am Dienstag erneut leicht im Minus, nachdem beide Indizes schon am Montag etwas nachgegeben hatten. Der technologielastige Nasdaq 100 verlor dabei etwas mehr als der breite Markt.",
+        "Unter den Magnificent 7 war Alphabet der schwächste Wert, auch Nvidia und Meta lagen im Minus. Amazon und Apple legten dagegen leicht zu, Microsoft und Tesla traten nahezu auf der Stelle. Der MSCI World ETF schloss in Euro gerechnet leicht im Plus, was auch mit dem gleichzeitig schwächeren Euro zusammenhängen dürfte. Das Angstbarometer VIX stieg etwas an, blieb aber auf einem vergleichsweise niedrigen Niveau."
+      ]
+    },
+    {
+      "titel": "Rohstoffe: Ölpreise deutlich schwächer, Platin gefragt",
+      "absaetze": [
+        "Am Ölmarkt ging es spürbar abwärts: Sowohl die Nordseesorte Brent als auch die US-Sorte WTI verbilligten sich deutlich, Brent notierte zuletzt unter 90 Dollar je Barrel. Nach dem Einbruch zum Wochenstart erholte sich US-Erdgas dagegen leicht.",
+        "Bei den Edelmetallen zeigte sich ein gemischtes Bild. Gold und Silber gaben nach, während Platin kräftig zulegte und damit der stärkste Wert in den CleverFaktor-Marktdaten war. Palladium blieb nahezu unverändert."
+      ]
+    },
+    {
+      "titel": "Devisen, Anleihen und Krypto: Dollar fester, Bitcoin und Ether im Minus",
+      "absaetze": [
+        "Der Euro gab gegenüber dem US-Dollar nach und blieb knapp oberhalb der Marke von 1,06 Dollar. Die Rendite zehnjähriger US-Staatsanleihen zog leicht an und lag weiter etwas über 5 Prozent.",
+        "Am Kryptomarkt überwogen die Abgaben: Bitcoin und Ether verloren innerhalb von 24 Stunden jeweils merklich, Ether war der schwächste Wert in den CleverFaktor-Marktdaten. Solana hielt sich mit kleineren Verlusten etwas besser. Größere Impulse blieben in der Woche zwischen den Feiertagen aus."
+      ]
+    }
+  ],
+  "eingeordnet": [
+    "Zwei leichte Verlusttage in Folge an der Wall Street sind nach einem starken Jahr noch kein deutliches Signal. Zwischen den Feiertagen sind die Umsätze oft gering, sodass einzelne Bewegungen weniger Aussagekraft haben können als in normalen Handelswochen. Gewinnmitnahmen zum Jahresende sind in solchen Phasen nicht ungewöhnlich.",
+    "Mit Spannung dürfte am Mittwochabend das Protokoll der jüngsten Fed-Sitzung erwartet werden, weil es Hinweise auf den weiteren Zinskurs liefern kann. Eine Anlageempfehlung ist das nicht."
+  ],
+  "ausblick": [
+    {"datum": "2026-12-30", "text": "Xetra und Frankfurt: verkürzter Handel bis 14 Uhr; Eurozone: Geldmenge M3 für November, 10 Uhr"},
+    {"datum": "2026-12-30", "text": "USA: Chicago-Einkaufsmanagerindex Dezember, 15:45 Uhr; Fed-Protokoll der Sitzung vom 8./9. Dezember, 20 Uhr"},
+    {"datum": "2026-12-31", "text": "Silvester: Xetra geschlossen; China: Einkaufsmanagerindizes Dezember; US-Erstanträge auf Arbeitslosenhilfe, 14:30 Uhr"},
+    {"datum": "2027-01-01", "text": "Neujahr: Xetra und US-Börsen geschlossen"}
+  ],
+  "quellen": [
+    {"name": "CleverFaktor Marktdaten", "url": "https://cleverfaktor.de/wp-json/cleverfaktor/v1/marktdaten"},
+    {"name": "ARIVA (Wochenvorschau Termine)", "url": "https://www.ariva.de/news/wochenvorschau-termine-bis-4-januar-2027-12248977"},
+    {"name": "US-Notenbank Fed (Kalender Dezember)", "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"},
+    {"name": "Deutsche Börse (Handelszeiten)", "url": "https://live.deutsche-boerse.com/handeln/handelszeiten-und-kalender"},
+    {"name": "NYSE (Feiertagskalender)", "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/"}
+  ]
+}
