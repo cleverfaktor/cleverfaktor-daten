@@ -1,0 +1,58 @@
+{
+  "id": "2026-12-31-markt-kompakt",
+  "typ": "markt-kompakt",
+  "erstellt": "2026-12-31T02:53:00+01:00",
+  "bezug_von": "2026-12-30",
+  "bezug_bis": "2026-12-30",
+  "titel": "Wall Street mit dritter Verlustsitzung, Öl deutlich billiger, Bitcoin und Ether erholt",
+  "lead": "Am Tag der Veröffentlichung des Fed-Protokolls gaben S&P 500 und Nasdaq 100 zum dritten Mal in Folge nach, Nvidia und Meta verloren deutlich. Rohöl und Edelmetalle verbilligten sich, während Bitcoin und Ether kräftig zulegten.",
+  "beschreibung": "Markt kompakt: US-Indizes erneut im Minus, Nvidia und Meta schwach, Öl und Silber billiger, Bitcoin und Ether mit kräftigem Plus.",
+  "themen": [
+    {
+      "titel": "Wall Street: Dritter Verlusttag in Folge, Chipwerte unter Druck",
+      "absaetze": [
+        "In New York schlossen der S&P 500 und der Nasdaq 100 laut den CleverFaktor-Marktdaten am Mittwoch erneut im Minus und damit zum dritten Mal in Folge. Anders als an den beiden Vortagen fielen die Abgaben diesmal etwas deutlicher aus, wobei der breite S&P 500 sogar etwas mehr verlor als der technologielastige Nasdaq 100. Das Angstbarometer VIX zog spürbar an, blieb aber unter der Marke von 20 Punkten.",
+        "Unter den Magnificent 7 waren Nvidia und Meta die schwächsten Werte, auch Alphabet, Apple und Amazon gaben nach. Tesla und Microsoft hielten dagegen und schlossen im Plus. Der MSCI World ETF legte in Euro gerechnet zu, was auch mit dem erneut schwächeren Euro zusammenhängen dürfte. Am Abend veröffentlichte die US-Notenbank das Protokoll ihrer Sitzung vom 8. und 9. Dezember, in der sie den Leitzins einstimmig auf eine Spanne von 4,00 bis 4,25 Prozent angehoben hatte."
+      ]
+    },
+    {
+      "titel": "Frankfurt: Verkürzter letzter Handelstag des Jahres",
+      "absaetze": [
+        "Für den deutschen Aktienmarkt war der Mittwoch der letzte Handelstag 2026. Auf Xetra und an der Frankfurter Börse wurde nur bis 14 Uhr gehandelt, an Silvester und Neujahr bleiben beide geschlossen. Der Handel auf Xetra beginnt wieder am Montag, 4. Januar 2027."
+      ]
+    },
+    {
+      "titel": "Rohstoffe: Öl und Edelmetalle schwächer",
+      "absaetze": [
+        "Am Ölmarkt setzte sich der Rückgang fort: Die Nordseesorte Brent verbilligte sich deutlich und blieb klar unter 90 Dollar je Barrel, auch die US-Sorte WTI gab nach. US-Erdgas legte dagegen leicht zu.",
+        "Bei den Edelmetallen ging es durchweg abwärts. Gold gab merklich nach, Silber und Palladium verloren noch deutlicher. Palladium war damit der schwächste Wert in den CleverFaktor-Marktdaten. Auch Platin, am Vortag noch stark gefragt, schloss im Minus."
+      ]
+    },
+    {
+      "titel": "Krypto und Devisen: Ether und Bitcoin mit kräftiger Erholung",
+      "absaetze": [
+        "Nach den Abgaben vom Vortag drehte der Kryptomarkt deutlich ins Plus. Ether war innerhalb von 24 Stunden der stärkste Wert in den CleverFaktor-Marktdaten, Bitcoin stieg wieder über die Marke von 50.000 Dollar. Solana legte ebenfalls zu, blieb aber hinter den beiden größten Kryptowährungen zurück.",
+        "Der Euro gab gegenüber dem US-Dollar erneut nach und rutschte knapp unter 1,06 Dollar. Die Rendite zehnjähriger US-Staatsanleihen bewegte sich kaum und lag weiter leicht über 5 Prozent."
+      ]
+    }
+  ],
+  "eingeordnet": [
+    "Drei Verlusttage in Folge zum Jahresende sind an der Wall Street kein ungewöhnliches Bild, zumal die Umsätze zwischen den Feiertagen meist gering sind. Einzelne Bewegungen können in dieser Phase stärker ausfallen, ohne dass sich daraus eine neue Richtung ableiten lässt.",
+    "Für den Jahresstart dürfte vor allem der Zinskurs der Fed im Mittelpunkt stehen. Laut Marktberichten vom 28. Dezember rechneten Terminmärkte mit hoher Wahrscheinlichkeit mit einer weiteren Zinserhöhung im Januar. Das Protokoll kann Hinweise liefern, wie geschlossen die Notenbank diesen Kurs trägt. Eine Anlageempfehlung ist das nicht."
+  ],
+  "ausblick": [
+    {"datum": "2026-12-31", "text": "Silvester: Xetra und Frankfurt geschlossen; US-Börsen mit regulärem Handel; China: Einkaufsmanagerindizes Dezember; US-Erstanträge auf Arbeitslosenhilfe, 14:30 Uhr"},
+    {"datum": "2027-01-01", "text": "Neujahr: Xetra, Frankfurt und US-Börsen geschlossen"},
+    {"datum": "2027-01-04", "text": "Xetra: erster Handelstag des neuen Jahres"},
+    {"datum": "2027-01-08", "text": "USA: Arbeitsmarktbericht Dezember, 14:30 Uhr"},
+    {"datum": "2027-01-27", "text": "Fed: Zinsentscheid nach der Sitzung vom 26./27. Januar"}
+  ],
+  "quellen": [
+    {"name": "CleverFaktor Marktdaten", "url": "https://cleverfaktor.de/wp-json/cleverfaktor/v1/marktdaten"},
+    {"name": "aktiencheck.de (Fed-Protokoll 30.12.2026)", "url": "https://aktiencheck.de/artikel/fed-protokoll-30-dezember-2026-zinserhoehung-januar-sp-500"},
+    {"name": "aktiencheck.de (Fed-Protokoll und Börsenstart 2027)", "url": "https://aktiencheck.de/artikel/fed-protokoll-drei-woerter-boersenstart-2027"},
+    {"name": "cash-online (Fed-Protokoll vor dem Jahreswechsel)", "url": "https://www.cash-online.de/a/fed-protokoll-vor-dem-jahreswechsel-was-kevin-warshs-zinskurs-fuer-2027-verraet-734312/"},
+    {"name": "ARIVA (Wochenvorschau Termine)", "url": "https://www.ariva.de/news/wochenvorschau-termine-bis-4-januar-2027-12248977"},
+    {"name": "Deutsche Börse (Handelszeiten)", "url": "https://live.deutsche-boerse.com/handeln/handelszeiten-und-kalender"}
+  ]
+}
