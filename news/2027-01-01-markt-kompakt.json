@@ -1,0 +1,58 @@
+{
+  "id": "2027-01-01-markt-kompakt",
+  "typ": "markt-kompakt",
+  "erstellt": "2027-01-01T02:52:00+01:00",
+  "bezug_von": "2026-12-31",
+  "bezug_bis": "2026-12-31",
+  "titel": "Ölpreis-Sprung zum Jahresende, Wall Street mit viertem Verlusttag in Folge",
+  "lead": "Am letzten Handelstag des Jahres verteuerte sich Rohöl nach Berichten über mögliche neue US-Angriffe auf Iran kräftig, während S&P 500 und Nasdaq 100 zum vierten Mal in Folge nachgaben. Edelmetalle und Kupfer legten deutlich zu, Bitcoin verlor.",
+  "beschreibung": "Markt kompakt zu Silvester: Ölpreis springt, US-Indizes mit viertem Minus in Folge, Kupfer nach Zollankündigung gefragt, Bitcoin schwächer.",
+  "themen": [
+    {
+      "titel": "Wall Street: Schwacher Jahresausklang nach vier Verlusttagen",
+      "absaetze": [
+        "In New York schlossen S&P 500 und Nasdaq 100 laut den CleverFaktor-Marktdaten am Donnerstag deutlich im Minus, der Dow Jones gab ebenfalls knapp ein Prozent nach. Für die großen US-Indizes war es der vierte Verlusttag in Folge. Auf das Gesamtjahr 2026 gerechnet blieb dennoch ein Plus: Laut dts lag der Dow Jones rund 3 Prozent höher, S&P 500 und Nasdaq 100 schlossen mit einem einstelligen Zuwachs. Als Belastung nannten Marktberichte den Ölpreis-Sprung und die Aussicht auf weitere Zinserhöhungen, die das am Vortag veröffentlichte Fed-Protokoll gestützt hatte. Das Angstbarometer VIX stieg, blieb aber unter 20 Punkten.",
+        "Der deutsche Aktienmarkt war an Silvester geschlossen, Xetra startet am Montag, 4. Januar 2027, ins neue Jahr. Der MSCI World ETF legte in Euro gerechnet zu, was vor allem am schwächeren Euro gelegen haben dürfte."
+      ]
+    },
+    {
+      "titel": "Einzelwerte: Kupferförderer gefragt, Fluggesellschaften unter Druck",
+      "absaetze": [
+        "US-Präsident Trump hatte am Mittwochabend Zölle auf raffiniertes Kupfer angekündigt: 15 Prozent ab Januar 2027, ab 2028 dann 30 Prozent. Der Kupferpreis zog daraufhin laut AP zeitweise um rund 10 Prozent an, die Aktie des Kupferkonzerns Freeport-McMoRan gewann mehr als 12 Prozent. Ölkonzerne wie Chevron und ExxonMobil legten leicht zu, während United Airlines und Delta deutlich nachgaben.",
+        "Unter den Magnificent 7 gaben Apple und Microsoft in Dollar gerechnet nach. In Euro umgerechnet zeigen die CleverFaktor-Marktdaten wegen des schwächeren Euro überwiegend leichte Gewinne, Tesla war dort der stärkste und Nvidia der schwächste Wert der Gruppe."
+      ]
+    },
+    {
+      "titel": "Rohstoffe und Zinsen: Öl springt, Edelmetalle fest",
+      "absaetze": [
+        "Brent verteuerte sich an Silvester kräftig und stieg wieder in Richtung 90 Dollar je Barrel, auch WTI legte deutlich zu. Auslöser waren laut Reuters und AP Berichte der New York Times, wonach die US-Regierung militärische Optionen gegen Iran beraten habe, dazu anhaltende Angriffe auf Schiffe in der Straße von Hormus. Auf Jahressicht liegt Brent laut Reuters rund 48 Prozent im Plus.",
+        "Gold legte deutlich zu, Silber und Platin noch stärker. Palladium war der stärkste Wert in den CleverFaktor-Marktdaten. Die Rendite zehnjähriger US-Staatsanleihen stieg spürbar auf rund 5,2 Prozent."
+      ]
+    },
+    {
+      "titel": "Krypto und Devisen: Bitcoin schwächer, Euro gibt nach",
+      "absaetze": [
+        "Nach der Erholung vom Vortag drehte der Kryptomarkt wieder ins Minus. Bitcoin war innerhalb von 24 Stunden der schwächste Wert in den CleverFaktor-Marktdaten, Ether und Solana gaben ebenfalls nach.",
+        "Der Euro verlor gegenüber dem US-Dollar erneut und näherte sich der Marke von 1,05 Dollar. In den USA stiegen die Erstanträge auf Arbeitslosenhilfe laut AP leicht, blieben aber nahe ihren Mehrjahrestiefs."
+      ]
+    }
+  ],
+  "eingeordnet": [
+    "Der Jahresausklang zeigt, wie stark Energiepreise und Zinserwartungen derzeit zusammenhängen: Ein höherer Ölpreis kann die Inflation stützen und damit den Spielraum der Fed für Zinserhöhungen vergrößern, was Aktien und Anleihen gleichzeitig belasten dürfte. Die Bewegungen fielen in eine Phase geringer Umsätze zwischen den Feiertagen und sind daher mit Vorsicht zu lesen.",
+    "Für den Start ins Jahr 2027 dürften die Lage am Golf, die Kupferzölle und der US-Arbeitsmarktbericht am 8. Januar im Mittelpunkt stehen. Eine Anlageempfehlung ist das nicht."
+  ],
+  "ausblick": [
+    {"datum": "2027-01-01", "text": "Neujahr: Xetra, Frankfurt und US-Börsen geschlossen; US-Zoll von 15 Prozent auf raffiniertes Kupfer tritt in Kraft"},
+    {"datum": "2027-01-04", "text": "Xetra: erster Handelstag des neuen Jahres"},
+    {"datum": "2027-01-08", "text": "USA: Arbeitsmarktbericht Dezember, 14:30 Uhr"},
+    {"datum": "2027-01-27", "text": "Fed: Zinsentscheid nach der Sitzung vom 26./27. Januar"}
+  ],
+  "quellen": [
+    {"name": "CleverFaktor Marktdaten", "url": "https://cleverfaktor.de/wp-json/cleverfaktor/v1/marktdaten"},
+    {"name": "AP via Pittsburgh Post-Gazette", "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-31-2026-EBZMASGR7TWEXHQMARFKVTYICE/"},
+    {"name": "ntg24 (Wall Street Schluss)", "url": "https://www.ntg24.de/Wall-Street-Schluss-Oelschock-und-Kupfer-Zoll-zum-Jahresausklang-31122026-MF"},
+    {"name": "klamm.de (dts)", "url": "https://www.klamm.de/news/us-boersen-legen-auch-2026-noch-zu-oelpreis-schock-zum-jahresende-21N1798747804458.html"},
+    {"name": "ms-aktuell (Ölpreis, Reuters)", "url": "https://ms-aktuell.de/welt/oelpreis-silvester-iran-31-12-2026/"},
+    {"name": "Deutsche Börse (Handelszeiten)", "url": "https://live.deutsche-boerse.com/handeln/handelszeiten-und-kalender"}
+  ]
+}
