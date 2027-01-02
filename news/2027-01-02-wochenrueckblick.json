@@ -1,0 +1,69 @@
+{
+  "id": "2027-01-02-wochenrueckblick",
+  "typ": "wochenrueckblick",
+  "erstellt": "2027-01-02T02:56:00+01:00",
+  "bezug_von": "2026-12-28",
+  "bezug_bis": "2027-01-01",
+  "titel": "Jahreswechsel-Woche: Dax mit acht Gewinntagen, Wall Street schwächer, Öl teurer",
+  "lead": "In der verkürzten Woche zwischen den Jahren stieg der Dax an allen drei Xetra-Handelstagen und beendete 2026 mit einem Plus von 8,6 Prozent. An der Wall Street gaben S&P 500 und Nasdaq 100 dagegen an allen vier Handelstagen nach, Öl verteuerte sich auf Wochensicht, und Bitcoin schloss die Woche im Minus.",
+  "beschreibung": "Wochenrückblick zum Jahreswechsel: Dax mit acht Gewinntagen und 8,6 Prozent Jahresplus, Wall Street mit vier Verlusttagen, Öl teurer, Bitcoin schwächer.",
+  "themen": [
+    {
+      "titel": "Dax: Drei Handelstage, drei Gewinne und ein solides Börsenjahr",
+      "absaetze": [
+        "Xetra war in dieser Woche nur an drei Tagen geöffnet: Montag und Dienstag regulär, am Mittwoch bis 14 Uhr. Silvester und Neujahr blieb der deutsche Handel geschlossen. Der Dax legte an allen drei Handelstagen zu und kam damit auf acht Gewinntage in Folge, fünf davon lagen bereits in der Vorwoche. Zum verkürzten Jahresschluss am Mittwoch stand er laut dpa-AFX bei 26.585,06 Punkten.",
+        "Auf das Gesamtjahr gerechnet gewann der Leitindex 8,6 Prozent, der MDax schaffte laut dpa-AFX ein Plus von 2,9 Prozent. Bis zum Rekordhoch von knapp über 27.000 Punkten aus dem November fehlten zum Schluss noch gut 400 Punkte. Stärkster Dax-Wert des Jahres war laut dts Bayer mit einem Zuwachs von rund 52 Prozent, zu den größten Verlierern zählten Rheinmetall sowie die Autowerte BMW, Mercedes-Benz und Volkswagen."
+      ]
+    },
+    {
+      "titel": "Wall Street: Vier Verlusttage zum Jahresausklang",
+      "absaetze": [
+        "Die US-Börsen waren von Montag bis Donnerstag geöffnet und an Neujahr geschlossen. S&P 500 und Nasdaq 100 gaben an allen vier Handelstagen nach. Zu Wochenbeginn fielen die Abgaben noch leicht aus, ab Mittwoch wurden sie deutlicher. Am Mittwochabend veröffentlichte die Fed das Protokoll ihrer Dezember-Sitzung, in der sie den Leitzins auf 4,00 bis 4,25 Prozent angehoben hatte. Marktberichte nannten am Donnerstag die Aussicht auf weitere Zinserhöhungen und den Ölpreis-Sprung als Belastung.",
+        "Auf das Gesamtjahr 2026 blieb trotz des schwachen Finales ein Gewinn: Der Dow Jones lag laut dts rund 3 Prozent höher, S&P 500 und Nasdaq 100 schlossen mit einem einstelligen Zuwachs. Die Rendite zehnjähriger US-Staatsanleihen stieg im Wochenverlauf von knapp über 5 auf rund 5,2 Prozent. Das Angstbarometer VIX zog auf Wochensicht deutlich an, blieb aber unter 20 Punkten, und der Fear-and-Greed-Index für den US-Aktienmarkt rutschte in den Bereich Angst."
+      ]
+    },
+    {
+      "titel": "Chips, Kupfer und die Magnificent 7",
+      "absaetze": [
+        "Zum Wochenstart sorgte ein US-Gesetz zur strengeren Kontrolle von KI-Chip-Exporten nach China für Druck auf Halbleiterwerte in Asien und Europa. Es tritt ohne Unterschrift von Präsident Trump in Kraft, China kündigte Gegenmaßnahmen an. Nvidia zählte im Wochenverlauf mehrfach zu den schwächeren Werten der Magnificent 7, am Mittwoch gehörte die Aktie gemeinsam mit Meta zu den größten Verlierern der Gruppe.",
+        "Am Mittwochabend kündigte Trump Zölle auf raffiniertes Kupfer an, zunächst 15 Prozent ab Januar 2027 und 30 Prozent ab 2028. Der Kupferpreis zog am Donnerstag laut AP zeitweise um rund 10 Prozent an, die Aktie von Freeport-McMoRan gewann mehr als 12 Prozent. Fluggesellschaften wie United Airlines und Delta gaben dagegen wegen des teureren Öls deutlich nach."
+      ]
+    },
+    {
+      "titel": "Rohstoffe: Öl mit Kehrtwende, Edelmetalle schwankungsreich",
+      "absaetze": [
+        "Der Ölmarkt erlebte eine unruhige Woche. Am Dienstag und Mittwoch verbilligte sich Brent deutlich und fiel klar unter 90 Dollar je Barrel. An Silvester folgte der Gegenschlag: Nach Berichten, wonach die US-Regierung militärische Optionen gegen Iran beraten habe, sowie anhaltenden Angriffen auf Schiffe in der Straße von Hormus stieg Brent wieder in Richtung 90 Dollar und schloss die Woche im Plus. Auf Jahressicht liegt Brent laut Reuters rund 48 Prozent höher.",
+        "Auch bei den Edelmetallen wechselte die Richtung: Nach Abgaben zur Wochenmitte legten Gold, Silber, Platin und Palladium an Silvester kräftig zu. In Euro gerechnet schloss Gold die Woche dennoch knapp im Minus. US-Erdgas brach zum Wochenstart deutlich ein und erholte sich danach nur leicht."
+      ]
+    },
+    {
+      "titel": "Krypto und Devisen: Bitcoin im Minus, Euro deutlich schwächer",
+      "absaetze": [
+        "Der Kryptomarkt pendelte hin und her. Nach einem ruhigen Wochenstart gaben Bitcoin und Ether am Dienstag nach, am Mittwoch folgte eine kräftige Erholung, bei der Bitcoin zeitweise wieder über 50.000 Dollar stieg. An Silvester ging es erneut abwärts, sodass Bitcoin die Woche im Minus beendete. Der Krypto-Fear-and-Greed-Index verharrte im Bereich extreme Angst.",
+        "Der Euro verlor gegenüber dem US-Dollar an fast jedem Handelstag und näherte sich zum Jahresende der Marke von 1,05 Dollar. Das stützte in Euro gerechnete Anlagen in US-Werten: Der MSCI World ETF schloss die Woche in Euro im Plus, obwohl die US-Indizes nachgaben."
+      ]
+    }
+  ],
+  "eingeordnet": [
+    "Die Woche zeigt, wie unterschiedlich Märkte zum Jahreswechsel laufen können: In Frankfurt setzte sich die Jahresendrally fort, in New York überwogen Zins- und Ölsorgen. Da die Umsätze zwischen den Feiertagen traditionell dünn sind, dürften die Bewegungen nur begrenzt aussagekräftig sein. Ob der Schwung trägt, kann sich erst zeigen, wenn im Januar wieder volle Handelsvolumen zurückkehren.",
+    "Für Anleger mit Euro als Heimatwährung lohnt ein Blick auf den Wechselkurs: Der schwächere Euro hat Verluste an der Wall Street in Euro gerechnet mehr als ausgeglichen. Dieser Effekt kann sich ebenso schnell umkehren und ist kein Ersatz für eine breite Streuung. Diese Einordnung ist keine Anlageberatung."
+  ],
+  "ausblick": [
+    { "datum": "2027-01-04", "text": "Xetra startet ins neue Börsenjahr, Eurozone: Einkaufsmanagerindex Industrie und Sentix-Konjunkturindex" },
+    { "datum": "2027-01-05", "text": "Deutschland: Verbraucherpreise Dezember (vorläufig), USA: ISM-Index Industrie und JOLTS-Stellenangebote" },
+    { "datum": "2027-01-06", "text": "Eurozone: Inflation Dezember (Schnellschätzung), USA: ADP-Arbeitsmarktbericht, Start der Technikmesse CES" },
+    { "datum": "2027-01-07", "text": "USA: ISM-Index Dienstleister, Eurozone: Arbeitslosenquote und Wirtschaftsvertrauen" },
+    { "datum": "2027-01-08", "text": "USA: Arbeitsmarktbericht Dezember, Deutschland: Auftragseingang Industrie, Shell: Zwischenbericht" },
+    { "datum": "2027-01-27", "text": "US-Notenbank Fed: nächster Zinsentscheid" }
+  ],
+  "quellen": [
+    { "name": "finanznachrichten.de (dpa-AFX, Aktien Frankfurt Schluss)", "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70491053-aktien-frankfurt-schluss-jahresendrally-bringt-dax-dem-rekordhoch-nah-016.htm" },
+    { "name": "finanznachrichten.de (dts, Dax 2026)", "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70490969-dax-gewinnt-2026-ueber-acht-prozent-003.htm" },
+    { "name": "aktiencheck.de (Dax-Jahresschluss)", "url": "https://aktiencheck.de/artikel/dax-jahresschluss-2026-26585-punkte-nach-acht-gewinntagen-traegt-die-rally-2027" },
+    { "name": "ad-hoc-news (Dax-Schluss 28.12.)", "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-schliesst-am-montag-0-57-prozent-hoeher-bei-26-454-58-punkten/70706903" },
+    { "name": "AP via Pittsburgh Post-Gazette", "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-31-2026-EBZMASGR7TWEXHQMARFKVTYICE/" },
+    { "name": "klamm.de (dts, US-Börsen 2026)", "url": "https://www.klamm.de/news/us-boersen-legen-auch-2026-noch-zu-oelpreis-schock-zum-jahresende-21N1798747804458.html" },
+    { "name": "ms-aktuell (Ölpreis, Reuters)", "url": "https://ms-aktuell.de/welt/oelpreis-silvester-iran-31-12-2026/" },
+    { "name": "CleverFaktor Marktdaten", "url": "https://cleverfaktor.de/wp-json/cleverfaktor/v1/marktdaten" }
+  ]
+}
