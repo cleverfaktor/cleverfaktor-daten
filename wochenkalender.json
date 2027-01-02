@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated": "2027-01-01T06:52:00+01:00",
-  "week_start": "2026-12-28",
-  "week_end": "2027-01-01",
+  "updated": "2027-01-02T02:40:00+01:00",
+  "week_start": "2027-01-04",
+  "week_end": "2027-01-08",
   "rates": [
     {
       "id": "ecb",
@@ -34,100 +34,180 @@
   ],
   "events": [
     {
-      "date": "2026-12-28",
-      "time": "00:50",
-      "type": "konjunktur",
-      "region": "JP",
-      "title": "Japan: Industrieproduktion November (vorläufig)",
-      "source": "https://www.ariva.de/news/wochenvorschau-termine-bis-4-januar-2027-12248977"
+      "date": "2027-01-04",
+      "time": "08:00",
+      "type": "arbeitsmarkt",
+      "region": "DE",
+      "title": "Destatis: Arbeitsmarktstatistik für das Jahr 2026",
+      "source": "https://www.finanzen.at/nachrichten/aktien/wochenvorschau-termine-bis-12-januar-2027-1036855689"
     },
     {
-      "date": "2026-12-28",
-      "time": "16:30",
-      "type": "konjunktur",
-      "region": "US",
-      "title": "Dallas Fed: Industrieindex Dezember",
-      "source": "https://www.ariva.de/news/wochenvorschau-termine-bis-4-januar-2027-12248977"
-    },
-    {
-      "date": "2026-12-29",
-      "time": "15:00",
-      "type": "konjunktur",
-      "region": "US",
-      "title": "US-Hauspreisindex FHFA Oktober",
-      "source": "https://www.ariva.de/news/wochenvorschau-termine-bis-4-januar-2027-12248977"
-    },
-    {
-      "date": "2026-12-30",
+      "date": "2027-01-04",
       "time": "10:00",
       "type": "konjunktur",
       "region": "EU",
-      "title": "Eurozone: Geldmenge M3 November",
-      "source": "https://www.ariva.de/news/wochenvorschau-termine-bis-4-januar-2027-12248977"
+      "title": "Eurozone: Einkaufsmanagerindex Industrie Dezember",
+      "source": "https://www.finanzen.at/nachrichten/aktien/wochenvorschau-termine-bis-12-januar-2027-1036855689"
     },
     {
-      "date": "2026-12-30",
+      "date": "2027-01-04",
+      "time": "10:30",
+      "type": "konjunktur",
+      "region": "DE",
+      "title": "Sentix-Konjunkturindex Januar",
+      "source": "https://www.finanzen.at/nachrichten/aktien/wochenvorschau-termine-bis-12-januar-2027-1036855689"
+    },
+    {
+      "date": "2027-01-05",
+      "time": "09:55",
+      "type": "arbeitsmarkt",
+      "region": "DE",
+      "title": "Deutschland: Arbeitslosenzahlen Dezember",
+      "source": "https://www.finanzen.at/nachrichten/aktien/wochenvorschau-termine-bis-12-januar-2027-1036855689"
+    },
+    {
+      "date": "2027-01-05",
       "time": "14:00",
-      "type": "boerse",
+      "type": "inflation",
       "region": "DE",
-      "title": "Xetra und Frankfurt: Handel nur bis 14 Uhr",
-      "source": "https://live.deutsche-boerse.com/handeln/handelszeiten-und-kalender"
+      "title": "Deutschland: Verbraucherpreise Dezember (vorläufig)",
+      "source": "https://www.finanzen.at/nachrichten/aktien/wochenvorschau-termine-bis-12-januar-2027-1036855689"
     },
     {
-      "date": "2026-12-30",
-      "time": "15:45",
+      "date": "2027-01-05",
+      "time": "16:00",
       "type": "konjunktur",
       "region": "US",
-      "title": "Chicago-Einkaufsmanagerindex Dezember",
-      "source": "https://www.ariva.de/news/wochenvorschau-termine-bis-4-januar-2027-12248977"
+      "title": "ISM-Index Industrie Dezember",
+      "source": "https://ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
     },
     {
-      "date": "2026-12-30",
-      "time": "20:00",
-      "type": "notenbank",
+      "date": "2027-01-05",
+      "time": "16:00",
+      "type": "arbeitsmarkt",
       "region": "US",
-      "title": "Fed: Protokoll der Sitzung vom 8./9. Dezember",
-      "source": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+      "title": "US-Stellenangebote (JOLTS) November",
+      "source": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
     },
     {
-      "date": "2026-12-31",
-      "time": "02:30",
-      "type": "konjunktur",
-      "region": "CN",
-      "title": "China: Einkaufsmanagerindizes Dezember",
-      "source": "https://www.ariva.de/news/wochenvorschau-termine-bis-4-januar-2027-12248977"
+      "date": "2027-01-05",
+      "time": "19:00",
+      "type": "unternehmen",
+      "region": "US",
+      "title": "CES: AMD-Pressekonferenz",
+      "source": "https://www.stocktitan.net/articles/ces-2027-dates-keynote-schedule-amd-intel-nvidia"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-06",
       "time": "",
-      "type": "boerse",
-      "region": "DE",
-      "title": "Silvester: Xetra und Frankfurt geschlossen",
-      "source": "https://live.deutsche-boerse.com/handeln/handelszeiten-und-kalender"
+      "type": "unternehmen",
+      "region": "US",
+      "title": "Technikmesse CES in Las Vegas beginnt (bis 9.1.)",
+      "source": "https://www.finanzen.at/nachrichten/aktien/wochenvorschau-termine-bis-12-januar-2027-1036855689"
     },
     {
-      "date": "2026-12-31",
+      "date": "2027-01-06",
+      "time": "10:00",
+      "type": "konjunktur",
+      "region": "EU",
+      "title": "Eurozone: Einkaufsmanagerindex Dienste Dezember",
+      "source": "https://www.finanzen.at/nachrichten/aktien/wochenvorschau-termine-bis-12-januar-2027-1036855689"
+    },
+    {
+      "date": "2027-01-06",
+      "time": "11:00",
+      "type": "inflation",
+      "region": "EU",
+      "title": "Eurozone: Inflation Dezember (Schnellschätzung)",
+      "source": "https://www.finanzen.at/nachrichten/aktien/wochenvorschau-termine-bis-12-januar-2027-1036855689"
+    },
+    {
+      "date": "2027-01-06",
+      "time": "14:15",
+      "type": "arbeitsmarkt",
+      "region": "US",
+      "title": "ADP-Arbeitsmarktbericht Dezember",
+      "source": "https://www.finanzen.at/nachrichten/aktien/wochenvorschau-termine-bis-12-januar-2027-1036855689"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "08:00",
+      "type": "konjunktur",
+      "region": "DE",
+      "title": "Deutschland: Einzelhandelsumsatz November",
+      "source": "https://www.finanzen.at/nachrichten/aktien/wochenvorschau-termine-bis-12-januar-2027-1036855689"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "11:00",
+      "type": "arbeitsmarkt",
+      "region": "EU",
+      "title": "Eurozone: Arbeitslosenquote November",
+      "source": "https://www.finanzen.at/nachrichten/aktien/wochenvorschau-termine-bis-12-januar-2027-1036855689"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "11:00",
+      "type": "konjunktur",
+      "region": "EU",
+      "title": "Eurozone: Wirtschaftsvertrauen Dezember",
+      "source": "https://www.finanzen.at/nachrichten/aktien/wochenvorschau-termine-bis-12-januar-2027-1036855689"
+    },
+    {
+      "date": "2027-01-07",
       "time": "14:30",
       "type": "arbeitsmarkt",
       "region": "US",
       "title": "US-Erstanträge auf Arbeitslosenhilfe",
-      "source": "https://www.ariva.de/news/wochenvorschau-termine-bis-4-januar-2027-12248977"
+      "source": "https://www.finanzen.at/nachrichten/aktien/wochenvorschau-termine-bis-12-januar-2027-1036855689"
     },
     {
-      "date": "2027-01-01",
-      "time": "",
-      "type": "boerse",
-      "region": "DE",
-      "title": "Neujahr: Xetra und Frankfurt geschlossen",
-      "source": "https://live.deutsche-boerse.com/handeln/handelszeiten-und-kalender"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "",
-      "type": "boerse",
+      "date": "2027-01-07",
+      "time": "16:00",
+      "type": "konjunktur",
       "region": "US",
-      "title": "Neujahr: US-Börsen geschlossen",
-      "source": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/"
+      "title": "ISM-Index Dienstleister Dezember",
+      "source": "https://ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "08:00",
+      "type": "konjunktur",
+      "region": "DE",
+      "title": "Deutschland: Auftragseingang Industrie November",
+      "source": "https://www.finanzen.at/nachrichten/aktien/wochenvorschau-termine-bis-12-januar-2027-1036855689"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "08:00",
+      "type": "unternehmen",
+      "region": "UK",
+      "title": "Shell: Zwischenbericht zum vierten Quartal",
+      "source": "https://www.finanzen.at/nachrichten/aktien/wochenvorschau-termine-bis-12-januar-2027-1036855689"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "11:00",
+      "type": "konjunktur",
+      "region": "EU",
+      "title": "Eurozone: Einzelhandelsumsatz November",
+      "source": "https://www.finanzen.at/nachrichten/aktien/wochenvorschau-termine-bis-12-januar-2027-1036855689"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "14:30",
+      "type": "arbeitsmarkt",
+      "region": "US",
+      "title": "US-Arbeitsmarktbericht Dezember",
+      "source": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "16:00",
+      "type": "konjunktur",
+      "region": "US",
+      "title": "Uni Michigan: Verbraucherstimmung Januar (vorl.)",
+      "source": "https://www.finanzen.at/nachrichten/aktien/wochenvorschau-termine-bis-12-januar-2027-1036855689"
     }
   ],
   "earnings": []
